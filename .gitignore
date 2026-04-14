@@ -1,0 +1,28 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+.venv312/
+venv/
+
+# VS Code
+.vscode/
+
+# Models and outputs
+models/
+results/
+
+# Logs and notebooks
+*.log
+.ipynb_checkpoints/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Package files
+*.deb
