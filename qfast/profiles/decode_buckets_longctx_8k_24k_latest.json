@@ -1,0 +1,514 @@
+{
+  "bucket_notes": {
+    "full_attention_rope_kv_scan_fused": "Fused full-attention decode kernel event. Includes Q/K norm/RoPE-like work, current KV write, historical KV load/scan, softmax/value mix, and splitseq tile+merge work when enabled.",
+    "wall_event_gap": "Outer wall time minus CUDA-event-visible operator time. In this profiling mode it includes Python/C++ dispatch, launch/synchronization overhead, and profiler event overhead."
+  },
+  "disable_splitseq": false,
+  "failures": [
+    "profile:16384",
+    "profile:24576"
+  ],
+  "gate_semantics": "Splitseq default gate is based on current full-attention KV length (kv_len), not generated-token count.",
+  "lengths": [
+    8192,
+    16384,
+    24576
+  ],
+  "mode": "qfast-decode-bucket-profile",
+  "new_tokens": 16,
+  "ran_profiles": true,
+  "runs": [
+    {
+      "command": [
+        "/home/zhao/projects/qwen-deploy/.venv/bin/python",
+        "qfast/tools/profile_decode_events.py",
+        "--model-dir",
+        "models/Qwen3.5-4B",
+        "--qfast-path",
+        "qfast/qwen35_4b.qfast",
+        "--prompt-tokens",
+        "8192",
+        "--new-tokens",
+        "16",
+        "--max-seq",
+        "8720",
+        "--out",
+        "qfast/profiles/decode_buckets_len8192_nt16.json"
+      ],
+      "ok": true,
+      "output": "mode: qfast-decode-events-profile\nprofile_path: /home/zhao/projects/qwen-deploy/qfast/profiles/decode_buckets_len8192_nt16.json\nprompt_tokens: 8192\nprompt_prepare_mode: bf16_chunk_prefill\nnew_tokens: 16\nrecords: 4176\ndecode_wall_ms_per_token: 57.401497\ndecode_measured_ms_per_token: 46.45425\nsplitseq_hit_count: 128\nfirst_priority: int4_gemv\nop: int4_gate_up_silu ms: 170.552608 share: 0.229463\nop: int4_qkv_z_projection ms: 130.170976 share: 0.175133\nop: rope_kv_write_attention ms: 99.99088 share: 0.134529\nop: lm_head ms: 97.238112 share: 0.130825\nop: int4_down ms: 95.849568 share: 0.128957\nop: full_qkv_projection ms: 37.44224 share: 0.050375\nop: linear_attention_scan ms: 36.324608 share: 0.048871\nop: int4_o_projection ms: 34.80608 share: 0.046828\nop: full_int4_o_projection ms: 15.042176 share: 0.020238\nop: residual_norm ms: 12.799552 share: 0.017221\nop: input_norm ms: 10.792 share: 0.01452\nop: sampling_argmax ms: 1.01216 share: 0.001362\nop: decode_final_norm ms: 0.863168 share: 0.001161\nop: token_embedding ms: 0.383872 share: 0.000516\nkernel_launch_estimate_top:\nop: residual_norm launches_per_token: 96.0\nop: input_norm launches_per_token: 64.0\nop: linear_attention_scan launches_per_token: 48.0\nop: int4_gate_up_silu launches_per_token: 32.0\nop: int4_down launches_per_token: 32.0\nop: int4_qkv_z_projection launches_per_token: 24.0\nop: int4_o_projection launches_per_token: 24.0\nop: full_qkv_projection launches_per_token: 24.0\ntoken_window_summary:\nwindow: 0-15 measured_ms_per_token: 46.45425 rope_kv_ms_per_token: 6.24943\n",
+      "profile_path": "qfast/profiles/decode_buckets_len8192_nt16.json",
+      "returncode": 0,
+      "seconds": 293.92670634201204
+    },
+    {
+      "command": [
+        "/home/zhao/projects/qwen-deploy/.venv/bin/python",
+        "qfast/tools/profile_decode_events.py",
+        "--model-dir",
+        "models/Qwen3.5-4B",
+        "--qfast-path",
+        "qfast/qwen35_4b.qfast",
+        "--prompt-tokens",
+        "16384",
+        "--new-tokens",
+        "16",
+        "--max-seq",
+        "16912",
+        "--out",
+        "qfast/profiles/decode_buckets_len16384_nt16.json"
+      ],
+      "ok": false,
+      "output": "Traceback (most recent call last):\n  File \"/home/zhao/projects/qwen-deploy/qfast/tools/profile_decode_events.py\", line 382, in <module>\n    raise SystemExit(main())\n  File \"/home/zhao/projects/qwen-deploy/qfast/tools/profile_decode_events.py\", line 308, in main\n    prompt_prepare_mode = prepare_prompt_state(runtime, prompt_ids)\n  File \"/home/zhao/projects/qwen-deploy/qfast/tools/profile_decode_events.py\", line 54, in prepare_prompt_state\n    last_hidden = runtime.prefill_prefix_chunks_bf16_to_current(prompt_ids)\n  File \"/home/zhao/projects/qwen-deploy/qfast/runtime/qfast_runtime.py\", line 1742, in prefill_prefix_chunks_bf16_to_current\n    base = self.prefill_prefix_chunk_bf16_to_current(part, layers=layer_count)\n  File \"/home/zhao/projects/qwen-deploy/qfast/runtime/qfast_runtime.py\", line 1719, in prefill_prefix_chunk_bf16_to_current\n    raise RuntimeError(f\"qfast prefix chunk prefill failed: {code}\")\nRuntimeError: qfast prefix chunk prefill failed: 2191\n",
+      "profile_path": "qfast/profiles/decode_buckets_len16384_nt16.json",
+      "returncode": 1,
+      "seconds": 539.4407682599995
+    },
+    {
+      "command": [
+        "/home/zhao/projects/qwen-deploy/.venv/bin/python",
+        "qfast/tools/profile_decode_events.py",
+        "--model-dir",
+        "models/Qwen3.5-4B",
+        "--qfast-path",
+        "qfast/qwen35_4b.qfast",
+        "--prompt-tokens",
+        "24576",
+        "--new-tokens",
+        "16",
+        "--max-seq",
+        "25104",
+        "--out",
+        "qfast/profiles/decode_buckets_len24576_nt16.json"
+      ],
+      "ok": false,
+      "output": "Traceback (most recent call last):\n  File \"/home/zhao/projects/qwen-deploy/qfast/tools/profile_decode_events.py\", line 382, in <module>\n    raise SystemExit(main())\n  File \"/home/zhao/projects/qwen-deploy/qfast/tools/profile_decode_events.py\", line 308, in main\n    prompt_prepare_mode = prepare_prompt_state(runtime, prompt_ids)\n  File \"/home/zhao/projects/qwen-deploy/qfast/tools/profile_decode_events.py\", line 54, in prepare_prompt_state\n    last_hidden = runtime.prefill_prefix_chunks_bf16_to_current(prompt_ids)\n  File \"/home/zhao/projects/qwen-deploy/qfast/runtime/qfast_runtime.py\", line 1742, in prefill_prefix_chunks_bf16_to_current\n    base = self.prefill_prefix_chunk_bf16_to_current(part, layers=layer_count)\n  File \"/home/zhao/projects/qwen-deploy/qfast/runtime/qfast_runtime.py\", line 1719, in prefill_prefix_chunk_bf16_to_current\n    raise RuntimeError(f\"qfast prefix chunk prefill failed: {code}\")\nRuntimeError: qfast prefix chunk prefill failed: 2191\n",
+      "profile_path": "qfast/profiles/decode_buckets_len24576_nt16.json",
+      "returncode": 1,
+      "seconds": 543.1202188800089
+    }
+  ],
+  "summaries": [
+    {
+      "bucket_op_summary": [
+        {
+          "event_share": 0.22946313847632233,
+          "ms": 170.55260813236237,
+          "ms_per_token": 10.659538008272648,
+          "name": "mlp_int4::int4_gate_up_silu",
+          "wall_share": 0.18570139416049644
+        },
+        {
+          "event_share": 0.17513329770527702,
+          "ms": 130.17097601294518,
+          "ms_per_token": 8.135686000809073,
+          "name": "linear_attention_projection::int4_qkv_z_projection",
+          "wall_share": 0.14173299364660755
+        },
+        {
+          "event_share": 0.13452870313132406,
+          "ms": 99.99088019132614,
+          "ms_per_token": 6.249430011957884,
+          "name": "full_attention_rope_kv_scan_fused::rope_kv_write_attention",
+          "wall_share": 0.10887224803067125
+        },
+        {
+          "event_share": 0.13082510198540295,
+          "ms": 97.23811197280884,
+          "ms_per_token": 6.077381998300552,
+          "name": "lm_head::lm_head",
+          "wall_share": 0.10587497404244443
+        },
+        {
+          "event_share": 0.12895694136617597,
+          "ms": 95.84956796467304,
+          "ms_per_token": 5.990597997792065,
+          "name": "mlp_int4::int4_down",
+          "wall_share": 0.10436309708560595
+        },
+        {
+          "event_share": 0.050375154273301255,
+          "ms": 37.442240193486214,
+          "ms_per_token": 2.3401400120928884,
+          "name": "full_attention_qkv_o_projection::full_qkv_projection",
+          "wall_share": 0.04076792656859535
+        },
+        {
+          "event_share": 0.048871481133209105,
+          "ms": 36.32460806518793,
+          "ms_per_token": 2.2702880040742457,
+          "name": "linear_attention_scan::linear_attention_scan",
+          "wall_share": 0.03955102436665141
+        },
+        {
+          "event_share": 0.04682843869699857,
+          "ms": 34.806079998612404,
+          "ms_per_token": 2.1753799999132752,
+          "name": "linear_attention_projection::int4_o_projection",
+          "wall_share": 0.03789761793609087
+        },
+        {
+          "event_share": 0.020237889963439868,
+          "ms": 15.042176008224487,
+          "ms_per_token": 0.9401360005140305,
+          "name": "full_attention_qkv_o_projection::full_int4_o_projection",
+          "wall_share": 0.016378248837842425
+        },
+        {
+          "event_share": 0.017220641790698946,
+          "ms": 12.79955199174583,
+          "ms_per_token": 0.7999719994841143,
+          "name": "norm_residual::residual_norm",
+          "wall_share": 0.013936430967108405
+        },
+        {
+          "event_share": 0.014519661805294572,
+          "ms": 10.791999998502433,
+          "ms_per_token": 0.6744999999064021,
+          "name": "norm_residual::input_norm",
+          "wall_share": 0.011750564634852403
+        },
+        {
+          "event_share": 0.0013617699116980555,
+          "ms": 1.012159999459982,
+          "ms_per_token": 0.06325999996624887,
+          "name": "sampling::sampling_argmax",
+          "wall_share": 0.001102061851011592
+        },
+        {
+          "event_share": 0.0011613146412804455,
+          "ms": 0.8631680114194751,
+          "ms_per_token": 0.05394800071371719,
+          "name": "norm_residual::decode_final_norm",
+          "wall_share": 0.0009398361295708882
+        },
+        {
+          "event_share": 0.0005164651195768609,
+          "ms": 0.3838719967752695,
+          "ms_per_token": 0.023991999798454344,
+          "name": "token_embedding::token_embedding",
+          "wall_share": 0.0004179681903487391
+        }
+      ],
+      "bucket_summary": [
+        {
+          "event_share": 0.3584200798424983,
+          "ms": 266.4021760970354,
+          "ms_per_token": 16.650136006064713,
+          "name": "mlp_int4",
+          "wall_share": 0.2900644912461024
+        },
+        {
+          "event_share": 0.2219617364022756,
+          "ms": 164.97705601155758,
+          "ms_per_token": 10.311066000722349,
+          "name": "linear_attention_projection",
+          "wall_share": 0.1796306115826984
+        },
+        {
+          "event_share": 0.13452870313132406,
+          "ms": 99.99088019132614,
+          "ms_per_token": 6.249430011957884,
+          "name": "full_attention_rope_kv_scan_fused",
+          "wall_share": 0.10887224803067125
+        },
+        {
+          "event_share": 0.13082510198540295,
+          "ms": 97.23811197280884,
+          "ms_per_token": 6.077381998300552,
+          "name": "lm_head",
+          "wall_share": 0.10587497404244443
+        },
+        {
+          "event_share": 0.07061304423674113,
+          "ms": 52.4844162017107,
+          "ms_per_token": 3.280276012606919,
+          "name": "full_attention_qkv_o_projection",
+          "wall_share": 0.05714617540643777
+        },
+        {
+          "event_share": 0.048871481133209105,
+          "ms": 36.32460806518793,
+          "ms_per_token": 2.2702880040742457,
+          "name": "linear_attention_scan",
+          "wall_share": 0.03955102436665141
+        },
+        {
+          "event_share": 0.032901618237273965,
+          "ms": 24.454720001667738,
+          "ms_per_token": 1.5284200001042336,
+          "name": "norm_residual",
+          "wall_share": 0.026626831731531696
+        },
+        {
+          "event_share": 0.0013617699116980555,
+          "ms": 1.012159999459982,
+          "ms_per_token": 0.06325999996624887,
+          "name": "sampling",
+          "wall_share": 0.001102061851011592
+        },
+        {
+          "event_share": 0.0005164651195768609,
+          "ms": 0.3838719967752695,
+          "ms_per_token": 0.023991999798454344,
+          "name": "token_embedding",
+          "wall_share": 0.0004179681903487391
+        }
+      ],
+      "event_measured_ms": 743.2680005375296,
+      "event_measured_ms_per_token": 46.4542500335956,
+      "generated_tokens": [
+        11,
+        31088,
+        11,
+        321,
+        11493,
+        22512,
+        13,
+        198,
+        1919,
+        2715,
+        9071,
+        829,
+        7320,
+        53236,
+        9640,
+        42151
+      ],
+      "launch_estimate_by_bucket": [
+        {
+          "launches": 2592,
+          "launches_per_token": 162.0,
+          "name": "norm_residual",
+          "records": 1040,
+          "records_per_token": 65.0
+        },
+        {
+          "launches": 1024,
+          "launches_per_token": 64.0,
+          "name": "mlp_int4",
+          "records": 1024,
+          "records_per_token": 64.0
+        },
+        {
+          "launches": 768,
+          "launches_per_token": 48.0,
+          "name": "linear_attention_projection",
+          "records": 768,
+          "records_per_token": 48.0
+        },
+        {
+          "launches": 768,
+          "launches_per_token": 48.0,
+          "name": "linear_attention_scan",
+          "records": 384,
+          "records_per_token": 24.0
+        },
+        {
+          "launches": 512,
+          "launches_per_token": 32.0,
+          "name": "full_attention_qkv_o_projection",
+          "records": 256,
+          "records_per_token": 16.0
+        },
+        {
+          "launches": 128,
+          "launches_per_token": 8.0,
+          "name": "full_attention_rope_kv_scan_fused",
+          "records": 128,
+          "records_per_token": 8.0
+        },
+        {
+          "launches": 32,
+          "launches_per_token": 2.0,
+          "name": "sampling",
+          "records": 16,
+          "records_per_token": 1.0
+        },
+        {
+          "launches": 16,
+          "launches_per_token": 1.0,
+          "name": "lm_head",
+          "records": 16,
+          "records_per_token": 1.0
+        },
+        {
+          "launches": 16,
+          "launches_per_token": 1.0,
+          "name": "token_embedding",
+          "records": 16,
+          "records_per_token": 1.0
+        }
+      ],
+      "layer_type_bucket_summary": [
+        {
+          "event_share": 0.26893526416689145,
+          "ms": 199.89097607135773,
+          "ms_per_token": 12.493186004459858,
+          "name": "linear_attention::mlp_int4",
+          "wall_share": 0.21764564812603437
+        },
+        {
+          "event_share": 0.2219617364022756,
+          "ms": 164.97705601155758,
+          "ms_per_token": 10.311066000722349,
+          "name": "linear_attention::linear_attention_projection",
+          "wall_share": 0.1796306115826984
+        },
+        {
+          "event_share": 0.13452870313132406,
+          "ms": 99.99088019132614,
+          "ms_per_token": 6.249430011957884,
+          "name": "full_attention::full_attention_rope_kv_scan_fused",
+          "wall_share": 0.10887224803067125
+        },
+        {
+          "event_share": 0.13082510198540295,
+          "ms": 97.23811197280884,
+          "ms_per_token": 6.077381998300552,
+          "name": "none::lm_head",
+          "wall_share": 0.10587497404244443
+        },
+        {
+          "event_share": 0.08948481567560684,
+          "ms": 66.51120002567768,
+          "ms_per_token": 4.156950001604855,
+          "name": "full_attention::mlp_int4",
+          "wall_share": 0.07241884312006805
+        },
+        {
+          "event_share": 0.07061304423674113,
+          "ms": 52.4844162017107,
+          "ms_per_token": 3.280276012606919,
+          "name": "full_attention::full_attention_qkv_o_projection",
+          "wall_share": 0.05714617540643777
+        },
+        {
+          "event_share": 0.048871481133209105,
+          "ms": 36.32460806518793,
+          "ms_per_token": 2.2702880040742457,
+          "name": "linear_attention::linear_attention_scan",
+          "wall_share": 0.03955102436665141
+        },
+        {
+          "event_share": 0.02397718183155954,
+          "ms": 17.82147199846804,
+          "ms_per_token": 1.1138419999042526,
+          "name": "linear_attention::norm_residual",
+          "wall_share": 0.019404406841667006
+        },
+        {
+          "event_share": 0.0077631217644339775,
+          "ms": 5.7700799917802215,
+          "ms_per_token": 0.36062999948626384,
+          "name": "full_attention::norm_residual",
+          "wall_share": 0.006282588760293801
+        },
+        {
+          "event_share": 0.0013617699116980555,
+          "ms": 1.012159999459982,
+          "ms_per_token": 0.06325999996624887,
+          "name": "none::sampling",
+          "wall_share": 0.001102061851011592
+        },
+        {
+          "event_share": 0.0011613146412804455,
+          "ms": 0.8631680114194751,
+          "ms_per_token": 0.05394800071371719,
+          "name": "none::norm_residual",
+          "wall_share": 0.0009398361295708882
+        },
+        {
+          "event_share": 0.0005164651195768609,
+          "ms": 0.3838719967752695,
+          "ms_per_token": 0.023991999798454344,
+          "name": "none::token_embedding",
+          "wall_share": 0.0004179681903487391
+        }
+      ],
+      "length_target": 8192,
+      "new_tokens": 16,
+      "profile_path": "qfast/profiles/decode_buckets_len8192_nt16.json",
+      "prompt_actual_tokens": 8192,
+      "splitseq_hit_count": 128,
+      "top_event_bucket": "mlp_int4",
+      "top_wall_component": "mlp_int4",
+      "wall_components": [
+        {
+          "event_share": 0.3584200798424983,
+          "ms": 266.4021760970354,
+          "ms_per_token": 16.650136006064713,
+          "name": "mlp_int4",
+          "wall_share": 0.2900644912461024
+        },
+        {
+          "event_share": null,
+          "ms": 175.15595046931412,
+          "ms_per_token": 10.947246904332133,
+          "name": "wall_event_gap",
+          "wall_share": 0.19071361355210228
+        },
+        {
+          "event_share": 0.2219617364022756,
+          "ms": 164.97705601155758,
+          "ms_per_token": 10.311066000722349,
+          "name": "linear_attention_projection",
+          "wall_share": 0.1796306115826984
+        },
+        {
+          "event_share": 0.13452870313132406,
+          "ms": 99.99088019132614,
+          "ms_per_token": 6.249430011957884,
+          "name": "full_attention_rope_kv_scan_fused",
+          "wall_share": 0.10887224803067125
+        },
+        {
+          "event_share": 0.13082510198540295,
+          "ms": 97.23811197280884,
+          "ms_per_token": 6.077381998300552,
+          "name": "lm_head",
+          "wall_share": 0.10587497404244443
+        },
+        {
+          "event_share": 0.07061304423674113,
+          "ms": 52.4844162017107,
+          "ms_per_token": 3.280276012606919,
+          "name": "full_attention_qkv_o_projection",
+          "wall_share": 0.05714617540643777
+        },
+        {
+          "event_share": 0.048871481133209105,
+          "ms": 36.32460806518793,
+          "ms_per_token": 2.2702880040742457,
+          "name": "linear_attention_scan",
+          "wall_share": 0.03955102436665141
+        },
+        {
+          "event_share": 0.032901618237273965,
+          "ms": 24.454720001667738,
+          "ms_per_token": 1.5284200001042336,
+          "name": "norm_residual",
+          "wall_share": 0.026626831731531696
+        },
+        {
+          "event_share": 0.0013617699116980555,
+          "ms": 1.012159999459982,
+          "ms_per_token": 0.06325999996624887,
+          "name": "sampling",
+          "wall_share": 0.001102061851011592
+        },
+        {
+          "event_share": 0.0005164651195768609,
+          "ms": 0.3838719967752695,
+          "ms_per_token": 0.023991999798454344,
+          "name": "token_embedding",
+          "wall_share": 0.0004179681903487391
+        }
+      ],
+      "wall_event_gap_ms": 175.15595046931412,
+      "wall_event_gap_ms_per_token": 10.947246904332133,
+      "wall_ms": 918.4239510068437,
+      "wall_ms_per_token": 57.40149693792773
+    }
+  ]
+}

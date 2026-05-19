@@ -1,0 +1,320 @@
+{
+  "comparisons": [
+    {
+      "chunk": 1,
+      "chunk_launch_ms_per_token": 0.15846919995965436,
+      "chunk_launch_speedup": 1.0091775564385432,
+      "head_dim": 256,
+      "seq_len": 512,
+      "token_launch_ms_per_token": 0.1599235599860549
+    },
+    {
+      "chunk": 16,
+      "chunk_launch_ms_per_token": 0.022817954995844048,
+      "chunk_launch_speedup": 7.008078781786992,
+      "head_dim": 256,
+      "seq_len": 512,
+      "token_launch_ms_per_token": 0.15991002625014517
+    },
+    {
+      "chunk": 64,
+      "chunk_launch_ms_per_token": 0.016259174062724924,
+      "chunk_launch_speedup": 10.51069141585488,
+      "head_dim": 256,
+      "seq_len": 512,
+      "token_launch_ms_per_token": 0.17089516124997317
+    },
+    {
+      "chunk": 1,
+      "chunk_launch_ms_per_token": 0.31166975997621194,
+      "chunk_launch_speedup": 1.0038658870853188,
+      "head_dim": 256,
+      "seq_len": 1024,
+      "token_launch_ms_per_token": 0.31287464007618837
+    },
+    {
+      "chunk": 16,
+      "chunk_launch_ms_per_token": 0.047385456255142344,
+      "chunk_launch_speedup": 6.613610266972456,
+      "head_dim": 256,
+      "seq_len": 1024,
+      "token_launch_ms_per_token": 0.3133889399941836
+    },
+    {
+      "chunk": 64,
+      "chunk_launch_ms_per_token": 0.03137059656182828,
+      "chunk_launch_speedup": 10.923544867439507,
+      "head_dim": 256,
+      "seq_len": 1024,
+      "token_launch_ms_per_token": 0.3426781190614747
+    },
+    {
+      "chunk": 1,
+      "chunk_launch_ms_per_token": 2.1512769800028764,
+      "chunk_launch_speedup": 0.9563057565687777,
+      "head_dim": 256,
+      "seq_len": 2048,
+      "token_launch_ms_per_token": 2.057278559950646
+    },
+    {
+      "chunk": 16,
+      "chunk_launch_ms_per_token": 0.27428523500020674,
+      "chunk_launch_speedup": 2.766984239939187,
+      "head_dim": 256,
+      "seq_len": 2048,
+      "token_launch_ms_per_token": 0.7589429224935884
+    },
+    {
+      "chunk": 64,
+      "chunk_launch_ms_per_token": 0.08407267968777887,
+      "chunk_launch_speedup": 9.401156064436488,
+      "head_dim": 256,
+      "seq_len": 2048,
+      "token_launch_ms_per_token": 0.7903803825001887
+    }
+  ],
+  "heads": 16,
+  "hidden_size_reference": 2560,
+  "interpretation": {
+    "chunk_launch_shape": "one launch per chunk with grid(head, token); still scans seq inside each block, but removes per-token launch overhead",
+    "kernel_shape": "one block per head, one launch per token; QK scores loop over seq inside each block",
+    "what_to_check": "linear seq scaling indicates historical KV scan; low estimated bandwidth and low GOP/s indicates naive launch/block shape rather than saturating memory or compute"
+  },
+  "mode": "qfast-full-qk-scores-profile",
+  "rows": [
+    {
+      "chunk": 1,
+      "estimated_read_gb_per_s": 52.55630878110082,
+      "head_dim": 256,
+      "kernel": "token_launch",
+      "ms_per_chunk": 0.1599235599860549,
+      "ms_per_token": 0.1599235599860549,
+      "num_heads": 16,
+      "repeat": 50,
+      "score_gop_per_s": 26.27815439055041,
+      "seconds": 0.007996177999302745,
+      "seq_len": 512
+    },
+    {
+      "chunk": 16,
+      "estimated_read_gb_per_s": 53.32918891939872,
+      "head_dim": 256,
+      "kernel": "token_launch",
+      "ms_per_chunk": 2.5585604200023226,
+      "ms_per_token": 0.15991002625014517,
+      "num_heads": 16,
+      "repeat": 50,
+      "score_gop_per_s": 26.66459445969936,
+      "seconds": 0.12792802100011613,
+      "seq_len": 512
+    },
+    {
+      "chunk": 64,
+      "estimated_read_gb_per_s": 52.2021099646635,
+      "head_dim": 256,
+      "kernel": "token_launch",
+      "ms_per_chunk": 10.937290319998283,
+      "ms_per_token": 0.17089516124997317,
+      "num_heads": 16,
+      "repeat": 50,
+      "score_gop_per_s": 26.10105498233175,
+      "seconds": 0.5468645159999141,
+      "seq_len": 512
+    },
+    {
+      "chunk": 1,
+      "estimated_read_gb_per_s": 53.67517161477382,
+      "head_dim": 256,
+      "kernel": "token_launch",
+      "ms_per_chunk": 0.31287464007618837,
+      "ms_per_token": 0.31287464007618837,
+      "num_heads": 16,
+      "repeat": 50,
+      "score_gop_per_s": 26.83758580738691,
+      "seconds": 0.01564373200380942,
+      "seq_len": 1024
+    },
+    {
+      "chunk": 16,
+      "estimated_read_gb_per_s": 53.97918637560714,
+      "head_dim": 256,
+      "kernel": "token_launch",
+      "ms_per_chunk": 5.014223039906938,
+      "ms_per_token": 0.3133889399941836,
+      "num_heads": 16,
+      "repeat": 50,
+      "score_gop_per_s": 26.98959318780357,
+      "seconds": 0.2507111519953469,
+      "seq_len": 1024
+    },
+    {
+      "chunk": 64,
+      "estimated_read_gb_per_s": 50.512988828722754,
+      "head_dim": 256,
+      "kernel": "token_launch",
+      "ms_per_chunk": 21.931399619934382,
+      "ms_per_token": 0.3426781190614747,
+      "num_heads": 16,
+      "repeat": 50,
+      "score_gop_per_s": 25.256494414361377,
+      "seconds": 1.096569980996719,
+      "seq_len": 1024
+    },
+    {
+      "chunk": 1,
+      "estimated_read_gb_per_s": 16.318070218359424,
+      "head_dim": 256,
+      "kernel": "token_launch",
+      "ms_per_chunk": 2.057278559950646,
+      "ms_per_token": 2.057278559950646,
+      "num_heads": 16,
+      "repeat": 50,
+      "score_gop_per_s": 8.159035109179712,
+      "seconds": 0.1028639279975323,
+      "seq_len": 2048
+    },
+    {
+      "chunk": 16,
+      "estimated_read_gb_per_s": 44.39555993129991,
+      "head_dim": 256,
+      "kernel": "token_launch",
+      "ms_per_chunk": 12.143086759897415,
+      "ms_per_token": 0.7589429224935884,
+      "num_heads": 16,
+      "repeat": 50,
+      "score_gop_per_s": 22.197779965649953,
+      "seconds": 0.6071543379948707,
+      "seq_len": 2048
+    },
+    {
+      "chunk": 64,
+      "estimated_read_gb_per_s": 43.12722425140892,
+      "head_dim": 256,
+      "kernel": "token_launch",
+      "ms_per_chunk": 50.58434448001208,
+      "ms_per_token": 0.7903803825001887,
+      "num_heads": 16,
+      "repeat": 50,
+      "score_gop_per_s": 21.56361212570446,
+      "seconds": 2.529217224000604,
+      "seq_len": 2048
+    },
+    {
+      "chunk": 1,
+      "estimated_read_gb_per_s": 53.038647271140874,
+      "head_dim": 256,
+      "kernel": "chunk_launch",
+      "ms_per_chunk": 0.15846919995965436,
+      "ms_per_token": 0.15846919995965436,
+      "num_heads": 16,
+      "repeat": 50,
+      "score_gop_per_s": 26.519323635570437,
+      "seconds": 0.007923459997982718,
+      "seq_len": 512
+    },
+    {
+      "chunk": 16,
+      "estimated_read_gb_per_s": 373.73515731594813,
+      "head_dim": 256,
+      "kernel": "chunk_launch",
+      "ms_per_chunk": 0.36508727993350476,
+      "ms_per_token": 0.022817954995844048,
+      "num_heads": 16,
+      "repeat": 50,
+      "score_gop_per_s": 186.86757865797406,
+      "seconds": 0.018254363996675238,
+      "seq_len": 512
+    },
+    {
+      "chunk": 64,
+      "estimated_read_gb_per_s": 548.6802690951012,
+      "head_dim": 256,
+      "kernel": "chunk_launch",
+      "ms_per_chunk": 1.0405871400143951,
+      "ms_per_token": 0.016259174062724924,
+      "num_heads": 16,
+      "repeat": 50,
+      "score_gop_per_s": 274.3401345475506,
+      "seconds": 0.052029357000719756,
+      "seq_len": 512
+    },
+    {
+      "chunk": 1,
+      "estimated_read_gb_per_s": 53.88267376752164,
+      "head_dim": 256,
+      "kernel": "chunk_launch",
+      "ms_per_chunk": 0.31166975997621194,
+      "ms_per_token": 0.31166975997621194,
+      "num_heads": 16,
+      "repeat": 50,
+      "score_gop_per_s": 26.94133688376082,
+      "seconds": 0.015583487998810597,
+      "seq_len": 1024
+    },
+    {
+      "chunk": 16,
+      "estimated_read_gb_per_s": 356.99730121653516,
+      "head_dim": 256,
+      "kernel": "chunk_launch",
+      "ms_per_chunk": 0.7581673000822775,
+      "ms_per_token": 0.047385456255142344,
+      "num_heads": 16,
+      "repeat": 50,
+      "score_gop_per_s": 178.49865060826758,
+      "seconds": 0.037908365004113875,
+      "seq_len": 1024
+    },
+    {
+      "chunk": 64,
+      "estimated_read_gb_per_s": 551.7808998590235,
+      "head_dim": 256,
+      "kernel": "chunk_launch",
+      "ms_per_chunk": 2.00771817995701,
+      "ms_per_token": 0.03137059656182828,
+      "num_heads": 16,
+      "repeat": 50,
+      "score_gop_per_s": 275.89044992951176,
+      "seconds": 0.10038590899785049,
+      "seq_len": 1024
+    },
+    {
+      "chunk": 1,
+      "estimated_read_gb_per_s": 15.605064485910649,
+      "head_dim": 256,
+      "kernel": "chunk_launch",
+      "ms_per_chunk": 2.1512769800028764,
+      "ms_per_token": 2.1512769800028764,
+      "num_heads": 16,
+      "repeat": 50,
+      "score_gop_per_s": 7.8025322429553245,
+      "seconds": 0.10756384900014382,
+      "seq_len": 2048
+    },
+    {
+      "chunk": 16,
+      "estimated_read_gb_per_s": 122.8418146531825,
+      "head_dim": 256,
+      "kernel": "chunk_launch",
+      "ms_per_chunk": 4.388563760003308,
+      "ms_per_token": 0.27428523500020674,
+      "num_heads": 16,
+      "repeat": 50,
+      "score_gop_per_s": 61.42090732659125,
+      "seconds": 0.2194281880001654,
+      "seq_len": 2048
+    },
+    {
+      "chunk": 64,
+      "estimated_read_gb_per_s": 405.44576581344535,
+      "head_dim": 256,
+      "kernel": "chunk_launch",
+      "ms_per_chunk": 5.380651500017848,
+      "ms_per_token": 0.08407267968777887,
+      "num_heads": 16,
+      "repeat": 50,
+      "score_gop_per_s": 202.72288290672267,
+      "seconds": 0.2690325750008924,
+      "seq_len": 2048
+    }
+  ]
+}

@@ -1,0 +1,645 @@
+{
+  "failures": [],
+  "gate_semantics": "Splitseq default gate is based on current full-attention KV length (kv_len), not generated-token count.",
+  "lengths": [
+    128,
+    512
+  ],
+  "mode": "qfast-decode-scheduling-profile",
+  "new_tokens": 8,
+  "repeats": 1,
+  "rows": [
+    {
+      "bucket_reference": {
+        "event_measured_ms_per_token": 31.895814054238144,
+        "event_profile_gap_ms_per_token": 16.920780195945554,
+        "event_profile_wall_ms_per_token": 48.8165942501837,
+        "path": "qfast/profiles/decode_buckets_from_regression.json",
+        "top_event_bucket": "mlp_int4",
+        "top_wall_component": "wall_event_gap"
+      },
+      "length_target": 128,
+      "max_seq": 392,
+      "new_tokens": 8,
+      "prompt_actual_tokens": 128,
+      "summaries": {
+        "fast_c_loop": {
+          "event_share_of_non_event_wall": 1.197341678546729,
+          "first_generated_tokens": [
+            2629,
+            53,
+            11,
+            91613,
+            11,
+            1167,
+            79852,
+            20952
+          ],
+          "generated_token_count": 8,
+          "generated_tokens_mismatch": false,
+          "last_generated_tokens": [
+            2629,
+            53,
+            11,
+            91613,
+            11,
+            1167,
+            79852,
+            20952
+          ],
+          "mode": "fast_c_loop",
+          "ms_per_token_mean": 26.63885724996362,
+          "non_event_minus_event_ms_per_token": -5.256956804274523,
+          "repeats": 1,
+          "runs": [
+            {
+              "first_generated_tokens": [
+                2629,
+                53,
+                11,
+                91613,
+                11,
+                1167,
+                79852,
+                20952
+              ],
+              "generated_token_count": 8,
+              "generated_tokens": [
+                2629,
+                53,
+                11,
+                91613,
+                11,
+                1167,
+                79852,
+                20952
+              ],
+              "last_generated_tokens": [
+                2629,
+                53,
+                11,
+                91613,
+                11,
+                1167,
+                79852,
+                20952
+              ],
+              "mode": "fast_c_loop",
+              "ms_per_token": 26.63885724996362,
+              "seconds": 0.21311085799970897,
+              "splitseq_hit_count": 0,
+              "tokens_per_second": 37.539147817662695,
+              "use_graph": false
+            }
+          ],
+          "splitseq_hit_count_values": [
+            0
+          ],
+          "tokens_per_second_mean": 37.539147817662695,
+          "use_graph": false
+        },
+        "graph_first": {
+          "event_share_of_non_event_wall": 1.1522654424728451,
+          "first_generated_tokens": [
+            2629,
+            53,
+            11,
+            91613,
+            11,
+            1167,
+            79852,
+            20952
+          ],
+          "generated_token_count": 8,
+          "generated_tokens_mismatch": false,
+          "last_generated_tokens": [
+            2629,
+            53,
+            11,
+            91613,
+            11,
+            1167,
+            79852,
+            20952
+          ],
+          "mode": "graph",
+          "ms_per_token_mean": 27.680960374709684,
+          "non_event_minus_event_ms_per_token": -4.21485367952846,
+          "repeats": 1,
+          "runs": [
+            {
+              "first_generated_tokens": [
+                2629,
+                53,
+                11,
+                91613,
+                11,
+                1167,
+                79852,
+                20952
+              ],
+              "generated_token_count": 8,
+              "generated_tokens": [
+                2629,
+                53,
+                11,
+                91613,
+                11,
+                1167,
+                79852,
+                20952
+              ],
+              "last_generated_tokens": [
+                2629,
+                53,
+                11,
+                91613,
+                11,
+                1167,
+                79852,
+                20952
+              ],
+              "mode": "graph",
+              "ms_per_token": 27.680960374709684,
+              "seconds": 0.22144768299767748,
+              "splitseq_hit_count": 0,
+              "tokens_per_second": 36.12591421913366,
+              "use_graph": true
+            }
+          ],
+          "splitseq_hit_count_values": [
+            0
+          ],
+          "tokens_per_second_mean": 36.12591421913366,
+          "use_graph": true
+        },
+        "graph_replay": {
+          "event_share_of_non_event_wall": 1.2332285127350842,
+          "first_generated_tokens": [
+            2629,
+            53,
+            11,
+            91613,
+            11,
+            1167,
+            79852,
+            20952
+          ],
+          "generated_token_count": 8,
+          "generated_tokens_mismatch": false,
+          "last_generated_tokens": [
+            2629,
+            53,
+            11,
+            91613,
+            11,
+            1167,
+            79852,
+            20952
+          ],
+          "mode": "graph",
+          "ms_per_token_mean": 25.863668999591027,
+          "non_event_minus_event_ms_per_token": -6.032145054647117,
+          "repeats": 1,
+          "runs": [
+            {
+              "first_generated_tokens": [
+                2629,
+                53,
+                11,
+                91613,
+                11,
+                1167,
+                79852,
+                20952
+              ],
+              "generated_token_count": 8,
+              "generated_tokens": [
+                2629,
+                53,
+                11,
+                91613,
+                11,
+                1167,
+                79852,
+                20952
+              ],
+              "last_generated_tokens": [
+                2629,
+                53,
+                11,
+                91613,
+                11,
+                1167,
+                79852,
+                20952
+              ],
+              "mode": "graph",
+              "ms_per_token": 25.863668999591027,
+              "seconds": 0.20690935199672822,
+              "splitseq_hit_count": 0,
+              "tokens_per_second": 38.664274585938,
+              "use_graph": true
+            }
+          ],
+          "splitseq_hit_count_values": [
+            0
+          ],
+          "tokens_per_second_mean": 38.664274585938,
+          "use_graph": true
+        },
+        "normal_loop": {
+          "event_share_of_non_event_wall": 1.3009452880111205,
+          "first_generated_tokens": [
+            2629,
+            53,
+            11,
+            91613,
+            11,
+            1167,
+            79852,
+            20952
+          ],
+          "generated_token_count": 8,
+          "generated_tokens_mismatch": false,
+          "last_generated_tokens": [
+            2629,
+            53,
+            11,
+            91613,
+            11,
+            1167,
+            79852,
+            20952
+          ],
+          "mode": "normal_loop",
+          "ms_per_token_mean": 24.517413874491467,
+          "non_event_minus_event_ms_per_token": -7.378400179746677,
+          "repeats": 1,
+          "runs": [
+            {
+              "first_generated_tokens": [
+                2629,
+                53,
+                11,
+                91613,
+                11,
+                1167,
+                79852,
+                20952
+              ],
+              "generated_token_count": 8,
+              "generated_tokens": [
+                2629,
+                53,
+                11,
+                91613,
+                11,
+                1167,
+                79852,
+                20952
+              ],
+              "last_generated_tokens": [
+                2629,
+                53,
+                11,
+                91613,
+                11,
+                1167,
+                79852,
+                20952
+              ],
+              "mode": "normal_loop",
+              "ms_per_token": 24.517413874491467,
+              "seconds": 0.19613931099593174,
+              "splitseq_hit_count": 0,
+              "tokens_per_second": 40.7873360999312,
+              "use_graph": false
+            }
+          ],
+          "splitseq_hit_count_values": [
+            0
+          ],
+          "tokens_per_second_mean": 40.7873360999312,
+          "use_graph": false
+        }
+      }
+    },
+    {
+      "bucket_reference": {
+        "event_measured_ms_per_token": 30.96427797706565,
+        "event_profile_gap_ms_per_token": 13.736276147963508,
+        "event_profile_wall_ms_per_token": 44.70055412502916,
+        "path": "qfast/profiles/decode_buckets_from_regression.json",
+        "top_event_bucket": "mlp_int4",
+        "top_wall_component": "wall_event_gap"
+      },
+      "length_target": 512,
+      "max_seq": 776,
+      "new_tokens": 8,
+      "prompt_actual_tokens": 512,
+      "summaries": {
+        "fast_c_loop": {
+          "event_share_of_non_event_wall": 1.1840995499348579,
+          "first_generated_tokens": [
+            6326,
+            11,
+            2400,
+            6326,
+            11,
+            81726,
+            6297,
+            11
+          ],
+          "generated_token_count": 8,
+          "generated_tokens_mismatch": false,
+          "last_generated_tokens": [
+            6326,
+            11,
+            2400,
+            6326,
+            11,
+            81726,
+            6297,
+            11
+          ],
+          "mode": "fast_c_loop",
+          "ms_per_token_mean": 26.150063124987355,
+          "non_event_minus_event_ms_per_token": -4.814214852078294,
+          "repeats": 1,
+          "runs": [
+            {
+              "first_generated_tokens": [
+                6326,
+                11,
+                2400,
+                6326,
+                11,
+                81726,
+                6297,
+                11
+              ],
+              "generated_token_count": 8,
+              "generated_tokens": [
+                6326,
+                11,
+                2400,
+                6326,
+                11,
+                81726,
+                6297,
+                11
+              ],
+              "last_generated_tokens": [
+                6326,
+                11,
+                2400,
+                6326,
+                11,
+                81726,
+                6297,
+                11
+              ],
+              "mode": "fast_c_loop",
+              "ms_per_token": 26.150063124987355,
+              "seconds": 0.20920050499989884,
+              "splitseq_hit_count": 64,
+              "tokens_per_second": 38.240825470301175,
+              "use_graph": false
+            }
+          ],
+          "splitseq_hit_count_values": [
+            64
+          ],
+          "tokens_per_second_mean": 38.240825470301175,
+          "use_graph": false
+        },
+        "graph_first": {
+          "event_share_of_non_event_wall": 1.088099188088068,
+          "first_generated_tokens": [
+            6326,
+            11,
+            2400,
+            6326,
+            11,
+            81726,
+            6297,
+            11
+          ],
+          "generated_token_count": 8,
+          "generated_tokens_mismatch": false,
+          "last_generated_tokens": [
+            6326,
+            11,
+            2400,
+            6326,
+            11,
+            81726,
+            6297,
+            11
+          ],
+          "mode": "graph",
+          "ms_per_token_mean": 28.457219999836525,
+          "non_event_minus_event_ms_per_token": -2.507057977229124,
+          "repeats": 1,
+          "runs": [
+            {
+              "first_generated_tokens": [
+                6326,
+                11,
+                2400,
+                6326,
+                11,
+                81726,
+                6297,
+                11
+              ],
+              "generated_token_count": 8,
+              "generated_tokens": [
+                6326,
+                11,
+                2400,
+                6326,
+                11,
+                81726,
+                6297,
+                11
+              ],
+              "last_generated_tokens": [
+                6326,
+                11,
+                2400,
+                6326,
+                11,
+                81726,
+                6297,
+                11
+              ],
+              "mode": "graph",
+              "ms_per_token": 28.457219999836525,
+              "seconds": 0.2276577599986922,
+              "splitseq_hit_count": 0,
+              "tokens_per_second": 35.140466988895774,
+              "use_graph": true
+            }
+          ],
+          "splitseq_hit_count_values": [
+            0
+          ],
+          "tokens_per_second_mean": 35.140466988895774,
+          "use_graph": true
+        },
+        "graph_replay": {
+          "event_share_of_non_event_wall": 1.1325026015239252,
+          "first_generated_tokens": [
+            6326,
+            11,
+            2400,
+            6326,
+            11,
+            81726,
+            6297,
+            11
+          ],
+          "generated_token_count": 8,
+          "generated_tokens_mismatch": false,
+          "last_generated_tokens": [
+            6326,
+            11,
+            2400,
+            6326,
+            11,
+            81726,
+            6297,
+            11
+          ],
+          "mode": "graph",
+          "ms_per_token_mean": 27.34146300008433,
+          "non_event_minus_event_ms_per_token": -3.622814976981317,
+          "repeats": 1,
+          "runs": [
+            {
+              "first_generated_tokens": [
+                6326,
+                11,
+                2400,
+                6326,
+                11,
+                81726,
+                6297,
+                11
+              ],
+              "generated_token_count": 8,
+              "generated_tokens": [
+                6326,
+                11,
+                2400,
+                6326,
+                11,
+                81726,
+                6297,
+                11
+              ],
+              "last_generated_tokens": [
+                6326,
+                11,
+                2400,
+                6326,
+                11,
+                81726,
+                6297,
+                11
+              ],
+              "mode": "graph",
+              "ms_per_token": 27.34146300008433,
+              "seconds": 0.21873170400067465,
+              "splitseq_hit_count": 0,
+              "tokens_per_second": 36.574487619660864,
+              "use_graph": true
+            }
+          ],
+          "splitseq_hit_count_values": [
+            0
+          ],
+          "tokens_per_second_mean": 36.574487619660864,
+          "use_graph": true
+        },
+        "normal_loop": {
+          "event_share_of_non_event_wall": 1.2782680991795277,
+          "first_generated_tokens": [
+            6326,
+            11,
+            2400,
+            6326,
+            11,
+            81726,
+            6297,
+            11
+          ],
+          "generated_token_count": 8,
+          "generated_tokens_mismatch": false,
+          "last_generated_tokens": [
+            6326,
+            11,
+            2400,
+            6326,
+            11,
+            81726,
+            6297,
+            11
+          ],
+          "mode": "normal_loop",
+          "ms_per_token_mean": 24.223617875577474,
+          "non_event_minus_event_ms_per_token": -6.740660101488174,
+          "repeats": 1,
+          "runs": [
+            {
+              "first_generated_tokens": [
+                6326,
+                11,
+                2400,
+                6326,
+                11,
+                81726,
+                6297,
+                11
+              ],
+              "generated_token_count": 8,
+              "generated_tokens": [
+                6326,
+                11,
+                2400,
+                6326,
+                11,
+                81726,
+                6297,
+                11
+              ],
+              "last_generated_tokens": [
+                6326,
+                11,
+                2400,
+                6326,
+                11,
+                81726,
+                6297,
+                11
+              ],
+              "mode": "normal_loop",
+              "ms_per_token": 24.223617875577474,
+              "seconds": 0.1937889430046198,
+              "splitseq_hit_count": 64,
+              "tokens_per_second": 41.282025052426675,
+              "use_graph": false
+            }
+          ],
+          "splitseq_hit_count_values": [
+            64
+          ],
+          "tokens_per_second_mean": 41.282025052426675,
+          "use_graph": false
+        }
+      }
+    }
+  ]
+}

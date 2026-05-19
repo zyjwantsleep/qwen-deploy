@@ -1,0 +1,135 @@
+{
+  "layers": [
+    0
+  ],
+  "layers_detail": [
+    {
+      "derived": {
+        "down_share_of_split_sum": 0.34794003211772156,
+        "dual_gate_up_speedup_vs_separate": 1.4270705305045868,
+        "fused_gate_up_silu_speedup_vs_gate_up_plus_activation": 1.3392900860881505,
+        "fused_mlp_speedup_vs_split_components": 0.7841676529965146,
+        "gate_up_silu_share_of_fused_mlp": 0.3817875902603928,
+        "separate_gate_up_sum_ms": 0.22257755044847727,
+        "split_components_sum_ms": 0.3610603504057508
+      },
+      "layer": 0,
+      "rows": [
+        {
+          "component": "gate_proj",
+          "ms": 0.10868605022551492,
+          "repeat": 20,
+          "seconds": 0.0021737210045102984
+        },
+        {
+          "component": "up_proj",
+          "ms": 0.11389150022296235,
+          "repeat": 20,
+          "seconds": 0.002277830004459247
+        },
+        {
+          "component": "activation_silu_mul",
+          "ms": 0.012855450040660799,
+          "repeat": 20,
+          "seconds": 0.00025710900081321597
+        },
+        {
+          "component": "down_proj",
+          "ms": 0.12562734991661273,
+          "repeat": 20,
+          "seconds": 0.0025125469983322546
+        },
+        {
+          "component": "dual_gate_up_no_activation",
+          "ms": 0.155968149920227,
+          "repeat": 20,
+          "seconds": 0.00311936299840454
+        },
+        {
+          "component": "fused_gate_up_silu",
+          "ms": 0.17578939987288322,
+          "repeat": 20,
+          "seconds": 0.0035157879974576645
+        },
+        {
+          "component": "split_mlp_total",
+          "ms": 0.39100595022318885,
+          "repeat": 20,
+          "seconds": 0.007820119004463777
+        },
+        {
+          "component": "fused_mlp_total",
+          "ms": 0.4604376998031512,
+          "repeat": 20,
+          "seconds": 0.009208753996063024
+        }
+      ]
+    }
+  ],
+  "mode": "qfast-mlp-decode-breakdown",
+  "notes": [
+    "gate_proj/up_proj/activation/down_proj are separate baseline timings.",
+    "fused_gate_up_silu is the current grouped gate/up decode direction.",
+    "fused_mlp_total uses the existing batch=1 MLP path and is closest to current fused gate/up+silu plus down microbench behavior."
+  ],
+  "pack": "qfast/qwen35_4b.qfast",
+  "repeat": 20,
+  "summary": [
+    {
+      "component": "activation_silu_mul",
+      "layers": 1,
+      "ms_max": 0.012855450040660799,
+      "ms_mean": 0.012855450040660799,
+      "ms_min": 0.012855450040660799
+    },
+    {
+      "component": "down_proj",
+      "layers": 1,
+      "ms_max": 0.12562734991661273,
+      "ms_mean": 0.12562734991661273,
+      "ms_min": 0.12562734991661273
+    },
+    {
+      "component": "dual_gate_up_no_activation",
+      "layers": 1,
+      "ms_max": 0.155968149920227,
+      "ms_mean": 0.155968149920227,
+      "ms_min": 0.155968149920227
+    },
+    {
+      "component": "fused_gate_up_silu",
+      "layers": 1,
+      "ms_max": 0.17578939987288322,
+      "ms_mean": 0.17578939987288322,
+      "ms_min": 0.17578939987288322
+    },
+    {
+      "component": "fused_mlp_total",
+      "layers": 1,
+      "ms_max": 0.4604376998031512,
+      "ms_mean": 0.4604376998031512,
+      "ms_min": 0.4604376998031512
+    },
+    {
+      "component": "gate_proj",
+      "layers": 1,
+      "ms_max": 0.10868605022551492,
+      "ms_mean": 0.10868605022551492,
+      "ms_min": 0.10868605022551492
+    },
+    {
+      "component": "split_mlp_total",
+      "layers": 1,
+      "ms_max": 0.39100595022318885,
+      "ms_mean": 0.39100595022318885,
+      "ms_min": 0.39100595022318885
+    },
+    {
+      "component": "up_proj",
+      "layers": 1,
+      "ms_max": 0.11389150022296235,
+      "ms_mean": 0.11389150022296235,
+      "ms_min": 0.11389150022296235
+    }
+  ]
+}

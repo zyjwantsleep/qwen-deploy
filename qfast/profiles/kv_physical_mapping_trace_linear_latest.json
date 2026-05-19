@@ -1,0 +1,357 @@
+{
+  "block_tokens": 256,
+  "env": {
+    "QFAST_DECODE_DISABLE_DISPATCH": null,
+    "QFAST_DECODE_DISPATCH_MAX_KV_LEN": null,
+    "QFAST_FULL_ATTN_DECODE_WINDOW": null,
+    "QFAST_FULL_ATTN_SPLITSEQ_MIN_SEQ": "999999"
+  },
+  "fill_mode": "token",
+  "fill_used": "token",
+  "layers": [
+    3,
+    7
+  ],
+  "mode": "kv-physical-mapping-trace",
+  "prompt_tokens": 1024,
+  "recent_tokens": 2048,
+  "selected_old_tokens": 4096,
+  "snapshots": [
+    {
+      "full_layer_seq": [
+        {
+          "dispatch_full_seq": 512,
+          "item_seq": 512,
+          "layer": 3
+        },
+        {
+          "dispatch_full_seq": 512,
+          "item_seq": 512,
+          "layer": 7
+        },
+        {
+          "dispatch_full_seq": 512,
+          "item_seq": 512,
+          "layer": 11
+        },
+        {
+          "dispatch_full_seq": 512,
+          "item_seq": 512,
+          "layer": 15
+        },
+        {
+          "dispatch_full_seq": 512,
+          "item_seq": 512,
+          "layer": 19
+        },
+        {
+          "dispatch_full_seq": 512,
+          "item_seq": 512,
+          "layer": 23
+        },
+        {
+          "dispatch_full_seq": 512,
+          "item_seq": 512,
+          "layer": 27
+        },
+        {
+          "dispatch_full_seq": 512,
+          "item_seq": 512,
+          "layer": 31
+        }
+      ],
+      "layers": [
+        {
+          "dispatch_full_seq": 512,
+          "item_seq": 512,
+          "layer": 3,
+          "logical_to_physical_assumption_safe": true,
+          "mapping_mode": "linear",
+          "physical_blocks": [
+            {
+              "k_abs_max": 11.625,
+              "physical_end": 256,
+              "physical_start": 0,
+              "v_abs_max": 7.5,
+              "valid_nonzero": true
+            },
+            {
+              "k_abs_max": 11.875,
+              "physical_end": 512,
+              "physical_start": 256,
+              "v_abs_max": 4.65625,
+              "valid_nonzero": true
+            },
+            {
+              "k_abs_max": 0.0,
+              "physical_end": 768,
+              "physical_start": 512,
+              "v_abs_max": 0.0,
+              "valid_nonzero": false
+            },
+            {
+              "k_abs_max": 0.0,
+              "physical_end": 1024,
+              "physical_start": 768,
+              "v_abs_max": 0.0,
+              "valid_nonzero": false
+            },
+            {
+              "k_abs_max": 0.0,
+              "physical_end": 1088,
+              "physical_start": 1024,
+              "v_abs_max": 0.0,
+              "valid_nonzero": false
+            }
+          ],
+          "physical_summary": {
+            "first_nonzero_start": 0,
+            "last_nonzero_end": 512,
+            "nonzero_block_count": 2,
+            "nonzero_tokens_capacity": 512
+          },
+          "session_seq_len": 512
+        },
+        {
+          "dispatch_full_seq": 512,
+          "item_seq": 512,
+          "layer": 7,
+          "logical_to_physical_assumption_safe": true,
+          "mapping_mode": "linear",
+          "physical_blocks": [
+            {
+              "k_abs_max": 17.75,
+              "physical_end": 256,
+              "physical_start": 0,
+              "v_abs_max": 17.75,
+              "valid_nonzero": true
+            },
+            {
+              "k_abs_max": 10.875,
+              "physical_end": 512,
+              "physical_start": 256,
+              "v_abs_max": 6.28125,
+              "valid_nonzero": true
+            },
+            {
+              "k_abs_max": 0.0,
+              "physical_end": 768,
+              "physical_start": 512,
+              "v_abs_max": 0.0,
+              "valid_nonzero": false
+            },
+            {
+              "k_abs_max": 0.0,
+              "physical_end": 1024,
+              "physical_start": 768,
+              "v_abs_max": 0.0,
+              "valid_nonzero": false
+            },
+            {
+              "k_abs_max": 0.0,
+              "physical_end": 1088,
+              "physical_start": 1024,
+              "v_abs_max": 0.0,
+              "valid_nonzero": false
+            }
+          ],
+          "physical_summary": {
+            "first_nonzero_start": 0,
+            "last_nonzero_end": 512,
+            "nonzero_block_count": 2,
+            "nonzero_tokens_capacity": 512
+          },
+          "session_seq_len": 512
+        }
+      ],
+      "logical_regions": {
+        "block_tokens": 256,
+        "note": "logical ranges are not physical cache ranges unless mapping_mode is linear.",
+        "recent_logical": {
+          "end": 512,
+          "start": 0
+        },
+        "selected_old_logical": {
+          "end": 0,
+          "start": 0
+        },
+        "unrelated_old_logical": {
+          "end": 0,
+          "start": 0
+        }
+      },
+      "session_seq_len": 512,
+      "target_tokens": 512
+    },
+    {
+      "full_layer_seq": [
+        {
+          "dispatch_full_seq": 1024,
+          "item_seq": 1024,
+          "layer": 3
+        },
+        {
+          "dispatch_full_seq": 1024,
+          "item_seq": 1024,
+          "layer": 7
+        },
+        {
+          "dispatch_full_seq": 1024,
+          "item_seq": 1024,
+          "layer": 11
+        },
+        {
+          "dispatch_full_seq": 1024,
+          "item_seq": 1024,
+          "layer": 15
+        },
+        {
+          "dispatch_full_seq": 1024,
+          "item_seq": 1024,
+          "layer": 19
+        },
+        {
+          "dispatch_full_seq": 1024,
+          "item_seq": 1024,
+          "layer": 23
+        },
+        {
+          "dispatch_full_seq": 1024,
+          "item_seq": 1024,
+          "layer": 27
+        },
+        {
+          "dispatch_full_seq": 1024,
+          "item_seq": 1024,
+          "layer": 31
+        }
+      ],
+      "layers": [
+        {
+          "dispatch_full_seq": 1024,
+          "item_seq": 1024,
+          "layer": 3,
+          "logical_to_physical_assumption_safe": true,
+          "mapping_mode": "linear",
+          "physical_blocks": [
+            {
+              "k_abs_max": 11.625,
+              "physical_end": 256,
+              "physical_start": 0,
+              "v_abs_max": 7.5,
+              "valid_nonzero": true
+            },
+            {
+              "k_abs_max": 11.875,
+              "physical_end": 512,
+              "physical_start": 256,
+              "v_abs_max": 4.65625,
+              "valid_nonzero": true
+            },
+            {
+              "k_abs_max": 12.125,
+              "physical_end": 768,
+              "physical_start": 512,
+              "v_abs_max": 4.46875,
+              "valid_nonzero": true
+            },
+            {
+              "k_abs_max": 12.25,
+              "physical_end": 1024,
+              "physical_start": 768,
+              "v_abs_max": 4.40625,
+              "valid_nonzero": true
+            },
+            {
+              "k_abs_max": 0.0,
+              "physical_end": 1088,
+              "physical_start": 1024,
+              "v_abs_max": 0.0,
+              "valid_nonzero": false
+            }
+          ],
+          "physical_summary": {
+            "first_nonzero_start": 0,
+            "last_nonzero_end": 1024,
+            "nonzero_block_count": 4,
+            "nonzero_tokens_capacity": 1024
+          },
+          "session_seq_len": 1024
+        },
+        {
+          "dispatch_full_seq": 1024,
+          "item_seq": 1024,
+          "layer": 7,
+          "logical_to_physical_assumption_safe": true,
+          "mapping_mode": "linear",
+          "physical_blocks": [
+            {
+              "k_abs_max": 17.75,
+              "physical_end": 256,
+              "physical_start": 0,
+              "v_abs_max": 17.75,
+              "valid_nonzero": true
+            },
+            {
+              "k_abs_max": 10.875,
+              "physical_end": 512,
+              "physical_start": 256,
+              "v_abs_max": 6.28125,
+              "valid_nonzero": true
+            },
+            {
+              "k_abs_max": 10.875,
+              "physical_end": 768,
+              "physical_start": 512,
+              "v_abs_max": 5.875,
+              "valid_nonzero": true
+            },
+            {
+              "k_abs_max": 11.0625,
+              "physical_end": 1024,
+              "physical_start": 768,
+              "v_abs_max": 5.6875,
+              "valid_nonzero": true
+            },
+            {
+              "k_abs_max": 0.0,
+              "physical_end": 1088,
+              "physical_start": 1024,
+              "v_abs_max": 0.0,
+              "valid_nonzero": false
+            }
+          ],
+          "physical_summary": {
+            "first_nonzero_start": 0,
+            "last_nonzero_end": 1024,
+            "nonzero_block_count": 4,
+            "nonzero_tokens_capacity": 1024
+          },
+          "session_seq_len": 1024
+        }
+      ],
+      "logical_regions": {
+        "block_tokens": 256,
+        "note": "logical ranges are not physical cache ranges unless mapping_mode is linear.",
+        "recent_logical": {
+          "end": 1024,
+          "start": 0
+        },
+        "selected_old_logical": {
+          "end": 0,
+          "start": 0
+        },
+        "unrelated_old_logical": {
+          "end": 0,
+          "start": 0
+        }
+      },
+      "session_seq_len": 1024,
+      "target_tokens": 1024
+    }
+  ],
+  "targets": [
+    512,
+    1024
+  ]
+}

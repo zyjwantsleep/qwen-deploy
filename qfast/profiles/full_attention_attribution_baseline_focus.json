@@ -1,0 +1,355 @@
+{
+  "cases": [
+    {
+      "cache_dtype": "fp32",
+      "kv_cache_dtype_code": 1,
+      "rows": [
+        {
+          "kv_write_stage_fraction_of_fused": 0.13027304667220196,
+          "mode": 0,
+          "ms_per_call": 0.02192979991377797,
+          "name": "qk_norm_kv_write_baseline",
+          "repeat": 20,
+          "seconds": 0.0004385959982755594,
+          "vs_fused_baseline": 0.13027304667220196
+        },
+        {
+          "mode": 1,
+          "ms_per_call": 0.15955345006659627,
+          "name": "qk_scan_only_baseline",
+          "repeat": 20,
+          "seconds": 0.0031910690013319254,
+          "vs_fused_baseline": 0.947820505839522
+        },
+        {
+          "mode": 2,
+          "ms_per_call": 0.16105180002341513,
+          "name": "qk_scan_plus_global_scores_baseline",
+          "repeat": 20,
+          "seconds": 0.0032210360004683025,
+          "shared_scores_delta_ms": 0.0014983499568188563,
+          "vs_fused_baseline": 0.95672139023534
+        },
+        {
+          "mode": 5,
+          "ms_per_call": 0.1642469498619903,
+          "name": "qk_scan_plus_scores_plus_softmax_baseline",
+          "repeat": 20,
+          "seconds": 0.0032849389972398058,
+          "softmax_delta_ms": 0.003195149838575162,
+          "vs_fused_baseline": 0.9757020423927665
+        },
+        {
+          "mode": 6,
+          "ms_per_call": 0.18122869987564627,
+          "name": "qk_scan_plus_softmax_plus_v_reduce_baseline",
+          "repeat": 20,
+          "seconds": 0.0036245739975129254,
+          "v_reduce_delta_ms": 0.016981750013655983,
+          "vs_fused_baseline": 1.0765814084062593
+        },
+        {
+          "mode": 7,
+          "ms_per_call": 0.18524685001466423,
+          "name": "qk_norm_kv_write_plus_scan_softmax_v_split",
+          "repeat": 20,
+          "seconds": 0.0037049370002932847,
+          "split_vs_fused_delta_ms": 0.016909650003071874,
+          "vs_fused_baseline": 1.1004510589573036
+        },
+        {
+          "mode": 8,
+          "ms_per_call": 0.16833720001159236,
+          "name": "standalone_fused_baseline",
+          "repeat": 20,
+          "seconds": 0.003366744000231847,
+          "vs_fused_baseline": 1.0
+        },
+        {
+          "mode": 9,
+          "ms_per_call": 0.3006848000950413,
+          "name": "standalone_fused_warp1",
+          "repeat": 20,
+          "seconds": 0.006013696001900826,
+          "vs_fused_baseline": 1.78620530740879,
+          "warp1_speedup_vs_baseline": 0.5598460579263863
+        },
+        {
+          "mode": 10,
+          "ms_per_call": 0.2232638500572648,
+          "name": "qk_scan_only_warp1",
+          "repeat": 20,
+          "seconds": 0.004465277001145296,
+          "vs_fused_baseline": 1.3262894359766586
+        }
+      ],
+      "seq_len": 512
+    },
+    {
+      "cache_dtype": "fp32",
+      "kv_cache_dtype_code": 1,
+      "rows": [
+        {
+          "kv_write_stage_fraction_of_fused": 0.015208796398768312,
+          "mode": 0,
+          "ms_per_call": 0.018247250045533292,
+          "name": "qk_norm_kv_write_baseline",
+          "repeat": 20,
+          "seconds": 0.00036494500091066584,
+          "vs_fused_baseline": 0.015208796398768312
+        },
+        {
+          "mode": 1,
+          "ms_per_call": 0.6326131497189635,
+          "name": "qk_scan_only_baseline",
+          "repeat": 20,
+          "seconds": 0.01265226299437927,
+          "vs_fused_baseline": 0.5272731271424883
+        },
+        {
+          "mode": 2,
+          "ms_per_call": 0.6725727500452194,
+          "name": "qk_scan_plus_global_scores_baseline",
+          "repeat": 20,
+          "seconds": 0.013451455000904389,
+          "shared_scores_delta_ms": 0.039959600326255895,
+          "vs_fused_baseline": 0.5605788265778369
+        },
+        {
+          "mode": 5,
+          "ms_per_call": 0.6733543003065279,
+          "name": "qk_scan_plus_scores_plus_softmax_baseline",
+          "repeat": 20,
+          "seconds": 0.013467086006130558,
+          "softmax_delta_ms": 0.0007815502613084391,
+          "vs_fused_baseline": 0.5612302364489125
+        },
+        {
+          "mode": 6,
+          "ms_per_call": 1.2722661998850526,
+          "name": "qk_scan_plus_softmax_plus_v_reduce_baseline",
+          "repeat": 20,
+          "seconds": 0.025445323997701053,
+          "v_reduce_delta_ms": 0.5989118995785248,
+          "vs_fused_baseline": 1.060413900768735
+        },
+        {
+          "mode": 7,
+          "ms_per_call": 1.2778649001120357,
+          "name": "qk_norm_kv_write_plus_scan_softmax_v_split",
+          "repeat": 20,
+          "seconds": 0.025557298002240714,
+          "split_vs_fused_delta_ms": 0.07808225018379744,
+          "vs_fused_baseline": 1.0650803294984035
+        },
+        {
+          "mode": 8,
+          "ms_per_call": 1.1997826499282382,
+          "name": "standalone_fused_baseline",
+          "repeat": 20,
+          "seconds": 0.023995652998564765,
+          "vs_fused_baseline": 1.0
+        },
+        {
+          "mode": 9,
+          "ms_per_call": 2.3599603002367076,
+          "name": "standalone_fused_warp1",
+          "repeat": 20,
+          "seconds": 0.04719920600473415,
+          "vs_fused_baseline": 1.9669898546856484,
+          "warp1_speedup_vs_baseline": 0.5083910309033157
+        },
+        {
+          "mode": 10,
+          "ms_per_call": 0.8933498498663539,
+          "name": "qk_scan_only_warp1",
+          "repeat": 20,
+          "seconds": 0.017866996997327078,
+          "vs_fused_baseline": 0.7445930726867798
+        }
+      ],
+      "seq_len": 2048
+    },
+    {
+      "cache_dtype": "bf16",
+      "kv_cache_dtype_code": 0,
+      "rows": [
+        {
+          "kv_write_stage_fraction_of_fused": 0.2760327722960194,
+          "mode": 0,
+          "ms_per_call": 0.04675185009546112,
+          "name": "qk_norm_kv_write_baseline",
+          "repeat": 20,
+          "seconds": 0.0009350370019092225,
+          "vs_fused_baseline": 0.2760327722960194
+        },
+        {
+          "mode": 1,
+          "ms_per_call": 0.16019019967643544,
+          "name": "qk_scan_only_baseline",
+          "repeat": 20,
+          "seconds": 0.003203803993528709,
+          "vs_fused_baseline": 0.9457966865707469
+        },
+        {
+          "mode": 2,
+          "ms_per_call": 0.15969524974934757,
+          "name": "qk_scan_plus_global_scores_baseline",
+          "repeat": 20,
+          "seconds": 0.0031939049949869514,
+          "shared_scores_delta_ms": -0.0004949499270878732,
+          "vs_fused_baseline": 0.942874397928847
+        },
+        {
+          "mode": 5,
+          "ms_per_call": 0.1642133000132162,
+          "name": "qk_scan_plus_scores_plus_softmax_baseline",
+          "repeat": 20,
+          "seconds": 0.0032842660002643242,
+          "softmax_delta_ms": 0.004518050263868645,
+          "vs_fused_baseline": 0.9695499185159884
+        },
+        {
+          "mode": 6,
+          "ms_per_call": 0.1808520501072053,
+          "name": "qk_scan_plus_softmax_plus_v_reduce_baseline",
+          "repeat": 20,
+          "seconds": 0.0036170410021441057,
+          "v_reduce_delta_ms": 0.016638750093989074,
+          "vs_fused_baseline": 1.0677886043991456
+        },
+        {
+          "mode": 7,
+          "ms_per_call": 0.18580899995868094,
+          "name": "qk_norm_kv_write_plus_scan_softmax_v_split",
+          "repeat": 20,
+          "seconds": 0.003716179999173619,
+          "split_vs_fused_delta_ms": 0.016438349848613143,
+          "vs_fused_baseline": 1.097055480615623
+        },
+        {
+          "mode": 8,
+          "ms_per_call": 0.1693706501100678,
+          "name": "standalone_fused_baseline",
+          "repeat": 20,
+          "seconds": 0.003387413002201356,
+          "vs_fused_baseline": 1.0
+        },
+        {
+          "mode": 9,
+          "ms_per_call": 0.28868445006082766,
+          "name": "standalone_fused_warp1",
+          "repeat": 20,
+          "seconds": 0.005773689001216553,
+          "vs_fused_baseline": 1.7044538110541714,
+          "warp1_speedup_vs_baseline": 0.5866982100157467
+        },
+        {
+          "mode": 10,
+          "ms_per_call": 0.21444304984470364,
+          "name": "qk_scan_only_warp1",
+          "repeat": 20,
+          "seconds": 0.004288860996894073,
+          "vs_fused_baseline": 1.266116943551583
+        }
+      ],
+      "seq_len": 512
+    },
+    {
+      "cache_dtype": "bf16",
+      "kv_cache_dtype_code": 0,
+      "rows": [
+        {
+          "kv_write_stage_fraction_of_fused": 0.02313669246751145,
+          "mode": 0,
+          "ms_per_call": 0.01757649988576304,
+          "name": "qk_norm_kv_write_baseline",
+          "repeat": 20,
+          "seconds": 0.00035152999771526083,
+          "vs_fused_baseline": 0.02313669246751145
+        },
+        {
+          "mode": 1,
+          "ms_per_call": 0.7070444502460305,
+          "name": "qk_scan_only_baseline",
+          "repeat": 20,
+          "seconds": 0.01414088900492061,
+          "vs_fused_baseline": 0.9307126056111789
+        },
+        {
+          "mode": 2,
+          "ms_per_call": 0.7055475998640759,
+          "name": "qk_scan_plus_global_scores_baseline",
+          "repeat": 20,
+          "seconds": 0.014110951997281518,
+          "shared_scores_delta_ms": -0.001496850381954573,
+          "vs_fused_baseline": 0.9287422379508228
+        },
+        {
+          "mode": 5,
+          "ms_per_call": 0.7117389002814889,
+          "name": "qk_scan_plus_scores_plus_softmax_baseline",
+          "repeat": 20,
+          "seconds": 0.014234778005629778,
+          "softmax_delta_ms": 0.006191300417413004,
+          "vs_fused_baseline": 0.9368921093508555
+        },
+        {
+          "mode": 6,
+          "ms_per_call": 0.8522179999999935,
+          "name": "qk_scan_plus_softmax_plus_v_reduce_baseline",
+          "repeat": 20,
+          "seconds": 0.01704435999999987,
+          "v_reduce_delta_ms": 0.14047909971850459,
+          "vs_fused_baseline": 1.1218107080152342
+        },
+        {
+          "mode": 7,
+          "ms_per_call": 0.8733171998756006,
+          "name": "qk_norm_kv_write_plus_scan_softmax_v_split",
+          "repeat": 20,
+          "seconds": 0.017466343997512013,
+          "split_vs_fused_delta_ms": 0.1136364498961484,
+          "vs_fused_baseline": 1.149584479926893
+        },
+        {
+          "mode": 8,
+          "ms_per_call": 0.7596807499794522,
+          "name": "standalone_fused_baseline",
+          "repeat": 20,
+          "seconds": 0.015193614999589045,
+          "vs_fused_baseline": 1.0
+        },
+        {
+          "mode": 9,
+          "ms_per_call": 1.4719732000230579,
+          "name": "standalone_fused_warp1",
+          "repeat": 20,
+          "seconds": 0.029439464000461157,
+          "vs_fused_baseline": 1.9376207703866022,
+          "warp1_speedup_vs_baseline": 0.516096862339309
+        },
+        {
+          "mode": 10,
+          "ms_per_call": 0.9906462000799365,
+          "name": "qk_scan_only_warp1",
+          "repeat": 20,
+          "seconds": 0.01981292400159873,
+          "vs_fused_baseline": 1.3040296204777222
+        }
+      ],
+      "seq_len": 2048
+    }
+  ],
+  "head_dim": 256,
+  "heads": 16,
+  "kv_heads": 4,
+  "mode": "qfast-full-attention-attribution-profile",
+  "notes": {
+    "bf16_cache": "matches the default runtime KV cache storage more closely than the older standalone FP32-only profile",
+    "default_warp1_decode_path": "disabled unless QFAST_FULL_ATTN_WARP1_MIN_SEQ is set to a positive threshold",
+    "mode_0": "q/k norm plus current-token KV write on the fused baseline path",
+    "mode_7": "split path that adds q/k norm plus current-token KV write before QK scores, softmax, and V reduce"
+  },
+  "repeat": 20
+}

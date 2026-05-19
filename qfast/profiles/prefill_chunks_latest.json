@@ -1,0 +1,413 @@
+{
+  "chunk_count": 16,
+  "chunk_size": 64,
+  "chunked_prefill": {
+    "chunks": [
+      {
+        "index": 0,
+        "ms_per_token": 7.320011156252804,
+        "notes": "measured with qfast mixed full32 chunk prefill API",
+        "seconds": 0.46848071400017943,
+        "seq_end": 64,
+        "seq_start": 0,
+        "tokens": 64
+      },
+      {
+        "index": 1,
+        "ms_per_token": 7.210767749995739,
+        "notes": "measured with qfast mixed full32 chunk prefill API",
+        "seconds": 0.4614891359997273,
+        "seq_end": 128,
+        "seq_start": 64,
+        "tokens": 64
+      },
+      {
+        "index": 2,
+        "ms_per_token": 7.248570843785274,
+        "notes": "measured with qfast mixed full32 chunk prefill API",
+        "seconds": 0.4639085340022575,
+        "seq_end": 192,
+        "seq_start": 128,
+        "tokens": 64
+      },
+      {
+        "index": 3,
+        "ms_per_token": 7.465251156247632,
+        "notes": "measured with qfast mixed full32 chunk prefill API",
+        "seconds": 0.47777607399984845,
+        "seq_end": 256,
+        "seq_start": 192,
+        "tokens": 64
+      },
+      {
+        "index": 4,
+        "ms_per_token": 7.59862435938885,
+        "notes": "measured with qfast mixed full32 chunk prefill API",
+        "seconds": 0.4863119590008864,
+        "seq_end": 320,
+        "seq_start": 256,
+        "tokens": 64
+      },
+      {
+        "index": 5,
+        "ms_per_token": 7.715236281228499,
+        "notes": "measured with qfast mixed full32 chunk prefill API",
+        "seconds": 0.49377512199862394,
+        "seq_end": 384,
+        "seq_start": 320,
+        "tokens": 64
+      },
+      {
+        "index": 6,
+        "ms_per_token": 19.389249437494982,
+        "notes": "measured with qfast mixed full32 chunk prefill API",
+        "seconds": 1.2409119639996788,
+        "seq_end": 448,
+        "seq_start": 384,
+        "tokens": 64
+      },
+      {
+        "index": 7,
+        "ms_per_token": 7.974958390661868,
+        "notes": "measured with qfast mixed full32 chunk prefill API",
+        "seconds": 0.5103973370023596,
+        "seq_end": 512,
+        "seq_start": 448,
+        "tokens": 64
+      },
+      {
+        "index": 8,
+        "ms_per_token": 17.698956843730684,
+        "notes": "measured with qfast mixed full32 chunk prefill API",
+        "seconds": 1.1327332379987638,
+        "seq_end": 576,
+        "seq_start": 512,
+        "tokens": 64
+      },
+      {
+        "index": 9,
+        "ms_per_token": 8.420951484367833,
+        "notes": "measured with qfast mixed full32 chunk prefill API",
+        "seconds": 0.5389408949995413,
+        "seq_end": 640,
+        "seq_start": 576,
+        "tokens": 64
+      },
+      {
+        "index": 10,
+        "ms_per_token": 8.615572109363256,
+        "notes": "measured with qfast mixed full32 chunk prefill API",
+        "seconds": 0.5513966149992484,
+        "seq_end": 704,
+        "seq_start": 640,
+        "tokens": 64
+      },
+      {
+        "index": 11,
+        "ms_per_token": 8.737129703092705,
+        "notes": "measured with qfast mixed full32 chunk prefill API",
+        "seconds": 0.5591763009979331,
+        "seq_end": 768,
+        "seq_start": 704,
+        "tokens": 64
+      },
+      {
+        "index": 12,
+        "ms_per_token": 8.82832806252054,
+        "notes": "measured with qfast mixed full32 chunk prefill API",
+        "seconds": 0.5650129960013146,
+        "seq_end": 832,
+        "seq_start": 768,
+        "tokens": 64
+      },
+      {
+        "index": 13,
+        "ms_per_token": 9.040346609367589,
+        "notes": "measured with qfast mixed full32 chunk prefill API",
+        "seconds": 0.5785821829995257,
+        "seq_end": 896,
+        "seq_start": 832,
+        "tokens": 64
+      },
+      {
+        "index": 14,
+        "ms_per_token": 9.139618578103637,
+        "notes": "measured with qfast mixed full32 chunk prefill API",
+        "seconds": 0.5849355889986327,
+        "seq_end": 960,
+        "seq_start": 896,
+        "tokens": 64
+      },
+      {
+        "index": 15,
+        "ms_per_token": 9.245438718778587,
+        "notes": "measured with qfast mixed full32 chunk prefill API",
+        "seconds": 0.5917080780018296,
+        "seq_end": 1024,
+        "seq_start": 960,
+        "tokens": 64
+      }
+    ],
+    "ms_per_token": 9.478199639648466,
+    "seconds": 9.705676431000029,
+    "tokens_per_second": 105.5052687239123
+  },
+  "chunks": [
+    {
+      "estimated_full_attention_ms_per_token": null,
+      "estimated_linear_attention_ms_per_token": null,
+      "index": 0,
+      "ms_per_token": 35.09549848433835,
+      "notes": "measured with token-by-token append_tokens to expose decode-style prefill cost",
+      "seconds": 2.2461119029976544,
+      "seq_end": 64,
+      "seq_start": 0,
+      "tokens": 64
+    },
+    {
+      "estimated_full_attention_ms_per_token": null,
+      "estimated_linear_attention_ms_per_token": null,
+      "index": 1,
+      "ms_per_token": 26.664446046879675,
+      "notes": "measured with token-by-token append_tokens to expose decode-style prefill cost",
+      "seconds": 1.7065245470002992,
+      "seq_end": 128,
+      "seq_start": 64,
+      "tokens": 64
+    },
+    {
+      "estimated_full_attention_ms_per_token": null,
+      "estimated_linear_attention_ms_per_token": null,
+      "index": 2,
+      "ms_per_token": 25.572070062537477,
+      "notes": "measured with token-by-token append_tokens to expose decode-style prefill cost",
+      "seconds": 1.6366124840023986,
+      "seq_end": 192,
+      "seq_start": 128,
+      "tokens": 64
+    },
+    {
+      "estimated_full_attention_ms_per_token": null,
+      "estimated_linear_attention_ms_per_token": null,
+      "index": 3,
+      "ms_per_token": 25.690976484327166,
+      "notes": "measured with token-by-token append_tokens to expose decode-style prefill cost",
+      "seconds": 1.6442224949969386,
+      "seq_end": 256,
+      "seq_start": 192,
+      "tokens": 64
+    },
+    {
+      "estimated_full_attention_ms_per_token": null,
+      "estimated_linear_attention_ms_per_token": null,
+      "index": 4,
+      "ms_per_token": 40.04019737504905,
+      "notes": "measured with token-by-token append_tokens to expose decode-style prefill cost",
+      "seconds": 2.562572632003139,
+      "seq_end": 320,
+      "seq_start": 256,
+      "tokens": 64
+    },
+    {
+      "estimated_full_attention_ms_per_token": null,
+      "estimated_linear_attention_ms_per_token": null,
+      "index": 5,
+      "ms_per_token": 45.78093901562852,
+      "notes": "measured with token-by-token append_tokens to expose decode-style prefill cost",
+      "seconds": 2.929980097000225,
+      "seq_end": 384,
+      "seq_start": 320,
+      "tokens": 64
+    },
+    {
+      "estimated_full_attention_ms_per_token": null,
+      "estimated_linear_attention_ms_per_token": null,
+      "index": 6,
+      "ms_per_token": 26.536729593715336,
+      "notes": "measured with token-by-token append_tokens to expose decode-style prefill cost",
+      "seconds": 1.6983506939977815,
+      "seq_end": 448,
+      "seq_start": 384,
+      "tokens": 64
+    },
+    {
+      "estimated_full_attention_ms_per_token": null,
+      "estimated_linear_attention_ms_per_token": null,
+      "index": 7,
+      "ms_per_token": 26.357725265597765,
+      "notes": "measured with token-by-token append_tokens to expose decode-style prefill cost",
+      "seconds": 1.686894416998257,
+      "seq_end": 512,
+      "seq_start": 448,
+      "tokens": 64
+    },
+    {
+      "estimated_full_attention_ms_per_token": null,
+      "estimated_linear_attention_ms_per_token": null,
+      "index": 8,
+      "ms_per_token": 26.645601140614872,
+      "notes": "measured with token-by-token append_tokens to expose decode-style prefill cost",
+      "seconds": 1.7053184729993518,
+      "seq_end": 576,
+      "seq_start": 512,
+      "tokens": 64
+    },
+    {
+      "estimated_full_attention_ms_per_token": null,
+      "estimated_linear_attention_ms_per_token": null,
+      "index": 9,
+      "ms_per_token": 26.883897140635327,
+      "notes": "measured with token-by-token append_tokens to expose decode-style prefill cost",
+      "seconds": 1.720569417000661,
+      "seq_end": 640,
+      "seq_start": 576,
+      "tokens": 64
+    },
+    {
+      "estimated_full_attention_ms_per_token": null,
+      "estimated_linear_attention_ms_per_token": null,
+      "index": 10,
+      "ms_per_token": 27.102498124975227,
+      "notes": "measured with token-by-token append_tokens to expose decode-style prefill cost",
+      "seconds": 1.7345598799984145,
+      "seq_end": 704,
+      "seq_start": 640,
+      "tokens": 64
+    },
+    {
+      "estimated_full_attention_ms_per_token": null,
+      "estimated_linear_attention_ms_per_token": null,
+      "index": 11,
+      "ms_per_token": 27.385734046902144,
+      "notes": "measured with token-by-token append_tokens to expose decode-style prefill cost",
+      "seconds": 1.7526869790017372,
+      "seq_end": 768,
+      "seq_start": 704,
+      "tokens": 64
+    },
+    {
+      "estimated_full_attention_ms_per_token": null,
+      "estimated_linear_attention_ms_per_token": null,
+      "index": 12,
+      "ms_per_token": 27.61020415624671,
+      "notes": "measured with token-by-token append_tokens to expose decode-style prefill cost",
+      "seconds": 1.7670530659997894,
+      "seq_end": 832,
+      "seq_start": 768,
+      "tokens": 64
+    },
+    {
+      "estimated_full_attention_ms_per_token": null,
+      "estimated_linear_attention_ms_per_token": null,
+      "index": 13,
+      "ms_per_token": 27.837716781220934,
+      "notes": "measured with token-by-token append_tokens to expose decode-style prefill cost",
+      "seconds": 1.7816138739981398,
+      "seq_end": 896,
+      "seq_start": 832,
+      "tokens": 64
+    },
+    {
+      "estimated_full_attention_ms_per_token": null,
+      "estimated_linear_attention_ms_per_token": null,
+      "index": 14,
+      "ms_per_token": 28.066720406229706,
+      "notes": "measured with token-by-token append_tokens to expose decode-style prefill cost",
+      "seconds": 1.7962701059987012,
+      "seq_end": 960,
+      "seq_start": 896,
+      "tokens": 64
+    },
+    {
+      "estimated_full_attention_ms_per_token": null,
+      "estimated_linear_attention_ms_per_token": null,
+      "index": 15,
+      "ms_per_token": 28.36325920316085,
+      "notes": "measured with token-by-token append_tokens to expose decode-style prefill cost",
+      "seconds": 1.8152485890022945,
+      "seq_end": 1024,
+      "seq_start": 960,
+      "tokens": 64
+    }
+  ],
+  "interpretation": {
+    "chunked_last_over_first": 1.2630361513699428,
+    "chunked_ms_per_token": 9.478199639648466,
+    "chunked_vs_token_by_token_speedup": 3.110007152060908,
+    "likely_bottleneck": "attention/KV scan may be degenerating with sequence length",
+    "next_instrumentation": "add CUDA-event timers around per-layer prefill stages or Nsight markers to split QKV/O, RoPE, KV write, full-attention scan, MLP, residual, and normalization",
+    "not_yet_separated": [
+      "RoPE",
+      "KV cache write",
+      "mask/scale",
+      "residual",
+      "SiLU/mul inside fused MLP"
+    ],
+    "prefill_shape": "later chunks are much slower; inspect attention/KV scan first",
+    "token_by_token_ms_per_token": 29.47726866796785
+  },
+  "layer_counts": {
+    "full_attention": 8,
+    "linear_attention": 24,
+    "total": 32
+  },
+  "linear_prefix_first3_layers": [
+    {
+      "index": 0,
+      "layers": 3,
+      "ms_per_token": 0.566067078125343,
+      "ms_per_token_per_layer": 0.18868902604178098,
+      "seconds": 0.03622829300002195,
+      "seq_end": 64,
+      "seq_start": 0,
+      "tokens": 64
+    },
+    {
+      "index": 1,
+      "layers": 3,
+      "ms_per_token": 0.547824218756432,
+      "ms_per_token_per_layer": 0.18260807291881065,
+      "seconds": 0.035060750000411645,
+      "seq_end": 128,
+      "seq_start": 64,
+      "tokens": 64
+    },
+    {
+      "index": 2,
+      "layers": 3,
+      "ms_per_token": 0.5458907031083982,
+      "ms_per_token_per_layer": 0.1819635677027994,
+      "seconds": 0.03493700499893748,
+      "seq_end": 192,
+      "seq_start": 128,
+      "tokens": 64
+    },
+    {
+      "index": 3,
+      "layers": 3,
+      "ms_per_token": 0.5537163906410569,
+      "ms_per_token_per_layer": 0.18457213021368565,
+      "seconds": 0.035437849001027644,
+      "seq_end": 256,
+      "seq_start": 192,
+      "tokens": 64
+    }
+  ],
+  "prompt_actual_tokens": 1024,
+  "prompt_target_tokens": 1024,
+  "token_by_token_prefill": {
+    "ms_per_token": 29.47726866796785,
+    "seconds": 30.184723115999077,
+    "tokens_per_second": 33.92444568945674
+  },
+  "trend_chunked": {
+    "first_chunk_ms_per_token": 7.320011156252804,
+    "last_chunk_ms_per_token": 9.245438718778587,
+    "last_over_first": 1.2630361513699428
+  },
+  "trend_token_by_token": {
+    "first_chunk_ms_per_token": 35.09549848433835,
+    "last_chunk_ms_per_token": 28.36325920316085,
+    "last_over_first": 0.8081737096801228
+  }
+}

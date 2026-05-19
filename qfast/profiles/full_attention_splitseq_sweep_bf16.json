@@ -1,0 +1,216 @@
+{
+  "cases": [
+    {
+      "cache_dtype": "bf16",
+      "kv_cache_dtype_code": 0,
+      "rows": [
+        {
+          "check_scores_against_mode": 2,
+          "mode": 2,
+          "ms_per_call": 0.3115313000307651,
+          "name": "qk_scan_plus_global_scores_baseline",
+          "repeat": 50,
+          "score_max_abs_err": 0.0,
+          "score_mean_abs_err": 0.0,
+          "seconds": 0.015576565001538256
+        },
+        {
+          "check_scores_against_mode": 2,
+          "mode": 6,
+          "ms_per_call": 0.34477043998776935,
+          "name": "qk_scan_plus_softmax_plus_v_reduce_baseline",
+          "repeat": 50,
+          "score_max_abs_err": 15.83095645904541,
+          "score_mean_abs_err": 5.904721260070801,
+          "seconds": 0.017238521999388468
+        },
+        {
+          "check_scores_against_mode": 2,
+          "mode": 23,
+          "ms_per_call": 0.041473999954178,
+          "name": "qk_scan_splitseq_tile32",
+          "repeat": 50,
+          "score_max_abs_err": 0.0,
+          "score_mean_abs_err": 0.0,
+          "seconds": 0.0020736999977089
+        },
+        {
+          "check_scores_against_mode": 2,
+          "mode": 24,
+          "ms_per_call": 0.04922037995129358,
+          "name": "qk_scan_splitseq_tile64",
+          "repeat": 50,
+          "score_max_abs_err": 0.0,
+          "score_mean_abs_err": 0.0,
+          "seconds": 0.002461018997564679
+        },
+        {
+          "check_scores_against_mode": 2,
+          "mode": 31,
+          "ms_per_call": 0.07741588000499178,
+          "name": "qk_splitseq_tile32_plus_softmax_v",
+          "repeat": 50,
+          "score_max_abs_err": 15.83095645904541,
+          "score_mean_abs_err": 5.904721260070801,
+          "seconds": 0.003870794000249589
+        },
+        {
+          "check_scores_against_mode": 2,
+          "mode": 32,
+          "ms_per_call": 0.08664788001624402,
+          "name": "qk_splitseq_tile64_plus_softmax_v",
+          "repeat": 50,
+          "score_max_abs_err": 15.83095645904541,
+          "score_mean_abs_err": 5.904721260070801,
+          "seconds": 0.004332394000812201
+        }
+      ],
+      "seq_len": 1024
+    },
+    {
+      "cache_dtype": "bf16",
+      "kv_cache_dtype_code": 0,
+      "rows": [
+        {
+          "check_scores_against_mode": 2,
+          "mode": 2,
+          "ms_per_call": 0.6182252000144217,
+          "name": "qk_scan_plus_global_scores_baseline",
+          "repeat": 50,
+          "score_max_abs_err": 0.0,
+          "score_mean_abs_err": 0.0,
+          "seconds": 0.030911260000721086
+        },
+        {
+          "check_scores_against_mode": 2,
+          "mode": 6,
+          "ms_per_call": 0.7404636800492881,
+          "name": "qk_scan_plus_softmax_plus_v_reduce_baseline",
+          "repeat": 50,
+          "score_max_abs_err": 15.47756576538086,
+          "score_mean_abs_err": 6.094819068908691,
+          "seconds": 0.037023184002464404
+        },
+        {
+          "check_scores_against_mode": 2,
+          "mode": 23,
+          "ms_per_call": 0.06750861997716129,
+          "name": "qk_scan_splitseq_tile32",
+          "repeat": 50,
+          "score_max_abs_err": 0.0,
+          "score_mean_abs_err": 0.0,
+          "seconds": 0.0033754309988580644
+        },
+        {
+          "check_scores_against_mode": 2,
+          "mode": 24,
+          "ms_per_call": 0.0758569200115744,
+          "name": "qk_scan_splitseq_tile64",
+          "repeat": 50,
+          "score_max_abs_err": 0.0,
+          "score_mean_abs_err": 0.0,
+          "seconds": 0.00379284600057872
+        },
+        {
+          "check_scores_against_mode": 2,
+          "mode": 31,
+          "ms_per_call": 0.13726771998335607,
+          "name": "qk_splitseq_tile32_plus_softmax_v",
+          "repeat": 50,
+          "score_max_abs_err": 15.47756576538086,
+          "score_mean_abs_err": 6.094819068908691,
+          "seconds": 0.006863385999167804
+        },
+        {
+          "check_scores_against_mode": 2,
+          "mode": 32,
+          "ms_per_call": 0.14459026002441533,
+          "name": "qk_splitseq_tile64_plus_softmax_v",
+          "repeat": 50,
+          "score_max_abs_err": 15.47756576538086,
+          "score_mean_abs_err": 6.094819068908691,
+          "seconds": 0.0072295130012207665
+        }
+      ],
+      "seq_len": 2048
+    },
+    {
+      "cache_dtype": "bf16",
+      "kv_cache_dtype_code": 0,
+      "rows": [
+        {
+          "check_scores_against_mode": 2,
+          "mode": 2,
+          "ms_per_call": 1.5742651999607915,
+          "name": "qk_scan_plus_global_scores_baseline",
+          "repeat": 50,
+          "score_max_abs_err": 0.0,
+          "score_mean_abs_err": 0.0,
+          "seconds": 0.07871325999803958
+        },
+        {
+          "check_scores_against_mode": 2,
+          "mode": 6,
+          "ms_per_call": 2.8535253799782367,
+          "name": "qk_scan_plus_softmax_plus_v_reduce_baseline",
+          "repeat": 50,
+          "score_max_abs_err": 14.855616569519043,
+          "score_mean_abs_err": 5.882892608642578,
+          "seconds": 0.14267626899891184
+        },
+        {
+          "check_scores_against_mode": 2,
+          "mode": 23,
+          "ms_per_call": 0.14296395995188504,
+          "name": "qk_scan_splitseq_tile32",
+          "repeat": 50,
+          "score_max_abs_err": 0.0,
+          "score_mean_abs_err": 0.0,
+          "seconds": 0.007148197997594252
+        },
+        {
+          "check_scores_against_mode": 2,
+          "mode": 24,
+          "ms_per_call": 0.14817547998973168,
+          "name": "qk_scan_splitseq_tile64",
+          "repeat": 50,
+          "score_max_abs_err": 0.0,
+          "score_mean_abs_err": 0.0,
+          "seconds": 0.007408773999486584
+        },
+        {
+          "check_scores_against_mode": 2,
+          "mode": 31,
+          "ms_per_call": 0.5048145400360227,
+          "name": "qk_splitseq_tile32_plus_softmax_v",
+          "repeat": 50,
+          "score_max_abs_err": 14.855616569519043,
+          "score_mean_abs_err": 5.882892608642578,
+          "seconds": 0.025240727001801133
+        },
+        {
+          "check_scores_against_mode": 2,
+          "mode": 32,
+          "ms_per_call": 0.5045714799780399,
+          "name": "qk_splitseq_tile64_plus_softmax_v",
+          "repeat": 50,
+          "score_max_abs_err": 14.855616569519043,
+          "score_mean_abs_err": 5.882892608642578,
+          "seconds": 0.025228573998901993
+        }
+      ],
+      "seq_len": 4096
+    }
+  ],
+  "head_dim": 256,
+  "heads": 16,
+  "kv_heads": 4,
+  "mode": "qfast-full-attention-attribution-profile",
+  "notes": {
+    "bf16_cache": "matches the default runtime KV cache storage more closely than the older standalone FP32-only profile",
+    "default_warp1_decode_path": "disabled unless QFAST_FULL_ATTN_WARP1_MIN_SEQ is set to a positive threshold",
+    "mode_0": "q/k norm plus current-token KV write on the fused baseline path",
+    "mode_7": "split path that adds q/k norm plus current-token KV write before QK scores, softmax, and V reduce"
+  },
+  "repeat": 50
+}

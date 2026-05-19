@@ -1,0 +1,627 @@
+{
+  "chunk_count": 1,
+  "chunk_size": 64,
+  "layers": 4,
+  "mode": "qfast-prefill-events-profile",
+  "profile_note": "Full-attention detail records are profiling probes. They split the fused attention kernel into QK norm/RoPE bucket, KV write, QK scores, softmax, and V accumulate for bottleneck attribution; wall time includes probe overhead.",
+  "prompt_actual_tokens": 64,
+  "prompt_target_tokens": 64,
+  "recommendation": {
+    "first_priority": "int4_tile8x64_fused_dequant_matmul",
+    "priority_order": [
+      {
+        "share": 0.47796968722383093,
+        "target": "int4_tile8x64_fused_dequant_matmul"
+      },
+      {
+        "share": 0.16637276102097218,
+        "target": "linear_attention_chunk_scan"
+      },
+      {
+        "share": 0.010016152913812502,
+        "target": "small_op_fusion"
+      },
+      {
+        "share": 0.0,
+        "target": "qkv_rope_kv_write_attention"
+      }
+    ],
+    "shares": {
+      "int4_projection_family": 0.47796968722383093,
+      "linear_attention_scan": 0.16637276102097218,
+      "rope_kv_write_attention": 0.0,
+      "small_ops": 0.010016152913812502
+    }
+  },
+  "records": [
+    {
+      "chunk_index": 0,
+      "layer": -1,
+      "layer_type": -1,
+      "layer_type_name": "none",
+      "ms": 7.074944019317627,
+      "op": 0,
+      "op_name": "embedding",
+      "seq_end": 64,
+      "seq_start": 0,
+      "tokens": 64
+    },
+    {
+      "chunk_index": 0,
+      "layer": 0,
+      "layer_type": 0,
+      "layer_type_name": "linear_attention",
+      "ms": 0.16412800550460815,
+      "op": 2,
+      "op_name": "input_norm",
+      "seq_end": 64,
+      "seq_start": 0,
+      "tokens": 64
+    },
+    {
+      "chunk_index": 0,
+      "layer": 0,
+      "layer_type": 0,
+      "layer_type_name": "linear_attention",
+      "ms": 2.64300799369812,
+      "op": 3,
+      "op_name": "int4_qkv_z_projection",
+      "seq_end": 64,
+      "seq_start": 0,
+      "tokens": 64
+    },
+    {
+      "chunk_index": 0,
+      "layer": 0,
+      "layer_type": 0,
+      "layer_type_name": "linear_attention",
+      "ms": 0.1563519984483719,
+      "op": 4,
+      "op_name": "int4_a_b_projection",
+      "seq_end": 64,
+      "seq_start": 0,
+      "tokens": 64
+    },
+    {
+      "chunk_index": 0,
+      "layer": 0,
+      "layer_type": 0,
+      "layer_type_name": "linear_attention",
+      "ms": 3.6552960872650146,
+      "op": 5,
+      "op_name": "linear_attention_scan",
+      "seq_end": 64,
+      "seq_start": 0,
+      "tokens": 64
+    },
+    {
+      "chunk_index": 0,
+      "layer": 0,
+      "layer_type": 0,
+      "layer_type_name": "linear_attention",
+      "ms": 1.0533440113067627,
+      "op": 6,
+      "op_name": "int4_o_projection",
+      "seq_end": 64,
+      "seq_start": 0,
+      "tokens": 64
+    },
+    {
+      "chunk_index": 0,
+      "layer": 0,
+      "layer_type": 0,
+      "layer_type_name": "linear_attention",
+      "ms": 0.13391999900341034,
+      "op": 7,
+      "op_name": "residual_norm",
+      "seq_end": 64,
+      "seq_start": 0,
+      "tokens": 64
+    },
+    {
+      "chunk_index": 0,
+      "layer": 0,
+      "layer_type": 0,
+      "layer_type_name": "linear_attention",
+      "ms": 2.645792007446289,
+      "op": 8,
+      "op_name": "int4_gate_up_silu",
+      "seq_end": 64,
+      "seq_start": 0,
+      "tokens": 64
+    },
+    {
+      "chunk_index": 0,
+      "layer": 0,
+      "layer_type": 0,
+      "layer_type_name": "linear_attention",
+      "ms": 2.569727897644043,
+      "op": 9,
+      "op_name": "int4_down",
+      "seq_end": 64,
+      "seq_start": 0,
+      "tokens": 64
+    },
+    {
+      "chunk_index": 0,
+      "layer": 0,
+      "layer_type": 0,
+      "layer_type_name": "linear_attention",
+      "ms": 0.01696000061929226,
+      "op": 10,
+      "op_name": "down_residual",
+      "seq_end": 64,
+      "seq_start": 0,
+      "tokens": 64
+    },
+    {
+      "chunk_index": 0,
+      "layer": 0,
+      "layer_type": 0,
+      "layer_type_name": "linear_attention",
+      "ms": 13.60927963256836,
+      "op": 1,
+      "op_name": "layer_total",
+      "seq_end": 64,
+      "seq_start": 0,
+      "tokens": 64
+    },
+    {
+      "chunk_index": 0,
+      "layer": 1,
+      "layer_type": 0,
+      "layer_type_name": "linear_attention",
+      "ms": 0.02143999934196472,
+      "op": 2,
+      "op_name": "input_norm",
+      "seq_end": 64,
+      "seq_start": 0,
+      "tokens": 64
+    },
+    {
+      "chunk_index": 0,
+      "layer": 1,
+      "layer_type": 0,
+      "layer_type_name": "linear_attention",
+      "ms": 2.587007999420166,
+      "op": 3,
+      "op_name": "int4_qkv_z_projection",
+      "seq_end": 64,
+      "seq_start": 0,
+      "tokens": 64
+    },
+    {
+      "chunk_index": 0,
+      "layer": 1,
+      "layer_type": 0,
+      "layer_type_name": "linear_attention",
+      "ms": 0.11420799791812897,
+      "op": 4,
+      "op_name": "int4_a_b_projection",
+      "seq_end": 64,
+      "seq_start": 0,
+      "tokens": 64
+    },
+    {
+      "chunk_index": 0,
+      "layer": 1,
+      "layer_type": 0,
+      "layer_type_name": "linear_attention",
+      "ms": 2.969183921813965,
+      "op": 5,
+      "op_name": "linear_attention_scan",
+      "seq_end": 64,
+      "seq_start": 0,
+      "tokens": 64
+    },
+    {
+      "chunk_index": 0,
+      "layer": 1,
+      "layer_type": 0,
+      "layer_type_name": "linear_attention",
+      "ms": 0.9738559722900391,
+      "op": 6,
+      "op_name": "int4_o_projection",
+      "seq_end": 64,
+      "seq_start": 0,
+      "tokens": 64
+    },
+    {
+      "chunk_index": 0,
+      "layer": 1,
+      "layer_type": 0,
+      "layer_type_name": "linear_attention",
+      "ms": 0.07177600264549255,
+      "op": 7,
+      "op_name": "residual_norm",
+      "seq_end": 64,
+      "seq_start": 0,
+      "tokens": 64
+    },
+    {
+      "chunk_index": 0,
+      "layer": 1,
+      "layer_type": 0,
+      "layer_type_name": "linear_attention",
+      "ms": 2.611840009689331,
+      "op": 8,
+      "op_name": "int4_gate_up_silu",
+      "seq_end": 64,
+      "seq_start": 0,
+      "tokens": 64
+    },
+    {
+      "chunk_index": 0,
+      "layer": 1,
+      "layer_type": 0,
+      "layer_type_name": "linear_attention",
+      "ms": 2.4863359928131104,
+      "op": 9,
+      "op_name": "int4_down",
+      "seq_end": 64,
+      "seq_start": 0,
+      "tokens": 64
+    },
+    {
+      "chunk_index": 0,
+      "layer": 1,
+      "layer_type": 0,
+      "layer_type_name": "linear_attention",
+      "ms": 0.018015999346971512,
+      "op": 10,
+      "op_name": "down_residual",
+      "seq_end": 64,
+      "seq_start": 0,
+      "tokens": 64
+    },
+    {
+      "chunk_index": 0,
+      "layer": 1,
+      "layer_type": 0,
+      "layer_type_name": "linear_attention",
+      "ms": 12.4236478805542,
+      "op": 1,
+      "op_name": "layer_total",
+      "seq_end": 64,
+      "seq_start": 0,
+      "tokens": 64
+    },
+    {
+      "chunk_index": 0,
+      "layer": 2,
+      "layer_type": 0,
+      "layer_type_name": "linear_attention",
+      "ms": 0.018592000007629395,
+      "op": 2,
+      "op_name": "input_norm",
+      "seq_end": 64,
+      "seq_start": 0,
+      "tokens": 64
+    },
+    {
+      "chunk_index": 0,
+      "layer": 2,
+      "layer_type": 0,
+      "layer_type_name": "linear_attention",
+      "ms": 2.590912103652954,
+      "op": 3,
+      "op_name": "int4_qkv_z_projection",
+      "seq_end": 64,
+      "seq_start": 0,
+      "tokens": 64
+    },
+    {
+      "chunk_index": 0,
+      "layer": 2,
+      "layer_type": 0,
+      "layer_type_name": "linear_attention",
+      "ms": 0.07308799773454666,
+      "op": 4,
+      "op_name": "int4_a_b_projection",
+      "seq_end": 64,
+      "seq_start": 0,
+      "tokens": 64
+    },
+    {
+      "chunk_index": 0,
+      "layer": 2,
+      "layer_type": 0,
+      "layer_type_name": "linear_attention",
+      "ms": 2.6470720767974854,
+      "op": 5,
+      "op_name": "linear_attention_scan",
+      "seq_end": 64,
+      "seq_start": 0,
+      "tokens": 64
+    },
+    {
+      "chunk_index": 0,
+      "layer": 2,
+      "layer_type": 0,
+      "layer_type_name": "linear_attention",
+      "ms": 0.9718080163002014,
+      "op": 6,
+      "op_name": "int4_o_projection",
+      "seq_end": 64,
+      "seq_start": 0,
+      "tokens": 64
+    },
+    {
+      "chunk_index": 0,
+      "layer": 2,
+      "layer_type": 0,
+      "layer_type_name": "linear_attention",
+      "ms": 0.03984000161290169,
+      "op": 7,
+      "op_name": "residual_norm",
+      "seq_end": 64,
+      "seq_start": 0,
+      "tokens": 64
+    },
+    {
+      "chunk_index": 0,
+      "layer": 2,
+      "layer_type": 0,
+      "layer_type_name": "linear_attention",
+      "ms": 2.6137280464172363,
+      "op": 8,
+      "op_name": "int4_gate_up_silu",
+      "seq_end": 64,
+      "seq_start": 0,
+      "tokens": 64
+    },
+    {
+      "chunk_index": 0,
+      "layer": 2,
+      "layer_type": 0,
+      "layer_type_name": "linear_attention",
+      "ms": 2.545088052749634,
+      "op": 9,
+      "op_name": "int4_down",
+      "seq_end": 64,
+      "seq_start": 0,
+      "tokens": 64
+    },
+    {
+      "chunk_index": 0,
+      "layer": 2,
+      "layer_type": 0,
+      "layer_type_name": "linear_attention",
+      "ms": 0.05084799975156784,
+      "op": 10,
+      "op_name": "down_residual",
+      "seq_end": 64,
+      "seq_start": 0,
+      "tokens": 64
+    },
+    {
+      "chunk_index": 0,
+      "layer": 2,
+      "layer_type": 0,
+      "layer_type_name": "linear_attention",
+      "ms": 12.070079803466797,
+      "op": 1,
+      "op_name": "layer_total",
+      "seq_end": 64,
+      "seq_start": 0,
+      "tokens": 64
+    },
+    {
+      "chunk_index": 0,
+      "layer": 3,
+      "layer_type": 1,
+      "layer_type_name": "full_attention",
+      "ms": 0.022655999287962914,
+      "op": 2,
+      "op_name": "input_norm",
+      "seq_end": 64,
+      "seq_start": 0,
+      "tokens": 64
+    },
+    {
+      "chunk_index": 0,
+      "layer": 3,
+      "layer_type": 1,
+      "layer_type_name": "full_attention",
+      "ms": 12.186816215515137,
+      "op": 11,
+      "op_name": "full_qkv_projection",
+      "seq_end": 64,
+      "seq_start": 0,
+      "tokens": 64
+    },
+    {
+      "chunk_index": 0,
+      "layer": 3,
+      "layer_type": 1,
+      "layer_type_name": "full_attention",
+      "ms": 51.47075271606445,
+      "op": 1,
+      "op_name": "layer_total",
+      "seq_end": 64,
+      "seq_start": 0,
+      "tokens": 64
+    }
+  ],
+  "summary": {
+    "by_chunk": [
+      {
+        "ms": 55.727584425359964,
+        "name": "0",
+        "share": 1.0
+      }
+    ],
+    "by_chunk_layer": [
+      {
+        "ms": 13.038528000935912,
+        "name": "0::0",
+        "share": 0.23396901436485854
+      },
+      {
+        "ms": 12.2094722148031,
+        "name": "0::3",
+        "share": 0.21909207694362098
+      },
+      {
+        "ms": 11.853663895279169,
+        "name": "0::1",
+        "share": 0.212707297786353
+      },
+      {
+        "ms": 11.550976295024157,
+        "name": "0::2",
+        "share": 0.20727573990749995
+      },
+      {
+        "ms": 7.074944019317627,
+        "name": "0::-1",
+        "share": 0.12695587099766756
+      }
+    ],
+    "by_layer_total": [
+      {
+        "ms": 51.47075271606445,
+        "name": "3",
+        "share": 0.5746186461001633
+      },
+      {
+        "ms": 13.60927963256836,
+        "name": "0",
+        "share": 0.15193377644979
+      },
+      {
+        "ms": 12.4236478805542,
+        "name": "1",
+        "share": 0.13869740285576043
+      },
+      {
+        "ms": 12.070079803466797,
+        "name": "2",
+        "share": 0.1347501745942862
+      }
+    ],
+    "by_layer_type_op": [
+      {
+        "ms": 12.186816215515137,
+        "name": "full_attention::full_qkv_projection",
+        "share": 0.21868552784371684
+      },
+      {
+        "ms": 9.271552085876465,
+        "name": "linear_attention::linear_attention_scan",
+        "share": 0.16637276102097218
+      },
+      {
+        "ms": 7.8713600635528564,
+        "name": "linear_attention::int4_gate_up_silu",
+        "share": 0.141247106701629
+      },
+      {
+        "ms": 7.82092809677124,
+        "name": "linear_attention::int4_qkv_z_projection",
+        "share": 0.14034213356666092
+      },
+      {
+        "ms": 7.601151943206787,
+        "name": "linear_attention::int4_down",
+        "share": 0.13639837472926117
+      },
+      {
+        "ms": 7.074944019317627,
+        "name": "none::embedding",
+        "share": 0.12695587099766756
+      },
+      {
+        "ms": 2.999007999897003,
+        "name": "linear_attention::int4_o_projection",
+        "share": 0.05381550323455692
+      },
+      {
+        "ms": 0.3436479941010475,
+        "name": "linear_attention::int4_a_b_projection",
+        "share": 0.006166568991722949
+      },
+      {
+        "ms": 0.24553600326180458,
+        "name": "linear_attention::residual_norm",
+        "share": 0.004406004778309904
+      },
+      {
+        "ms": 0.20416000485420227,
+        "name": "linear_attention::input_norm",
+        "share": 0.003663535876521774
+      },
+      {
+        "ms": 0.08582399971783161,
+        "name": "linear_attention::down_residual",
+        "share": 0.0015400631590766684
+      },
+      {
+        "ms": 0.022655999287962914,
+        "name": "full_attention::input_norm",
+        "share": 0.00040654909990415523
+      }
+    ],
+    "by_op": [
+      {
+        "ms": 12.186816215515137,
+        "name": "full_qkv_projection",
+        "share": 0.21868552784371684
+      },
+      {
+        "ms": 9.271552085876465,
+        "name": "linear_attention_scan",
+        "share": 0.16637276102097218
+      },
+      {
+        "ms": 7.8713600635528564,
+        "name": "int4_gate_up_silu",
+        "share": 0.141247106701629
+      },
+      {
+        "ms": 7.82092809677124,
+        "name": "int4_qkv_z_projection",
+        "share": 0.14034213356666092
+      },
+      {
+        "ms": 7.601151943206787,
+        "name": "int4_down",
+        "share": 0.13639837472926117
+      },
+      {
+        "ms": 7.074944019317627,
+        "name": "embedding",
+        "share": 0.12695587099766756
+      },
+      {
+        "ms": 2.999007999897003,
+        "name": "int4_o_projection",
+        "share": 0.05381550323455692
+      },
+      {
+        "ms": 0.3436479941010475,
+        "name": "int4_a_b_projection",
+        "share": 0.006166568991722949
+      },
+      {
+        "ms": 0.24553600326180458,
+        "name": "residual_norm",
+        "share": 0.004406004778309904
+      },
+      {
+        "ms": 0.22681600414216518,
+        "name": "input_norm",
+        "share": 0.004070084976425929
+      },
+      {
+        "ms": 0.08582399971783161,
+        "name": "down_residual",
+        "share": 0.0015400631590766684
+      }
+    ],
+    "layer_total_ms": 89.57376003265381,
+    "measured_operator_ms": 55.727584425359964
+  },
+  "wall_ms_per_token": 1.5497889531843612,
+  "wall_seconds": 0.09918649300379911
+}

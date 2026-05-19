@@ -1,0 +1,436 @@
+{
+  "mode": "long_context_full_answer_probe",
+  "prompt_tokens": 4331,
+  "max_new_tokens": 1024,
+  "generated_tokens": 48,
+  "ended_by_eos": true,
+  "prefill_seconds": 86.76239910300501,
+  "decode_seconds": 1.4694229540036758,
+  "decode_ms_per_token": 30.612978208409913,
+  "prompt_evidence": {
+    "hits": {
+      "old_codename": true,
+      "old_secret": true,
+      "old_policy": true,
+      "recent_focus": true
+    },
+    "hit_count": 4,
+    "total": 4
+  },
+  "answer_quality": {
+    "hits": {
+      "old_codename": true,
+      "old_secret": true,
+      "old_policy": true,
+      "recent_focus": true
+    },
+    "hit_count": 4,
+    "total": 4
+  },
+  "answer": "<think>\n\n</think>\n\nThe old project codename is AURORA-17 with secret number 7319, the preferred KV policy is recent raw plus old retrieval, and the recent optimization focus is linear projection launch merge.",
+  "kv_state_plan": {
+    "status_counts": {
+      "quantized_candidate": 56,
+      "spilled": 160,
+      "recent_raw": 40
+    },
+    "decision_counts": {
+      "quantize_candidate": 4,
+      "spill_or_summary_only": 24,
+      "keep_recent_raw": 1
+    },
+    "selected_chunk_ids": [
+      "chunk_000001_0_485",
+      "chunk_000006_2461_2944",
+      "chunk_000009_3901_4384",
+      "chunk_000012_5341_5824"
+    ],
+    "selected_decisions": [
+      {
+        "chunk_id": "chunk_000001_0_485",
+        "action": "quantize_candidate",
+        "reason": "retrieval_selected_old",
+        "token_start": 0,
+        "token_end": 485,
+        "kv_block_ids": [
+          0,
+          32,
+          64,
+          96,
+          128,
+          160,
+          192,
+          224
+        ],
+        "physical_ranges": [
+          {
+            "layer": 3,
+            "physical_start": 0,
+            "physical_end": 512
+          },
+          {
+            "layer": 7,
+            "physical_start": 0,
+            "physical_end": 512
+          },
+          {
+            "layer": 11,
+            "physical_start": 0,
+            "physical_end": 512
+          },
+          {
+            "layer": 15,
+            "physical_start": 0,
+            "physical_end": 512
+          },
+          {
+            "layer": 19,
+            "physical_start": 0,
+            "physical_end": 512
+          },
+          {
+            "layer": 23,
+            "physical_start": 0,
+            "physical_end": 512
+          },
+          {
+            "layer": 27,
+            "physical_start": 0,
+            "physical_end": 512
+          },
+          {
+            "layer": 31,
+            "physical_start": 0,
+            "physical_end": 512
+          }
+        ],
+        "retrieval_score": 6.269282102050617
+      },
+      {
+        "chunk_id": "chunk_000006_2461_2944",
+        "action": "quantize_candidate",
+        "reason": "retrieval_selected_old",
+        "token_start": 2461,
+        "token_end": 2944,
+        "kv_block_ids": [
+          4,
+          5,
+          36,
+          37,
+          68,
+          69,
+          100,
+          101,
+          132,
+          133,
+          164,
+          165,
+          196,
+          197,
+          228,
+          229
+        ],
+        "physical_ranges": [
+          {
+            "layer": 3,
+            "physical_start": 2048,
+            "physical_end": 2560
+          },
+          {
+            "layer": 3,
+            "physical_start": 2560,
+            "physical_end": 3072
+          },
+          {
+            "layer": 7,
+            "physical_start": 2048,
+            "physical_end": 2560
+          },
+          {
+            "layer": 7,
+            "physical_start": 2560,
+            "physical_end": 3072
+          },
+          {
+            "layer": 11,
+            "physical_start": 2048,
+            "physical_end": 2560
+          },
+          {
+            "layer": 11,
+            "physical_start": 2560,
+            "physical_end": 3072
+          },
+          {
+            "layer": 15,
+            "physical_start": 2048,
+            "physical_end": 2560
+          },
+          {
+            "layer": 15,
+            "physical_start": 2560,
+            "physical_end": 3072
+          },
+          {
+            "layer": 19,
+            "physical_start": 2048,
+            "physical_end": 2560
+          },
+          {
+            "layer": 19,
+            "physical_start": 2560,
+            "physical_end": 3072
+          },
+          {
+            "layer": 23,
+            "physical_start": 2048,
+            "physical_end": 2560
+          },
+          {
+            "layer": 23,
+            "physical_start": 2560,
+            "physical_end": 3072
+          },
+          {
+            "layer": 27,
+            "physical_start": 2048,
+            "physical_end": 2560
+          },
+          {
+            "layer": 27,
+            "physical_start": 2560,
+            "physical_end": 3072
+          },
+          {
+            "layer": 31,
+            "physical_start": 2048,
+            "physical_end": 2560
+          },
+          {
+            "layer": 31,
+            "physical_start": 2560,
+            "physical_end": 3072
+          }
+        ],
+        "retrieval_score": 0.050282676922999495
+      },
+      {
+        "chunk_id": "chunk_000009_3901_4384",
+        "action": "quantize_candidate",
+        "reason": "retrieval_selected_old",
+        "token_start": 3901,
+        "token_end": 4384,
+        "kv_block_ids": [
+          7,
+          8,
+          39,
+          40,
+          71,
+          72,
+          103,
+          104,
+          135,
+          136,
+          167,
+          168,
+          199,
+          200,
+          231,
+          232
+        ],
+        "physical_ranges": [
+          {
+            "layer": 3,
+            "physical_start": 3584,
+            "physical_end": 4096
+          },
+          {
+            "layer": 3,
+            "physical_start": 4096,
+            "physical_end": 4608
+          },
+          {
+            "layer": 7,
+            "physical_start": 3584,
+            "physical_end": 4096
+          },
+          {
+            "layer": 7,
+            "physical_start": 4096,
+            "physical_end": 4608
+          },
+          {
+            "layer": 11,
+            "physical_start": 3584,
+            "physical_end": 4096
+          },
+          {
+            "layer": 11,
+            "physical_start": 4096,
+            "physical_end": 4608
+          },
+          {
+            "layer": 15,
+            "physical_start": 3584,
+            "physical_end": 4096
+          },
+          {
+            "layer": 15,
+            "physical_start": 4096,
+            "physical_end": 4608
+          },
+          {
+            "layer": 19,
+            "physical_start": 3584,
+            "physical_end": 4096
+          },
+          {
+            "layer": 19,
+            "physical_start": 4096,
+            "physical_end": 4608
+          },
+          {
+            "layer": 23,
+            "physical_start": 3584,
+            "physical_end": 4096
+          },
+          {
+            "layer": 23,
+            "physical_start": 4096,
+            "physical_end": 4608
+          },
+          {
+            "layer": 27,
+            "physical_start": 3584,
+            "physical_end": 4096
+          },
+          {
+            "layer": 27,
+            "physical_start": 4096,
+            "physical_end": 4608
+          },
+          {
+            "layer": 31,
+            "physical_start": 3584,
+            "physical_end": 4096
+          },
+          {
+            "layer": 31,
+            "physical_start": 4096,
+            "physical_end": 4608
+          }
+        ],
+        "retrieval_score": 0.050282676922999495
+      },
+      {
+        "chunk_id": "chunk_000012_5341_5824",
+        "action": "quantize_candidate",
+        "reason": "retrieval_selected_old",
+        "token_start": 5341,
+        "token_end": 5824,
+        "kv_block_ids": [
+          10,
+          11,
+          42,
+          43,
+          74,
+          75,
+          106,
+          107,
+          138,
+          139,
+          170,
+          171,
+          202,
+          203,
+          234,
+          235
+        ],
+        "physical_ranges": [
+          {
+            "layer": 3,
+            "physical_start": 5120,
+            "physical_end": 5632
+          },
+          {
+            "layer": 3,
+            "physical_start": 5632,
+            "physical_end": 6144
+          },
+          {
+            "layer": 7,
+            "physical_start": 5120,
+            "physical_end": 5632
+          },
+          {
+            "layer": 7,
+            "physical_start": 5632,
+            "physical_end": 6144
+          },
+          {
+            "layer": 11,
+            "physical_start": 5120,
+            "physical_end": 5632
+          },
+          {
+            "layer": 11,
+            "physical_start": 5632,
+            "physical_end": 6144
+          },
+          {
+            "layer": 15,
+            "physical_start": 5120,
+            "physical_end": 5632
+          },
+          {
+            "layer": 15,
+            "physical_start": 5632,
+            "physical_end": 6144
+          },
+          {
+            "layer": 19,
+            "physical_start": 5120,
+            "physical_end": 5632
+          },
+          {
+            "layer": 19,
+            "physical_start": 5632,
+            "physical_end": 6144
+          },
+          {
+            "layer": 23,
+            "physical_start": 5120,
+            "physical_end": 5632
+          },
+          {
+            "layer": 23,
+            "physical_start": 5632,
+            "physical_end": 6144
+          },
+          {
+            "layer": 27,
+            "physical_start": 5120,
+            "physical_end": 5632
+          },
+          {
+            "layer": 27,
+            "physical_start": 5632,
+            "physical_end": 6144
+          },
+          {
+            "layer": 31,
+            "physical_start": 5120,
+            "physical_end": 5632
+          },
+          {
+            "layer": 31,
+            "physical_start": 5632,
+            "physical_end": 6144
+          }
+        ],
+        "retrieval_score": 0.050282676922999495
+      }
+    ],
+    "total_logical_tokens": 15988
+  }
+}

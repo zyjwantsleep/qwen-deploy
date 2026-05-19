@@ -1,0 +1,113 @@
+{
+  "created_unix": 1778408857,
+  "endpoint_generate": {
+    "first_logits_seconds_mean": null,
+    "generate_seconds": 0.464645,
+    "generate_tokens_per_second": 34.434923,
+    "gpu_memory_peak_mib": 3852,
+    "new_tokens": 16,
+    "prefill_seconds": 1.042012,
+    "prefill_seconds_mean": null,
+    "prompt_len": 63,
+    "raw": "mode: qfast-session-generate-bench\nprompt: 'Please answer in detail: I want to connect a local large language model to a desktop agent that works for long sessions. It must handle long conversations, tool calls, limited GPU memory, and fast inference. Explain which parts I should optimize first, in priority order, and give a short reason for each item.\\n'\nprompt_len: 63\nnew_tokens: 16\nqfast_path: qfast/qwen35_4b.qfast\nembed_weight_dtype: bf16\nkv_cache_dtype: bf16\nsample: False\nfast_argmax: False\ngraph_argmax: False\nprefill_seconds: 1.042012\ngenerate_seconds: 0.464645\ngenerate_tokens_per_second: 34.434923\ntext: 'Please answer in detail: I want to connect a local large language model to a desktop agent that works for long sessions. It must handle long conversations, tool calls, limited GPU memory, and fast inference. Explain which parts I should optimize first, in priority order, and give a short reason for each item.\\nI want to connect a local LLM to a desktop agent that works for long'\n",
+    "returncode": 0,
+    "ttft_seconds_mean": null,
+    "wall_seconds": 17.516971540000668
+  },
+  "endpoint_ttft": {
+    "first_logits_seconds_mean": 0.005314,
+    "generate_seconds": null,
+    "generate_tokens_per_second": null,
+    "gpu_memory_peak_mib": 3852,
+    "new_tokens": null,
+    "prefill_seconds": null,
+    "prefill_seconds_mean": 0.992493,
+    "prompt_len": 63,
+    "raw": "mode: qfast-prefill-ttft-bench\nprompt: 'Please answer in detail: I want to connect a local large language model to a desktop agent that works for long sessions. It must handle long conversations, tool calls, limited GPU memory, and fast inference. Explain which parts I should optimize first, in priority order, and give a short reason for each item.\\n'\nprompt_len: 63\nrepeat: 3\nqfast_path: qfast/qwen35_4b.qfast\nprefill_seconds_runs: [0.988237, 0.993795, 0.995448]\nfirst_logits_seconds_runs: [0.005687, 0.005231, 0.005025]\nttft_seconds_runs: [0.993923, 0.999026, 1.000473]\nprefill_seconds_mean: 0.992493\nfirst_logits_seconds_mean: 0.005314\nttft_seconds_mean: 0.997808\nnext_ids: [40, 40, 40]\nnext_text: 'I'\n",
+    "returncode": 0,
+    "ttft_seconds_mean": 0.997808,
+    "wall_seconds": 14.495971918000578
+  },
+  "gpu": {
+    "available": true,
+    "raw": "NVIDIA GeForce RTX 5070 Laptop GPU, 8151 MiB, 582.05"
+  },
+  "long_context": [
+    {
+      "actual_prompt_tokens": 1024,
+      "generate": {
+        "first_logits_seconds_mean": null,
+        "generate_seconds": 0.514698,
+        "generate_tokens_per_second": 31.08618,
+        "gpu_memory_peak_mib": 3884,
+        "new_tokens": 16,
+        "prefill_seconds": 17.54497,
+        "prefill_seconds_mean": null,
+        "prompt_len": 1024,
+        "raw": "mode: qfast-session-generate-bench\nprompt: 'This is a profiling prompt for qfast long context. It repeats stable technical text about KV cache, prompt cache, INT4 GEMV, attention latency, and local long-running agent sessions.\\nThis is a profiling prompt for qfast long context. It repeats stable technical text about KV cache, prompt cache, INT4 GEMV, attention latency, and local long-running agent sessions.\\nThis is a profiling prompt for qfast long context. It repeats stable technical text about KV cache, prompt cache, INT4 GEMV, attention latency, and local long-running agent sessions.\\nThis is a profiling prompt for qfast long context. It repeats stable technical text about KV cache, prompt cache, INT4 GEMV, attention latency, and local long-running agent sessions.\\nThis is a profiling prompt for qfast long context. It repeats stable technical text about KV cache, prompt cache, INT4 GEMV, attention latency, and local long-running agent sessions.\\nThis is a profiling prompt for qfast long context. It repeats stable technical text about KV cache, prompt cache, INT4 GEMV, attention latency, and local long-running agent sessions.\\nThis is a profiling prompt for qfast long context. It repeats stable technical text about KV cache, prompt cache, INT4 GEMV, attention latency, and local long-running agent sessions.\\nThis is a profiling prompt for qfast long context. It repeats stable technical text about KV cache, prompt cache, INT4 GEMV, attention latency, and local long-running agent sessions.\\nThis is a profiling prompt for qfast long context. It repeats stable technical text about KV cache, prompt cache, INT4 GEMV, attention latency, and local long-running agent sessions.\\nThis is a profiling prompt for qfast long context. It repeats stable technical text about KV cache, prompt cache, INT4 GEMV, attention latency, and local long-running agent sessions.\\nThis is a profiling prompt for qfast long context. It repeats stable technical text about KV cache, prompt cache, INT4 GEMV, attention latency, and local long-running agent sessions.\\nThis is a profiling prompt for qfast long context. It repeats stable technical text about KV cache, prompt cache, INT4 GEMV, attention latency, and local long-running agent sessions.\\nThis is a profiling prompt for qfast long context. It repeats stable technical text about KV cache, prompt cache, INT4 GEMV, attention latency, and local long-running agent sessions.\\nThis is a profiling prompt for qfast long context. It repeats stable technical text about KV cache, prompt cache, INT4 GEMV, attention latency, and local long-running agent sessions.\\nThis is a profiling prompt for qfast long context. It repeats stable technical text about KV cache, prompt cache, INT4 GEMV, attention latency, and local long-running agent sessions.\\nThis is a profiling prompt for qfast long context. It repeats stable technical text about KV cache, prompt cache, INT4 GEMV, attention latency, and local long-running agent sessions.\\nThis is a profiling prompt for qfast long context. It repeats stable technical text about KV cache, prompt cache, INT4 GEMV, attention latency, and local long-running agent sessions.\\nThis is a profiling prompt for qfast long context. It repeats stable technical text about KV cache, prompt cache, INT4 GEMV, attention latency, and local long-running agent sessions.\\nThis is a profiling prompt for qfast long context. It repeats stable technical text about KV cache, prompt cache, INT4 GEMV, attention latency, and local long-running agent sessions.\\nThis is a profiling prompt for qfast long context. It repeats stable technical text about KV cache, prompt cache, INT4 GEMV, attention latency, and local long-running agent sessions.\\nThis is a profiling prompt for qfast long context. It repeats stable technical text about KV cache, prompt cache, INT4 GEMV, attention latency, and local long-running agent sessions.\\nThis is a profiling prompt for qfast long context. It repeats stable technical text about KV cache, prompt cache, INT4 GEMV, attention latency, and local long-running agent sessions.\\nThis is a profiling prompt for qfast long context. It repeats stable technical text about KV cache, prompt cache, INT4 GEMV, attention latency, and local long-running agent sessions.\\nThis is a profiling prompt for qfast long context. It repeats stable technical text about KV cache, prompt cache, INT4 GEMV, attention latency, and local long-running agent sessions.\\nThis is a profiling prompt for qfast long context. It repeats stable technical text about KV cache, prompt cache, INT4 GEMV, attention latency, and local long-running agent sessions.\\nThis is a profiling prompt for qfast long context. It repeats stable technical text about KV cache, prompt cache, INT'\nprompt_len: 1024\nnew_tokens: 16\nqfast_path: qfast/qwen35_4b.qfast\nembed_weight_dtype: bf16\nkv_cache_dtype: bf16\nsample: False\nfast_argmax: False\ngraph_argmax: False\nprefill_seconds: 17.54497\ngenerate_seconds: 0.514698\ngenerate_tokens_per_second: 31.08618\ntext: 'This is a profiling prompt for qfast long context. It repeats stable technical text about KV cache, prompt cache, INT4 GEMV, attention latency, and local long-running agent sessions.\\nThis is a profiling prompt for qfast long context. It repeats stable technical text about KV cache, prompt cache, INT4 GEMV, attention latency, and local long-running agent sessions.\\nThis is a profiling prompt for qfast long context. It repeats stable technical text about KV cache, prompt cache, INT4 GEMV, attention latency, and local long-running agent sessions.\\nThis is a profiling prompt for qfast long context. It repeats stable technical text about KV cache, prompt cache, INT4 GEMV, attention latency, and local long-running agent sessions.\\nThis is a profiling prompt for qfast long context. It repeats stable technical text about KV cache, prompt cache, INT4 GEMV, attention latency, and local long-running agent sessions.\\nThis is a profiling prompt for qfast long context. It repeats stable technical text about KV cache, prompt cache, INT4 GEMV, attention latency, and local long-running agent sessions.\\nThis is a profiling prompt for qfast long context. It repeats stable technical text about KV cache, prompt cache, INT4 GEMV, attention latency, and local long-running agent sessions.\\nThis is a profiling prompt for qfast long context. It repeats stable technical text about KV cache, prompt cache, INT4 GEMV, attention latency, and local long-running agent sessions.\\nThis is a profiling prompt for qfast long context. It repeats stable technical text about KV cache, prompt cache, INT4 GEMV, attention latency, and local long-running agent sessions.\\nThis is a profiling prompt for qfast long context. It repeats stable technical text about KV cache, prompt cache, INT4 GEMV, attention latency, and local long-running agent sessions.\\nThis is a profiling prompt for qfast long context. It repeats stable technical text about KV cache, prompt cache, INT4 GEMV, attention latency, and local long-running agent sessions.\\nThis is a profiling prompt for qfast long context. It repeats stable technical text about KV cache, prompt cache, INT4 GEMV, attention latency, and local long-running agent sessions.\\nThis is a profiling prompt for qfast long context. It repeats stable technical text about KV cache, prompt cache, INT4 GEMV, attention latency, and local long-running agent sessions.\\nThis is a profiling prompt for qfast long context. It repeats stable technical text about KV cache, prompt cache, INT4 GEMV, attention latency, and local long-running agent sessions.\\nThis is a profiling prompt for qfast long context. It repeats stable technical text about KV cache, prompt cache, INT4 GEMV, attention latency, and local long-running agent sessions.\\nThis is a profiling prompt for qfast long context. It repeats stable technical text about KV cache, prompt cache, INT4 GEMV, attention latency, and local long-running agent sessions.\\nThis is a profiling prompt for qfast long context. It repeats stable technical text about KV cache, prompt cache, INT4 GEMV, attention latency, and local long-running agent sessions.\\nThis is a profiling prompt for qfast long context. It repeats stable technical text about KV cache, prompt cache, INT4 GEMV, attention latency, and local long-running agent sessions.\\nThis is a profiling prompt for qfast long context. It repeats stable technical text about KV cache, prompt cache, INT4 GEMV, attention latency, and local long-running agent sessions.\\nThis is a profiling prompt for qfast long context. It repeats stable technical text about KV cache, prompt cache, INT4 GEMV, attention latency, and local long-running agent sessions.\\nThis is a profiling prompt for qfast long context. It repeats stable technical text about KV cache, prompt cache, INT4 GEMV, attention latency, and local long-running agent sessions.\\nThis is a profiling prompt for qfast long context. It repeats stable technical text about KV cache, prompt cache, INT4 GEMV, attention latency, and local long-running agent sessions.\\nThis is a profiling prompt for qfast long context. It repeats stable technical text about KV cache, prompt cache, INT4 GEMV, attention latency, and local long-running agent sessions.\\nThis is a profiling prompt for qfast long context. It repeats stable technical text about KV cache, prompt cache, INT4 GEMV, attention latency, and local long-running agent sessions.\\nThis is a profiling prompt for qfast long context. It repeats stable technical text about KV cache, prompt cache, INT4 GEMV, attention latency, and local long-running agent sessions.\\nThis is a profiling prompt for qfast long context. It repeats stable technical text about KV cache, prompt cache, INT4 GEMV, attention latency, and local long-running agent sessions.\\n'\n",
+        "returncode": 0,
+        "ttft_seconds_mean": null,
+        "wall_seconds": 29.133225399000366
+      },
+      "max_seq": 1056,
+      "target_prompt_tokens": 1024,
+      "ttft": {
+        "first_logits_seconds_mean": 0.005397,
+        "generate_seconds": null,
+        "generate_tokens_per_second": null,
+        "gpu_memory_peak_mib": 3884,
+        "new_tokens": null,
+        "prefill_seconds": null,
+        "prefill_seconds_mean": 17.446515,
+        "prompt_len": 1024,
+        "raw": "mode: qfast-prefill-ttft-bench\nprompt: 'This is a profiling prompt for qfast long context. It repeats stable technical text about KV cache, prompt cache, INT4 GEMV, attention latency, and local long-running agent sessions.\\nThis is a profiling prompt for qfast long context. It repeats stable technical text about KV cache, prompt cache, INT4 GEMV, attention latency, and local long-running agent sessions.\\nThis is a profiling prompt for qfast long context. It repeats stable technical text about KV cache, prompt cache, INT4 GEMV, attention latency, and local long-running agent sessions.\\nThis is a profiling prompt for qfast long context. It repeats stable technical text about KV cache, prompt cache, INT4 GEMV, attention latency, and local long-running agent sessions.\\nThis is a profiling prompt for qfast long context. It repeats stable technical text about KV cache, prompt cache, INT4 GEMV, attention latency, and local long-running agent sessions.\\nThis is a profiling prompt for qfast long context. It repeats stable technical text about KV cache, prompt cache, INT4 GEMV, attention latency, and local long-running agent sessions.\\nThis is a profiling prompt for qfast long context. It repeats stable technical text about KV cache, prompt cache, INT4 GEMV, attention latency, and local long-running agent sessions.\\nThis is a profiling prompt for qfast long context. It repeats stable technical text about KV cache, prompt cache, INT4 GEMV, attention latency, and local long-running agent sessions.\\nThis is a profiling prompt for qfast long context. It repeats stable technical text about KV cache, prompt cache, INT4 GEMV, attention latency, and local long-running agent sessions.\\nThis is a profiling prompt for qfast long context. It repeats stable technical text about KV cache, prompt cache, INT4 GEMV, attention latency, and local long-running agent sessions.\\nThis is a profiling prompt for qfast long context. It repeats stable technical text about KV cache, prompt cache, INT4 GEMV, attention latency, and local long-running agent sessions.\\nThis is a profiling prompt for qfast long context. It repeats stable technical text about KV cache, prompt cache, INT4 GEMV, attention latency, and local long-running agent sessions.\\nThis is a profiling prompt for qfast long context. It repeats stable technical text about KV cache, prompt cache, INT4 GEMV, attention latency, and local long-running agent sessions.\\nThis is a profiling prompt for qfast long context. It repeats stable technical text about KV cache, prompt cache, INT4 GEMV, attention latency, and local long-running agent sessions.\\nThis is a profiling prompt for qfast long context. It repeats stable technical text about KV cache, prompt cache, INT4 GEMV, attention latency, and local long-running agent sessions.\\nThis is a profiling prompt for qfast long context. It repeats stable technical text about KV cache, prompt cache, INT4 GEMV, attention latency, and local long-running agent sessions.\\nThis is a profiling prompt for qfast long context. It repeats stable technical text about KV cache, prompt cache, INT4 GEMV, attention latency, and local long-running agent sessions.\\nThis is a profiling prompt for qfast long context. It repeats stable technical text about KV cache, prompt cache, INT4 GEMV, attention latency, and local long-running agent sessions.\\nThis is a profiling prompt for qfast long context. It repeats stable technical text about KV cache, prompt cache, INT4 GEMV, attention latency, and local long-running agent sessions.\\nThis is a profiling prompt for qfast long context. It repeats stable technical text about KV cache, prompt cache, INT4 GEMV, attention latency, and local long-running agent sessions.\\nThis is a profiling prompt for qfast long context. It repeats stable technical text about KV cache, prompt cache, INT4 GEMV, attention latency, and local long-running agent sessions.\\nThis is a profiling prompt for qfast long context. It repeats stable technical text about KV cache, prompt cache, INT4 GEMV, attention latency, and local long-running agent sessions.\\nThis is a profiling prompt for qfast long context. It repeats stable technical text about KV cache, prompt cache, INT4 GEMV, attention latency, and local long-running agent sessions.\\nThis is a profiling prompt for qfast long context. It repeats stable technical text about KV cache, prompt cache, INT4 GEMV, attention latency, and local long-running agent sessions.\\nThis is a profiling prompt for qfast long context. It repeats stable technical text about KV cache, prompt cache, INT4 GEMV, attention latency, and local long-running agent sessions.\\nThis is a profiling prompt for qfast long context. It repeats stable technical text about KV cache, prompt cache, INT'\nprompt_len: 1024\nrepeat: 1\nqfast_path: qfast/qwen35_4b.qfast\nprefill_seconds_runs: [17.446515]\nfirst_logits_seconds_runs: [0.005397]\nttft_seconds_runs: [17.451912]\nprefill_seconds_mean: 17.446515\nfirst_logits_seconds_mean: 0.005397\nttft_seconds_mean: 17.451912\nnext_ids: [19]\nnext_text: '4'\n",
+        "returncode": 0,
+        "ttft_seconds_mean": 17.451912,
+        "wall_seconds": 27.98309037800027
+      }
+    }
+  ],
+  "notes": [
+    "Nsight metrics require --ncu and a working ncu install.",
+    "Kernel launch count is not inferred here; use nsys for true launch counts.",
+    "GPU memory peak is sampled with nvidia-smi around each subprocess."
+  ],
+  "operators": {
+    "full_attention_layer": {
+      "gpu_memory_peak_mib": 200,
+      "ms_per_layer_avg": 0.701147,
+      "raw": "mode: qfast-real-full-layer-bench\nlayer: 3\nrepeat: 20\nseq_after: 28\nseconds: 0.014023\nms_per_layer_avg: 0.701147\n",
+      "returncode": 0,
+      "wall_seconds": 1.057416674999331
+    },
+    "gate_up_down_mlp": {
+      "gpu_memory_peak_mib": 152,
+      "ms_per_mlp": 0.392205,
+      "raw": "mode: qfast-real-mlp-bench\nlayer: 0\nrepeat: 50\nseconds: 0.01961\nms_per_mlp: 0.392205\n",
+      "returncode": 0,
+      "wall_seconds": 1.0681331520008825
+    },
+    "linear_attention_layer": {
+      "gpu_memory_peak_mib": 192,
+      "ms_per_layer": 0.774201,
+      "raw": "mode: qfast-real-linear-layer-bench\nlayer: 0\nrepeat: 20\nseconds: 0.015484\nms_per_layer: 0.774201\n",
+      "returncode": 0,
+      "wall_seconds": 0.9940140689996042
+    },
+    "linear_attention_projection_group": {
+      "gpu_memory_peak_mib": 106,
+      "ms_per_projection_group": 0.258337,
+      "raw": "mode: qfast-real-linear-attention-proj-bench\nlayer: 0\nrepeat: 50\nseconds: 0.012917\nms_per_projection_group: 0.258337\n",
+      "returncode": 0,
+      "wall_seconds": 0.777196663999348
+    },
+    "lm_head_logits": {
+      "gpu_memory_peak_mib": 3740,
+      "ms_per_logits": 4.802612,
+      "raw": "mode: qfast-logits-bench\nlogits_blocks: 8192\nqfast_path: qfast/qwen35_4b.qfast\nembed_weight_dtype: bf16\nrepeat: 3\nlast_next_id: 314\nlast_logit: 14.064942359924316\nseconds: 0.014408\nms_per_logits: 4.802612\n",
+      "returncode": 0,
+      "wall_seconds": 10.247671196000738
+    }
+  },
+  "python": "/home/zhao/projects/qwen-deploy/.venv312/bin/python"
+}

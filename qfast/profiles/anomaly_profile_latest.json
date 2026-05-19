@@ -1,0 +1,45 @@
+{
+  "chunk_prefill": {
+    "seconds": 17.217811143998915,
+    "tokens_per_second": 59.473297240625406
+  },
+  "decode": {
+    "tokens": 32,
+    "tokens_per_second": 30.79681660313047,
+    "tpot_mean_ms": 32.47088856250002,
+    "tpot_p50_ms": 33.188675000928924,
+    "tpot_p95_ms": 33.37594199911109
+  },
+  "decode_tokens": 32,
+  "first_logits": {
+    "logit": 24.583942413330078,
+    "seconds": 0.005418488999566762,
+    "token_id": 13
+  },
+  "interpretation": {
+    "lm_head_is_large_share_of_tpot": 0.148255185277288,
+    "prefill_ms_per_token": 16.81426869531144,
+    "token_by_token_ms_per_token": 24.53136267969569
+  },
+  "lm_head_repeat": {
+    "mean_ms": 4.813977599951613,
+    "p50_ms": 4.7817860013310565,
+    "p95_ms": 4.915830999379978,
+    "repeat": 10
+  },
+  "load_runtime_seconds": 15.205226928999764,
+  "load_tokenizer_seconds": 0.9158649230012088,
+  "prompt_actual_tokens": 1024,
+  "prompt_target_tokens": 1024,
+  "token_by_token_prefill_sample": {
+    "ms_per_token": 24.53136267969569,
+    "seconds": 3.1400144230010483,
+    "tokens": 128
+  },
+  "tokenize_seconds": 0.03437150600075256,
+  "ttft": {
+    "cold_including_runtime_load_seconds": 32.462828067999,
+    "end_to_end_after_runtime_load_seconds": 17.257601138999235,
+    "prefill_plus_first_logits_seconds": 17.223229632998482
+  }
+}

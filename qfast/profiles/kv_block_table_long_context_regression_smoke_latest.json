@@ -1,0 +1,285 @@
+{
+  "cases": [
+    {
+      "decode_tokens": 2,
+      "int8_rows": [
+        {
+          "attention_error": {
+            "cosine": 0.9999996423721313,
+            "max_abs": 0.0015223287045955658,
+            "mean_abs": 0.00028071680571883917,
+            "rmse": 0.00035917520290240645
+          },
+          "block_id": 8,
+          "k_error": {
+            "cosine": 0.9999105334281921,
+            "max_abs": 0.05530261993408203,
+            "mean_abs": 0.015359172597527504,
+            "rmse": 0.018646081909537315
+          },
+          "layer": 3,
+          "linear": true,
+          "logical_end": 1022,
+          "logical_start": 512,
+          "physical_end": 1022,
+          "physical_start": 512,
+          "ratio": 0.5078125,
+          "status": "recent_raw",
+          "token_count": 510,
+          "v_error": {
+            "cosine": 0.9999516606330872,
+            "max_abs": 0.021807312965393066,
+            "mean_abs": 0.004114624112844467,
+            "rmse": 0.0050497823394834995
+          },
+          "write_path": "normal_dispatch_decode"
+        },
+        {
+          "attention_error": {
+            "cosine": 0.9999994039535522,
+            "max_abs": 0.002452179789543152,
+            "mean_abs": 0.0003921760944649577,
+            "rmse": 0.0005044077406637371
+          },
+          "block_id": 0,
+          "k_error": {
+            "cosine": 0.9999173283576965,
+            "max_abs": 0.054326094686985016,
+            "mean_abs": 0.014087952673435211,
+            "rmse": 0.01703576371073723
+          },
+          "layer": 3,
+          "linear": true,
+          "logical_end": 512,
+          "logical_start": 0,
+          "physical_end": 512,
+          "physical_start": 0,
+          "ratio": 0.5078125,
+          "status": "selected_old",
+          "token_count": 512,
+          "v_error": {
+            "cosine": 0.9999499320983887,
+            "max_abs": 0.02946615219116211,
+            "mean_abs": 0.004585348069667816,
+            "rmse": 0.0056288596242666245
+          },
+          "write_path": "chunk_prefill"
+        }
+      ],
+      "kv_block_table": null,
+      "normal_fill_decode_tokens": 510,
+      "path": "normal",
+      "prefill_tokens": 512,
+      "selected_block_count": 8,
+      "selected_block_ids_sample": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "session_seq_len": 1024,
+      "target": 1024,
+      "validation": {
+        "entry_count": 32,
+        "errors": [],
+        "invalid_count": 0,
+        "nonlinear_valid_count": 0,
+        "ok": true,
+        "path_counts": {
+          "chunk_prefill": 8,
+          "normal_dispatch_decode": 24
+        },
+        "status_counts": {
+          "recent_raw": 24,
+          "selected_old": 8
+        }
+      }
+    },
+    {
+      "decode_tokens": 2,
+      "int8_rows": [
+        {
+          "attention_error": {
+            "cosine": 0.9999996423721313,
+            "max_abs": 0.0015223287045955658,
+            "mean_abs": 0.00028071680571883917,
+            "rmse": 0.00035917520290240645
+          },
+          "block_id": 8,
+          "k_error": {
+            "cosine": 0.9999105334281921,
+            "max_abs": 0.05530261993408203,
+            "mean_abs": 0.015359172597527504,
+            "rmse": 0.018646081909537315
+          },
+          "layer": 3,
+          "linear": true,
+          "logical_end": 1022,
+          "logical_start": 512,
+          "physical_end": 1022,
+          "physical_start": 512,
+          "ratio": 0.5078125,
+          "status": "recent_raw",
+          "token_count": 510,
+          "v_error": {
+            "cosine": 0.9999516606330872,
+            "max_abs": 0.021807312965393066,
+            "mean_abs": 0.004114624112844467,
+            "rmse": 0.0050497823394834995
+          },
+          "write_path": "normal_dispatch_decode"
+        },
+        {
+          "attention_error": {
+            "cosine": 0.9999994039535522,
+            "max_abs": 0.002452179789543152,
+            "mean_abs": 0.0003921760944649577,
+            "rmse": 0.0005044077406637371
+          },
+          "block_id": 0,
+          "k_error": {
+            "cosine": 0.9999173283576965,
+            "max_abs": 0.054326094686985016,
+            "mean_abs": 0.014087952673435211,
+            "rmse": 0.01703576371073723
+          },
+          "layer": 3,
+          "linear": true,
+          "logical_end": 512,
+          "logical_start": 0,
+          "physical_end": 512,
+          "physical_start": 0,
+          "ratio": 0.5078125,
+          "status": "selected_old",
+          "token_count": 512,
+          "v_error": {
+            "cosine": 0.9999499320983887,
+            "max_abs": 0.02946615219116211,
+            "mean_abs": 0.004585348069667816,
+            "rmse": 0.0056288596242666245
+          },
+          "write_path": "chunk_prefill"
+        }
+      ],
+      "kv_block_table": null,
+      "normal_fill_decode_tokens": 510,
+      "path": "fallback",
+      "prefill_tokens": 512,
+      "selected_block_count": 8,
+      "selected_block_ids_sample": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "session_seq_len": 1024,
+      "target": 1024,
+      "validation": {
+        "entry_count": 32,
+        "errors": [],
+        "invalid_count": 0,
+        "nonlinear_valid_count": 0,
+        "ok": true,
+        "path_counts": {
+          "chunk_prefill": 8,
+          "fallback_decode": 16,
+          "normal_dispatch_decode": 8
+        },
+        "status_counts": {
+          "recent_raw": 24,
+          "selected_old": 8
+        }
+      }
+    },
+    {
+      "decode_tokens": 2,
+      "int8_rows": [
+        {
+          "attention_error": {
+            "cosine": 0.9999996423721313,
+            "max_abs": 0.0015223287045955658,
+            "mean_abs": 0.00028071680571883917,
+            "rmse": 0.00035917520290240645
+          },
+          "block_id": 8,
+          "k_error": {
+            "cosine": 0.9999105334281921,
+            "max_abs": 0.05530261993408203,
+            "mean_abs": 0.015359172597527504,
+            "rmse": 0.018646081909537315
+          },
+          "layer": 3,
+          "linear": true,
+          "logical_end": 1022,
+          "logical_start": 512,
+          "physical_end": 1022,
+          "physical_start": 512,
+          "ratio": 0.5078125,
+          "status": "recent_raw",
+          "token_count": 510,
+          "v_error": {
+            "cosine": 0.9999516606330872,
+            "max_abs": 0.021807312965393066,
+            "mean_abs": 0.004114624112844467,
+            "rmse": 0.0050497823394834995
+          },
+          "write_path": "normal_dispatch_decode"
+        }
+      ],
+      "kv_block_table": null,
+      "normal_fill_decode_tokens": 510,
+      "path": "windowed",
+      "prefill_tokens": 512,
+      "selected_block_count": 0,
+      "selected_block_ids_sample": [],
+      "session_seq_len": 1024,
+      "target": 1024,
+      "validation": {
+        "entry_count": 32,
+        "errors": [],
+        "invalid_count": 16,
+        "nonlinear_valid_count": 8,
+        "ok": true,
+        "path_counts": {
+          "chunk_prefill": 8,
+          "normal_dispatch_decode": 8,
+          "windowed_decode": 16
+        },
+        "status_counts": {
+          "recent_raw": 16,
+          "released": 16
+        }
+      }
+    }
+  ],
+  "layers": [
+    3
+  ],
+  "mode": "kv-block-table-long-context-regression",
+  "paths": [
+    "normal",
+    "fallback",
+    "windowed"
+  ],
+  "recent_tokens": 256,
+  "samples_per_status": 1,
+  "selected_old_tokens": 256,
+  "summary": {
+    "case_count": 3,
+    "failed_cases": [],
+    "max_attention_mean_abs": 0.0003921760944649577,
+    "min_attention_cosine": 0.9999994039535522
+  },
+  "targets": [
+    1024
+  ],
+  "window_tokens": 256
+}

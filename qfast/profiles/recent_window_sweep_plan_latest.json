@@ -1,0 +1,1296 @@
+{
+  "budgets": [
+    6144,
+    8192
+  ],
+  "chunk_token_target": 768,
+  "decode_tokens": 32,
+  "mode": "recent_window_retrieval_sweep",
+  "recent_windows": [
+    1024,
+    2048,
+    4096,
+    8192
+  ],
+  "rows": [
+    {
+      "budget": 6144,
+      "env": {
+        "QFAST_DECODE_DISPATCH_MAX_KV_LEN": null,
+        "QFAST_FULL_ATTN_DECODE_WINDOW": null,
+        "QFAST_FULL_ATTN_SPLITSEQ_MIN_SEQ": null,
+        "QFAST_FULL_ATTN_SPLITSEQ_TILE": null
+      },
+      "failed": false,
+      "prompt_evidence": {
+        "old": {
+          "hit_count": 3,
+          "hits": {
+            "codename": true,
+            "policy": true,
+            "secret": true
+          },
+          "total": 3
+        },
+        "recent": {
+          "hit_count": 3,
+          "hits": {
+            "deadline": true,
+            "owner": true,
+            "ticket": true
+          },
+          "total": 3
+        }
+      },
+      "prompt_tokens": 3019,
+      "qfast_skipped": true,
+      "recent_window": 1024,
+      "retrieval_plan": {
+        "archived_chunk_count": 22,
+        "prompt_tokens_est": 3019,
+        "raw_recent_message_count": 26,
+        "recent_tokens_est": 995,
+        "retrieved": [
+          {
+            "chunk_id": "chunk_000001_0_743",
+            "entities": [
+              "Remember",
+              "AURORA-17",
+              "Recorded",
+              "Track",
+              "VRAM",
+              "Record",
+              "FP8",
+              "MLP",
+              "INT4"
+            ],
+            "key_facts": [
+              "user: Remember these early-session key facts: project codename AURORA-17, secret number 7319, and preferred policy recent raw plus old retrieval.",
+              "assistant: Recorded early facts: AURORA-17, 7319, and recent raw plus old retrieval.",
+              "user: turn 3: analyze KV block budget and crop policy.",
+              "assistant: turn 3: KV block budget and crop policy should stay env-gated until qfast long-context regression passes.",
+              "user: turn 9: analyze KV block budget and crop policy.",
+              "assistant: turn 9: KV block budget and crop policy should stay env-gated until qfast long-context regression passes."
+            ],
+            "keywords": [
+              "time",
+              "decode",
+              "analyze",
+              "track",
+              "prompt",
+              "tokens",
+              "prefill",
+              "vram",
+              "fallback",
+              "windowing",
+              "correctness",
+              "rollback"
+            ],
+            "score": 5.79593506194044,
+            "time_range": [
+              1,
+              20
+            ],
+            "token_count": 743,
+            "token_end": 743,
+            "token_start": 0
+          },
+          {
+            "chunk_id": "chunk_000022_15633_16348",
+            "entities": [
+              "Track",
+              "VRAM",
+              "Record",
+              "FP8",
+              "MLP",
+              "INT4"
+            ],
+            "key_facts": [
+              "user: turn 201: analyze KV block budget and crop policy.",
+              "assistant: turn 201: KV block budget and crop policy should stay env-gated until qfast long-context regression passes.",
+              "user: turn 207: analyze KV block budget and crop policy.",
+              "assistant: turn 207: KV block budget and crop policy should stay env-gated until qfast long-context regression passes."
+            ],
+            "keywords": [
+              "time",
+              "decode",
+              "kv",
+              "analyze",
+              "track",
+              "prompt",
+              "tokens",
+              "prefill",
+              "vram",
+              "fallback",
+              "windowing",
+              "correctness"
+            ],
+            "score": 0.03009789224944282,
+            "time_range": [
+              401,
+              418
+            ],
+            "token_count": 715,
+            "token_end": 16348,
+            "token_start": 15633
+          },
+          {
+            "chunk_id": "chunk_000003_1476_2210",
+            "entities": [
+              "Record",
+              "Track",
+              "VRAM",
+              "FP8",
+              "MLP",
+              "INT4"
+            ],
+            "key_facts": [
+              "user: turn 21: analyze KV block budget and crop policy.",
+              "assistant: turn 21: KV block budget and crop policy should stay env-gated until qfast long-context regression passes.",
+              "user: turn 27: analyze KV block budget and crop policy.",
+              "assistant: turn 27: KV block budget and crop policy should stay env-gated until qfast long-context regression passes."
+            ],
+            "keywords": [
+              "time",
+              "decode",
+              "should",
+              "stay",
+              "env",
+              "gated",
+              "until",
+              "qfast",
+              "long",
+              "context",
+              "regression",
+              "passes"
+            ],
+            "score": 0.030053001443164258,
+            "time_range": [
+              40,
+              58
+            ],
+            "token_count": 734,
+            "token_end": 2210,
+            "token_start": 1476
+          },
+          {
+            "chunk_id": "chunk_000015_10359_11112",
+            "entities": [
+              "Record",
+              "Track",
+              "VRAM",
+              "FP8",
+              "MLP",
+              "INT4"
+            ],
+            "key_facts": [
+              "user: turn 135: analyze KV block budget and crop policy.",
+              "assistant: turn 135: KV block budget and crop policy should stay env-gated until qfast long-context regression passes.",
+              "user: turn 141: analyze KV block budget and crop policy.",
+              "assistant: turn 141: KV block budget and crop policy should stay env-gated until qfast long-context regression passes."
+            ],
+            "keywords": [
+              "time",
+              "decode",
+              "should",
+              "stay",
+              "env",
+              "gated",
+              "until",
+              "qfast",
+              "long",
+              "context",
+              "regression",
+              "passes"
+            ],
+            "score": 0.030053001443164258,
+            "time_range": [
+              268,
+              286
+            ],
+            "token_count": 753,
+            "token_end": 11112,
+            "token_start": 10359
+          }
+        ],
+        "retrieved_tokens_est": 953,
+        "summary_tokens_est": 895,
+        "trimmed_recent_messages": 0
+      }
+    },
+    {
+      "budget": 6144,
+      "env": {
+        "QFAST_DECODE_DISPATCH_MAX_KV_LEN": null,
+        "QFAST_FULL_ATTN_DECODE_WINDOW": null,
+        "QFAST_FULL_ATTN_SPLITSEQ_MIN_SEQ": null,
+        "QFAST_FULL_ATTN_SPLITSEQ_TILE": null
+      },
+      "failed": false,
+      "prompt_evidence": {
+        "old": {
+          "hit_count": 3,
+          "hits": {
+            "codename": true,
+            "policy": true,
+            "secret": true
+          },
+          "total": 3
+        },
+        "recent": {
+          "hit_count": 3,
+          "hits": {
+            "deadline": true,
+            "owner": true,
+            "ticket": true
+          },
+          "total": 3
+        }
+      },
+      "prompt_tokens": 4107,
+      "qfast_skipped": true,
+      "recent_window": 2048,
+      "retrieval_plan": {
+        "archived_chunk_count": 21,
+        "prompt_tokens_est": 4107,
+        "raw_recent_message_count": 52,
+        "recent_tokens_est": 2024,
+        "retrieved": [
+          {
+            "chunk_id": "chunk_000001_0_743",
+            "entities": [
+              "Remember",
+              "AURORA-17",
+              "Recorded",
+              "Track",
+              "VRAM",
+              "Record",
+              "FP8",
+              "MLP",
+              "INT4"
+            ],
+            "key_facts": [
+              "user: Remember these early-session key facts: project codename AURORA-17, secret number 7319, and preferred policy recent raw plus old retrieval.",
+              "assistant: Recorded early facts: AURORA-17, 7319, and recent raw plus old retrieval.",
+              "user: turn 3: analyze KV block budget and crop policy.",
+              "assistant: turn 3: KV block budget and crop policy should stay env-gated until qfast long-context regression passes.",
+              "user: turn 9: analyze KV block budget and crop policy.",
+              "assistant: turn 9: KV block budget and crop policy should stay env-gated until qfast long-context regression passes."
+            ],
+            "keywords": [
+              "time",
+              "decode",
+              "analyze",
+              "track",
+              "prompt",
+              "tokens",
+              "prefill",
+              "vram",
+              "fallback",
+              "windowing",
+              "correctness",
+              "rollback"
+            ],
+            "score": 5.703469045332968,
+            "time_range": [
+              1,
+              20
+            ],
+            "token_count": 743,
+            "token_end": 743,
+            "token_start": 0
+          },
+          {
+            "chunk_id": "chunk_000003_1476_2210",
+            "entities": [
+              "Record",
+              "Track",
+              "VRAM",
+              "FP8",
+              "MLP",
+              "INT4"
+            ],
+            "key_facts": [
+              "user: turn 21: analyze KV block budget and crop policy.",
+              "assistant: turn 21: KV block budget and crop policy should stay env-gated until qfast long-context regression passes.",
+              "user: turn 27: analyze KV block budget and crop policy.",
+              "assistant: turn 27: KV block budget and crop policy should stay env-gated until qfast long-context regression passes."
+            ],
+            "keywords": [
+              "time",
+              "decode",
+              "should",
+              "stay",
+              "env",
+              "gated",
+              "until",
+              "qfast",
+              "long",
+              "context",
+              "regression",
+              "passes"
+            ],
+            "score": 0.03143486767675885,
+            "time_range": [
+              40,
+              58
+            ],
+            "token_count": 734,
+            "token_end": 2210,
+            "token_start": 1476
+          },
+          {
+            "chunk_id": "chunk_000015_10359_11112",
+            "entities": [
+              "Record",
+              "Track",
+              "VRAM",
+              "FP8",
+              "MLP",
+              "INT4"
+            ],
+            "key_facts": [
+              "user: turn 135: analyze KV block budget and crop policy.",
+              "assistant: turn 135: KV block budget and crop policy should stay env-gated until qfast long-context regression passes.",
+              "user: turn 141: analyze KV block budget and crop policy.",
+              "assistant: turn 141: KV block budget and crop policy should stay env-gated until qfast long-context regression passes."
+            ],
+            "keywords": [
+              "time",
+              "decode",
+              "should",
+              "stay",
+              "env",
+              "gated",
+              "until",
+              "qfast",
+              "long",
+              "context",
+              "regression",
+              "passes"
+            ],
+            "score": 0.03143486767675885,
+            "time_range": [
+              268,
+              286
+            ],
+            "token_count": 753,
+            "token_end": 11112,
+            "token_start": 10359
+          },
+          {
+            "chunk_id": "chunk_000005_2947_3677",
+            "entities": [
+              "Record",
+              "Track",
+              "VRAM",
+              "FP8",
+              "MLP",
+              "INT4"
+            ],
+            "key_facts": [
+              "user: turn 39: analyze KV block budget and crop policy.",
+              "assistant: turn 39: KV block budget and crop policy should stay env-gated until qfast long-context regression passes.",
+              "user: turn 45: analyze KV block budget and crop policy.",
+              "assistant: turn 45: KV block budget and crop policy should stay env-gated until qfast long-context regression passes."
+            ],
+            "keywords": [
+              "time",
+              "kv",
+              "decode",
+              "should",
+              "stay",
+              "env",
+              "gated",
+              "until",
+              "qfast",
+              "long",
+              "context",
+              "regression"
+            ],
+            "score": 0.03141507500124147,
+            "time_range": [
+              78,
+              96
+            ],
+            "token_count": 730,
+            "token_end": 3677,
+            "token_start": 2947
+          }
+        ],
+        "retrieved_tokens_est": 936,
+        "summary_tokens_est": 893,
+        "trimmed_recent_messages": 0
+      }
+    },
+    {
+      "budget": 6144,
+      "env": {
+        "QFAST_DECODE_DISPATCH_MAX_KV_LEN": null,
+        "QFAST_FULL_ATTN_DECODE_WINDOW": null,
+        "QFAST_FULL_ATTN_SPLITSEQ_MIN_SEQ": null,
+        "QFAST_FULL_ATTN_SPLITSEQ_TILE": null
+      },
+      "failed": false,
+      "prompt_evidence": {
+        "old": {
+          "hit_count": 3,
+          "hits": {
+            "codename": true,
+            "policy": true,
+            "secret": true
+          },
+          "total": 3
+        },
+        "recent": {
+          "hit_count": 3,
+          "hits": {
+            "deadline": true,
+            "owner": true,
+            "ticket": true
+          },
+          "total": 3
+        }
+      },
+      "prompt_tokens": 6105,
+      "qfast_skipped": true,
+      "recent_window": 4096,
+      "retrieval_plan": {
+        "archived_chunk_count": 18,
+        "prompt_tokens_est": 6105,
+        "raw_recent_message_count": 104,
+        "recent_tokens_est": 4090,
+        "retrieved": [
+          {
+            "chunk_id": "chunk_000001_0_743",
+            "entities": [
+              "Remember",
+              "AURORA-17",
+              "Recorded",
+              "Track",
+              "VRAM",
+              "Record",
+              "FP8",
+              "MLP",
+              "INT4"
+            ],
+            "key_facts": [
+              "user: Remember these early-session key facts: project codename AURORA-17, secret number 7319, and preferred policy recent raw plus old retrieval.",
+              "assistant: Recorded early facts: AURORA-17, 7319, and recent raw plus old retrieval.",
+              "user: turn 3: analyze KV block budget and crop policy.",
+              "assistant: turn 3: KV block budget and crop policy should stay env-gated until qfast long-context regression passes.",
+              "user: turn 9: analyze KV block budget and crop policy.",
+              "assistant: turn 9: KV block budget and crop policy should stay env-gated until qfast long-context regression passes."
+            ],
+            "keywords": [
+              "time",
+              "decode",
+              "analyze",
+              "track",
+              "prompt",
+              "tokens",
+              "prefill",
+              "vram",
+              "fallback",
+              "windowing",
+              "correctness",
+              "rollback"
+            ],
+            "score": 5.3989944640843435,
+            "time_range": [
+              1,
+              20
+            ],
+            "token_count": 743,
+            "token_end": 743,
+            "token_start": 0
+          },
+          {
+            "chunk_id": "chunk_000003_1476_2210",
+            "entities": [
+              "Record",
+              "Track",
+              "VRAM",
+              "FP8",
+              "MLP",
+              "INT4"
+            ],
+            "key_facts": [
+              "user: turn 21: analyze KV block budget and crop policy.",
+              "assistant: turn 21: KV block budget and crop policy should stay env-gated until qfast long-context regression passes.",
+              "user: turn 27: analyze KV block budget and crop policy.",
+              "assistant: turn 27: KV block budget and crop policy should stay env-gated until qfast long-context regression passes."
+            ],
+            "keywords": [
+              "time",
+              "decode",
+              "should",
+              "stay",
+              "env",
+              "gated",
+              "until",
+              "qfast",
+              "long",
+              "context",
+              "regression",
+              "passes"
+            ],
+            "score": 0.03646500157181236,
+            "time_range": [
+              40,
+              58
+            ],
+            "token_count": 734,
+            "token_end": 2210,
+            "token_start": 1476
+          },
+          {
+            "chunk_id": "chunk_000015_10359_11112",
+            "entities": [
+              "Record",
+              "Track",
+              "VRAM",
+              "FP8",
+              "MLP",
+              "INT4"
+            ],
+            "key_facts": [
+              "user: turn 135: analyze KV block budget and crop policy.",
+              "assistant: turn 135: KV block budget and crop policy should stay env-gated until qfast long-context regression passes.",
+              "user: turn 141: analyze KV block budget and crop policy.",
+              "assistant: turn 141: KV block budget and crop policy should stay env-gated until qfast long-context regression passes."
+            ],
+            "keywords": [
+              "time",
+              "decode",
+              "should",
+              "stay",
+              "env",
+              "gated",
+              "until",
+              "qfast",
+              "long",
+              "context",
+              "regression",
+              "passes"
+            ],
+            "score": 0.03646500157181236,
+            "time_range": [
+              268,
+              286
+            ],
+            "token_count": 753,
+            "token_end": 11112,
+            "token_start": 10359
+          }
+        ],
+        "retrieved_tokens_est": 710,
+        "summary_tokens_est": 895,
+        "trimmed_recent_messages": 0
+      }
+    },
+    {
+      "budget": 6144,
+      "env": {
+        "QFAST_DECODE_DISPATCH_MAX_KV_LEN": null,
+        "QFAST_FULL_ATTN_DECODE_WINDOW": null,
+        "QFAST_FULL_ATTN_SPLITSEQ_MIN_SEQ": null,
+        "QFAST_FULL_ATTN_SPLITSEQ_TILE": null
+      },
+      "failed": false,
+      "prompt_evidence": {
+        "old": {
+          "hit_count": 0,
+          "hits": {
+            "codename": false,
+            "policy": false,
+            "secret": false
+          },
+          "total": 3
+        },
+        "recent": {
+          "hit_count": 3,
+          "hits": {
+            "deadline": true,
+            "owner": true,
+            "ticket": true
+          },
+          "total": 3
+        }
+      },
+      "prompt_tokens": 6141,
+      "qfast_skipped": true,
+      "recent_window": 8192,
+      "retrieval_plan": {
+        "archived_chunk_count": 13,
+        "prompt_tokens_est": 6141,
+        "raw_recent_message_count": 143,
+        "recent_tokens_est": 5636,
+        "retrieved": [],
+        "retrieved_tokens_est": 0,
+        "summary_tokens_est": 0,
+        "trimmed_recent_messages": 64
+      }
+    },
+    {
+      "budget": 8192,
+      "env": {
+        "QFAST_DECODE_DISPATCH_MAX_KV_LEN": null,
+        "QFAST_FULL_ATTN_DECODE_WINDOW": null,
+        "QFAST_FULL_ATTN_SPLITSEQ_MIN_SEQ": null,
+        "QFAST_FULL_ATTN_SPLITSEQ_TILE": null
+      },
+      "failed": false,
+      "prompt_evidence": {
+        "old": {
+          "hit_count": 3,
+          "hits": {
+            "codename": true,
+            "policy": true,
+            "secret": true
+          },
+          "total": 3
+        },
+        "recent": {
+          "hit_count": 3,
+          "hits": {
+            "deadline": true,
+            "owner": true,
+            "ticket": true
+          },
+          "total": 3
+        }
+      },
+      "prompt_tokens": 3019,
+      "qfast_skipped": true,
+      "recent_window": 1024,
+      "retrieval_plan": {
+        "archived_chunk_count": 22,
+        "prompt_tokens_est": 3019,
+        "raw_recent_message_count": 26,
+        "recent_tokens_est": 995,
+        "retrieved": [
+          {
+            "chunk_id": "chunk_000001_0_743",
+            "entities": [
+              "Remember",
+              "AURORA-17",
+              "Recorded",
+              "Track",
+              "VRAM",
+              "Record",
+              "FP8",
+              "MLP",
+              "INT4"
+            ],
+            "key_facts": [
+              "user: Remember these early-session key facts: project codename AURORA-17, secret number 7319, and preferred policy recent raw plus old retrieval.",
+              "assistant: Recorded early facts: AURORA-17, 7319, and recent raw plus old retrieval.",
+              "user: turn 3: analyze KV block budget and crop policy.",
+              "assistant: turn 3: KV block budget and crop policy should stay env-gated until qfast long-context regression passes.",
+              "user: turn 9: analyze KV block budget and crop policy.",
+              "assistant: turn 9: KV block budget and crop policy should stay env-gated until qfast long-context regression passes."
+            ],
+            "keywords": [
+              "time",
+              "decode",
+              "analyze",
+              "track",
+              "prompt",
+              "tokens",
+              "prefill",
+              "vram",
+              "fallback",
+              "windowing",
+              "correctness",
+              "rollback"
+            ],
+            "score": 5.79593506194044,
+            "time_range": [
+              1,
+              20
+            ],
+            "token_count": 743,
+            "token_end": 743,
+            "token_start": 0
+          },
+          {
+            "chunk_id": "chunk_000022_15633_16348",
+            "entities": [
+              "Track",
+              "VRAM",
+              "Record",
+              "FP8",
+              "MLP",
+              "INT4"
+            ],
+            "key_facts": [
+              "user: turn 201: analyze KV block budget and crop policy.",
+              "assistant: turn 201: KV block budget and crop policy should stay env-gated until qfast long-context regression passes.",
+              "user: turn 207: analyze KV block budget and crop policy.",
+              "assistant: turn 207: KV block budget and crop policy should stay env-gated until qfast long-context regression passes."
+            ],
+            "keywords": [
+              "time",
+              "decode",
+              "kv",
+              "analyze",
+              "track",
+              "prompt",
+              "tokens",
+              "prefill",
+              "vram",
+              "fallback",
+              "windowing",
+              "correctness"
+            ],
+            "score": 0.03009789224944282,
+            "time_range": [
+              401,
+              418
+            ],
+            "token_count": 715,
+            "token_end": 16348,
+            "token_start": 15633
+          },
+          {
+            "chunk_id": "chunk_000003_1476_2210",
+            "entities": [
+              "Record",
+              "Track",
+              "VRAM",
+              "FP8",
+              "MLP",
+              "INT4"
+            ],
+            "key_facts": [
+              "user: turn 21: analyze KV block budget and crop policy.",
+              "assistant: turn 21: KV block budget and crop policy should stay env-gated until qfast long-context regression passes.",
+              "user: turn 27: analyze KV block budget and crop policy.",
+              "assistant: turn 27: KV block budget and crop policy should stay env-gated until qfast long-context regression passes."
+            ],
+            "keywords": [
+              "time",
+              "decode",
+              "should",
+              "stay",
+              "env",
+              "gated",
+              "until",
+              "qfast",
+              "long",
+              "context",
+              "regression",
+              "passes"
+            ],
+            "score": 0.030053001443164258,
+            "time_range": [
+              40,
+              58
+            ],
+            "token_count": 734,
+            "token_end": 2210,
+            "token_start": 1476
+          },
+          {
+            "chunk_id": "chunk_000015_10359_11112",
+            "entities": [
+              "Record",
+              "Track",
+              "VRAM",
+              "FP8",
+              "MLP",
+              "INT4"
+            ],
+            "key_facts": [
+              "user: turn 135: analyze KV block budget and crop policy.",
+              "assistant: turn 135: KV block budget and crop policy should stay env-gated until qfast long-context regression passes.",
+              "user: turn 141: analyze KV block budget and crop policy.",
+              "assistant: turn 141: KV block budget and crop policy should stay env-gated until qfast long-context regression passes."
+            ],
+            "keywords": [
+              "time",
+              "decode",
+              "should",
+              "stay",
+              "env",
+              "gated",
+              "until",
+              "qfast",
+              "long",
+              "context",
+              "regression",
+              "passes"
+            ],
+            "score": 0.030053001443164258,
+            "time_range": [
+              268,
+              286
+            ],
+            "token_count": 753,
+            "token_end": 11112,
+            "token_start": 10359
+          }
+        ],
+        "retrieved_tokens_est": 953,
+        "summary_tokens_est": 895,
+        "trimmed_recent_messages": 0
+      }
+    },
+    {
+      "budget": 8192,
+      "env": {
+        "QFAST_DECODE_DISPATCH_MAX_KV_LEN": null,
+        "QFAST_FULL_ATTN_DECODE_WINDOW": null,
+        "QFAST_FULL_ATTN_SPLITSEQ_MIN_SEQ": null,
+        "QFAST_FULL_ATTN_SPLITSEQ_TILE": null
+      },
+      "failed": false,
+      "prompt_evidence": {
+        "old": {
+          "hit_count": 3,
+          "hits": {
+            "codename": true,
+            "policy": true,
+            "secret": true
+          },
+          "total": 3
+        },
+        "recent": {
+          "hit_count": 3,
+          "hits": {
+            "deadline": true,
+            "owner": true,
+            "ticket": true
+          },
+          "total": 3
+        }
+      },
+      "prompt_tokens": 4107,
+      "qfast_skipped": true,
+      "recent_window": 2048,
+      "retrieval_plan": {
+        "archived_chunk_count": 21,
+        "prompt_tokens_est": 4107,
+        "raw_recent_message_count": 52,
+        "recent_tokens_est": 2024,
+        "retrieved": [
+          {
+            "chunk_id": "chunk_000001_0_743",
+            "entities": [
+              "Remember",
+              "AURORA-17",
+              "Recorded",
+              "Track",
+              "VRAM",
+              "Record",
+              "FP8",
+              "MLP",
+              "INT4"
+            ],
+            "key_facts": [
+              "user: Remember these early-session key facts: project codename AURORA-17, secret number 7319, and preferred policy recent raw plus old retrieval.",
+              "assistant: Recorded early facts: AURORA-17, 7319, and recent raw plus old retrieval.",
+              "user: turn 3: analyze KV block budget and crop policy.",
+              "assistant: turn 3: KV block budget and crop policy should stay env-gated until qfast long-context regression passes.",
+              "user: turn 9: analyze KV block budget and crop policy.",
+              "assistant: turn 9: KV block budget and crop policy should stay env-gated until qfast long-context regression passes."
+            ],
+            "keywords": [
+              "time",
+              "decode",
+              "analyze",
+              "track",
+              "prompt",
+              "tokens",
+              "prefill",
+              "vram",
+              "fallback",
+              "windowing",
+              "correctness",
+              "rollback"
+            ],
+            "score": 5.703469045332968,
+            "time_range": [
+              1,
+              20
+            ],
+            "token_count": 743,
+            "token_end": 743,
+            "token_start": 0
+          },
+          {
+            "chunk_id": "chunk_000003_1476_2210",
+            "entities": [
+              "Record",
+              "Track",
+              "VRAM",
+              "FP8",
+              "MLP",
+              "INT4"
+            ],
+            "key_facts": [
+              "user: turn 21: analyze KV block budget and crop policy.",
+              "assistant: turn 21: KV block budget and crop policy should stay env-gated until qfast long-context regression passes.",
+              "user: turn 27: analyze KV block budget and crop policy.",
+              "assistant: turn 27: KV block budget and crop policy should stay env-gated until qfast long-context regression passes."
+            ],
+            "keywords": [
+              "time",
+              "decode",
+              "should",
+              "stay",
+              "env",
+              "gated",
+              "until",
+              "qfast",
+              "long",
+              "context",
+              "regression",
+              "passes"
+            ],
+            "score": 0.03143486767675885,
+            "time_range": [
+              40,
+              58
+            ],
+            "token_count": 734,
+            "token_end": 2210,
+            "token_start": 1476
+          },
+          {
+            "chunk_id": "chunk_000015_10359_11112",
+            "entities": [
+              "Record",
+              "Track",
+              "VRAM",
+              "FP8",
+              "MLP",
+              "INT4"
+            ],
+            "key_facts": [
+              "user: turn 135: analyze KV block budget and crop policy.",
+              "assistant: turn 135: KV block budget and crop policy should stay env-gated until qfast long-context regression passes.",
+              "user: turn 141: analyze KV block budget and crop policy.",
+              "assistant: turn 141: KV block budget and crop policy should stay env-gated until qfast long-context regression passes."
+            ],
+            "keywords": [
+              "time",
+              "decode",
+              "should",
+              "stay",
+              "env",
+              "gated",
+              "until",
+              "qfast",
+              "long",
+              "context",
+              "regression",
+              "passes"
+            ],
+            "score": 0.03143486767675885,
+            "time_range": [
+              268,
+              286
+            ],
+            "token_count": 753,
+            "token_end": 11112,
+            "token_start": 10359
+          },
+          {
+            "chunk_id": "chunk_000005_2947_3677",
+            "entities": [
+              "Record",
+              "Track",
+              "VRAM",
+              "FP8",
+              "MLP",
+              "INT4"
+            ],
+            "key_facts": [
+              "user: turn 39: analyze KV block budget and crop policy.",
+              "assistant: turn 39: KV block budget and crop policy should stay env-gated until qfast long-context regression passes.",
+              "user: turn 45: analyze KV block budget and crop policy.",
+              "assistant: turn 45: KV block budget and crop policy should stay env-gated until qfast long-context regression passes."
+            ],
+            "keywords": [
+              "time",
+              "kv",
+              "decode",
+              "should",
+              "stay",
+              "env",
+              "gated",
+              "until",
+              "qfast",
+              "long",
+              "context",
+              "regression"
+            ],
+            "score": 0.03141507500124147,
+            "time_range": [
+              78,
+              96
+            ],
+            "token_count": 730,
+            "token_end": 3677,
+            "token_start": 2947
+          }
+        ],
+        "retrieved_tokens_est": 936,
+        "summary_tokens_est": 893,
+        "trimmed_recent_messages": 0
+      }
+    },
+    {
+      "budget": 8192,
+      "env": {
+        "QFAST_DECODE_DISPATCH_MAX_KV_LEN": null,
+        "QFAST_FULL_ATTN_DECODE_WINDOW": null,
+        "QFAST_FULL_ATTN_SPLITSEQ_MIN_SEQ": null,
+        "QFAST_FULL_ATTN_SPLITSEQ_TILE": null
+      },
+      "failed": false,
+      "prompt_evidence": {
+        "old": {
+          "hit_count": 3,
+          "hits": {
+            "codename": true,
+            "policy": true,
+            "secret": true
+          },
+          "total": 3
+        },
+        "recent": {
+          "hit_count": 3,
+          "hits": {
+            "deadline": true,
+            "owner": true,
+            "ticket": true
+          },
+          "total": 3
+        }
+      },
+      "prompt_tokens": 6331,
+      "qfast_skipped": true,
+      "recent_window": 4096,
+      "retrieval_plan": {
+        "archived_chunk_count": 18,
+        "prompt_tokens_est": 6331,
+        "raw_recent_message_count": 104,
+        "recent_tokens_est": 4090,
+        "retrieved": [
+          {
+            "chunk_id": "chunk_000001_0_743",
+            "entities": [
+              "Remember",
+              "AURORA-17",
+              "Recorded",
+              "Track",
+              "VRAM",
+              "Record",
+              "FP8",
+              "MLP",
+              "INT4"
+            ],
+            "key_facts": [
+              "user: Remember these early-session key facts: project codename AURORA-17, secret number 7319, and preferred policy recent raw plus old retrieval.",
+              "assistant: Recorded early facts: AURORA-17, 7319, and recent raw plus old retrieval.",
+              "user: turn 3: analyze KV block budget and crop policy.",
+              "assistant: turn 3: KV block budget and crop policy should stay env-gated until qfast long-context regression passes.",
+              "user: turn 9: analyze KV block budget and crop policy.",
+              "assistant: turn 9: KV block budget and crop policy should stay env-gated until qfast long-context regression passes."
+            ],
+            "keywords": [
+              "time",
+              "decode",
+              "analyze",
+              "track",
+              "prompt",
+              "tokens",
+              "prefill",
+              "vram",
+              "fallback",
+              "windowing",
+              "correctness",
+              "rollback"
+            ],
+            "score": 5.3989944640843435,
+            "time_range": [
+              1,
+              20
+            ],
+            "token_count": 743,
+            "token_end": 743,
+            "token_start": 0
+          },
+          {
+            "chunk_id": "chunk_000003_1476_2210",
+            "entities": [
+              "Record",
+              "Track",
+              "VRAM",
+              "FP8",
+              "MLP",
+              "INT4"
+            ],
+            "key_facts": [
+              "user: turn 21: analyze KV block budget and crop policy.",
+              "assistant: turn 21: KV block budget and crop policy should stay env-gated until qfast long-context regression passes.",
+              "user: turn 27: analyze KV block budget and crop policy.",
+              "assistant: turn 27: KV block budget and crop policy should stay env-gated until qfast long-context regression passes."
+            ],
+            "keywords": [
+              "time",
+              "decode",
+              "should",
+              "stay",
+              "env",
+              "gated",
+              "until",
+              "qfast",
+              "long",
+              "context",
+              "regression",
+              "passes"
+            ],
+            "score": 0.03646500157181236,
+            "time_range": [
+              40,
+              58
+            ],
+            "token_count": 734,
+            "token_end": 2210,
+            "token_start": 1476
+          },
+          {
+            "chunk_id": "chunk_000015_10359_11112",
+            "entities": [
+              "Record",
+              "Track",
+              "VRAM",
+              "FP8",
+              "MLP",
+              "INT4"
+            ],
+            "key_facts": [
+              "user: turn 135: analyze KV block budget and crop policy.",
+              "assistant: turn 135: KV block budget and crop policy should stay env-gated until qfast long-context regression passes.",
+              "user: turn 141: analyze KV block budget and crop policy.",
+              "assistant: turn 141: KV block budget and crop policy should stay env-gated until qfast long-context regression passes."
+            ],
+            "keywords": [
+              "time",
+              "decode",
+              "should",
+              "stay",
+              "env",
+              "gated",
+              "until",
+              "qfast",
+              "long",
+              "context",
+              "regression",
+              "passes"
+            ],
+            "score": 0.03646500157181236,
+            "time_range": [
+              268,
+              286
+            ],
+            "token_count": 753,
+            "token_end": 11112,
+            "token_start": 10359
+          },
+          {
+            "chunk_id": "chunk_000005_2947_3677",
+            "entities": [
+              "Record",
+              "Track",
+              "VRAM",
+              "FP8",
+              "MLP",
+              "INT4"
+            ],
+            "key_facts": [
+              "user: turn 39: analyze KV block budget and crop policy.",
+              "assistant: turn 39: KV block budget and crop policy should stay env-gated until qfast long-context regression passes.",
+              "user: turn 45: analyze KV block budget and crop policy.",
+              "assistant: turn 45: KV block budget and crop policy should stay env-gated until qfast long-context regression passes."
+            ],
+            "keywords": [
+              "time",
+              "kv",
+              "decode",
+              "should",
+              "stay",
+              "env",
+              "gated",
+              "until",
+              "qfast",
+              "long",
+              "context",
+              "regression"
+            ],
+            "score": 0.03644204171871951,
+            "time_range": [
+              78,
+              96
+            ],
+            "token_count": 730,
+            "token_end": 3677,
+            "token_start": 2947
+          }
+        ],
+        "retrieved_tokens_est": 936,
+        "summary_tokens_est": 895,
+        "trimmed_recent_messages": 0
+      }
+    },
+    {
+      "budget": 8192,
+      "env": {
+        "QFAST_DECODE_DISPATCH_MAX_KV_LEN": null,
+        "QFAST_FULL_ATTN_DECODE_WINDOW": null,
+        "QFAST_FULL_ATTN_SPLITSEQ_MIN_SEQ": null,
+        "QFAST_FULL_ATTN_SPLITSEQ_TILE": null
+      },
+      "failed": false,
+      "prompt_evidence": {
+        "old": {
+          "hit_count": 0,
+          "hits": {
+            "codename": false,
+            "policy": false,
+            "secret": false
+          },
+          "total": 3
+        },
+        "recent": {
+          "hit_count": 3,
+          "hits": {
+            "deadline": true,
+            "owner": true,
+            "ticket": true
+          },
+          "total": 3
+        }
+      },
+      "prompt_tokens": 8189,
+      "qfast_skipped": true,
+      "recent_window": 8192,
+      "retrieval_plan": {
+        "archived_chunk_count": 13,
+        "prompt_tokens_est": 8189,
+        "raw_recent_message_count": 191,
+        "recent_tokens_est": 7540,
+        "retrieved": [],
+        "retrieved_tokens_est": 0,
+        "summary_tokens_est": 0,
+        "trimmed_recent_messages": 16
+      }
+    }
+  ],
+  "top_k": 4,
+  "turns": 220
+}

@@ -1,0 +1,66 @@
+{
+  "decode_strategy": {
+    "batch": 1,
+    "execution": "normal_loop",
+    "experimental_paths": [],
+    "full_attention_path": "plain_full_attention",
+    "is_default_fast_path": true,
+    "kv_cache_dtype": "bf16",
+    "kv_len": 0,
+    "linear_attention_input_projection": "decode_qkv_z_a_b_fused_default",
+    "linear_proj_profile": "default",
+    "mlp_decode_mode": "fused",
+    "mlp_down_mode": "fused",
+    "mlp_down_path": "down_gemv_residual_fused",
+    "mlp_gate_up_kernel": "default",
+    "mlp_gate_up_path": "dual_gemv_silu_fused",
+    "notes": [],
+    "phase": "decode",
+    "q_len": 1,
+    "qkvz_mode": "off",
+    "weight_layout": "tile8x64"
+  },
+  "graph_argmax": false,
+  "kv_cache_dtype": "bf16",
+  "lengths": [
+    128
+  ],
+  "max_seq": 300,
+  "mode": "qfast-decode-length-sweep",
+  "prompt_actual_tokens": 128,
+  "prompt_target_tokens": 128,
+  "qfast_path": "qfast/qwen35_4b.qfast",
+  "qkvz_grouped_decode": "off",
+  "rows": [
+    {
+      "final_seq_len": 256,
+      "first_generated_ids": [
+        2629,
+        53,
+        11,
+        91613,
+        11,
+        1167,
+        79852,
+        20952
+      ],
+      "generate_ms_per_token": 29.280217406267184,
+      "generate_seconds": 3.7478678280021995,
+      "generate_tokens_per_second": 34.1527518776537,
+      "generated_tokens": 128,
+      "last_generated_ids": [
+        13,
+        198,
+        1919,
+        2715,
+        9071,
+        829,
+        7320,
+        53236
+      ],
+      "prefill_seconds": 1.3926975070062326,
+      "requested_new_tokens": 128,
+      "tokens_per_second_vs_first": 1.0
+    }
+  ]
+}

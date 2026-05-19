@@ -1,0 +1,32 @@
+[
+  {
+    "case": "math_short",
+    "mode": "transformers_bf16",
+    "passed": false,
+    "checks": {
+      "contains_888": false,
+      "no_obvious_repeat": true
+    },
+    "stats": {
+      "prefill_seconds": 0.0,
+      "generate_seconds": 15.547408231999725,
+      "new_tokens": 96.0
+    },
+    "text": "<|im_start|>user\nCompute 37*24. Return the final answer first, then one short explanation.<|im_end|>\n<|im_start|>assistant\n<think>\nThinking Process:\n\n1.  **Analyze the Request:**\n    *   Task: Compute $37 \\times 24$.\n    *   Format: Return the final answer first, then one short explanation.\n\n2.  **Compute the Multiplication:**\n    *   Method 1: Standard algorithm.\n        *   $37 \\times 24 = 37 \\times (20 + 4)$\n       "
+  },
+  {
+    "case": "math_short",
+    "mode": "qfast_sampler",
+    "passed": false,
+    "checks": {
+      "contains_888": false,
+      "no_obvious_repeat": true
+    },
+    "stats": {
+      "prefill_seconds": 0.917208455997752,
+      "generate_seconds": 3.5697102150006685,
+      "new_tokens": 96.0
+    },
+    "text": "user\nCompute 37*24. Return the final answer first, then one short explanation.\nassistant\n<think>\n\n</think>\n\n1088\nTo compute $37 \\times 24$, you can break down 24 into $(30 + 4)$. First, multiply 37 by 30 to get 1110. Then, multiply 37 by 4 to get 148. Finally, add these two results together: $1110 + 148 = 1088$."
+  }
+]

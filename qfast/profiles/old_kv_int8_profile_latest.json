@@ -1,0 +1,150 @@
+{
+  "head_dim": 256,
+  "heads": 16,
+  "mixed_budget": [
+    {
+      "all_bf16_mib": 2048.0,
+      "context_tokens": 16384,
+      "mixed_mib": 516.0,
+      "old_int8_mib_per_token": 0.0634765625,
+      "raw_bf16_mib_per_token": 0.125,
+      "recent_bf16_tokens": 2048,
+      "saved_mib": 1532.0,
+      "selected_old_int8_tokens": 4096,
+      "unrelated_old_released_tokens": 10240
+    },
+    {
+      "all_bf16_mib": 3072.0,
+      "context_tokens": 24576,
+      "mixed_mib": 516.0,
+      "old_int8_mib_per_token": 0.0634765625,
+      "raw_bf16_mib_per_token": 0.125,
+      "recent_bf16_tokens": 2048,
+      "saved_mib": 2556.0,
+      "selected_old_int8_tokens": 4096,
+      "unrelated_old_released_tokens": 18432
+    },
+    {
+      "all_bf16_mib": 4096.0,
+      "context_tokens": 32768,
+      "mixed_mib": 516.0,
+      "old_int8_mib_per_token": 0.0634765625,
+      "raw_bf16_mib_per_token": 0.125,
+      "recent_bf16_tokens": 2048,
+      "saved_mib": 3580.0,
+      "selected_old_int8_tokens": 4096,
+      "unrelated_old_released_tokens": 26624
+    }
+  ],
+  "mode": "old-kv-int8-offline-profile",
+  "notes": [
+    "Offline symmetric per-vector INT8 reference only.",
+    "Does not change qfast default path or attention kernels.",
+    "Scale overhead is included for K and V per token/head vector."
+  ],
+  "pack_unpack": [
+    {
+      "attention_error": {
+        "cosine": 0.9999749064445496,
+        "max_abs": 0.00058034248650074,
+        "mean_abs": 0.00012938008876517415,
+        "rmse": 0.0001619048707652837
+      },
+      "head_dim": 256,
+      "heads": 16,
+      "k_error": {
+        "cosine": 0.999975323677063,
+        "max_abs": 0.00985705852508545,
+        "mean_abs": 0.0029824539087712765,
+        "rmse": 0.0034751601051539183
+      },
+      "memory": {
+        "bf16_bytes": 8388608,
+        "bf16_mib": 8.0,
+        "int8_bytes": 4259840,
+        "int8_mib": 4.0625,
+        "ratio_vs_bf16": 0.5078125,
+        "saved_mib": 3.9375
+      },
+      "seed": 1234,
+      "tokens": 512,
+      "v_error": {
+        "cosine": 0.9999754428863525,
+        "max_abs": 0.009989365935325623,
+        "mean_abs": 0.0029825970996171236,
+        "rmse": 0.0034768872428685427
+      }
+    },
+    {
+      "attention_error": {
+        "cosine": 0.9999741315841675,
+        "max_abs": 0.0004302486777305603,
+        "mean_abs": 9.260341175831854e-05,
+        "rmse": 0.00011595137038966641
+      },
+      "head_dim": 256,
+      "heads": 16,
+      "k_error": {
+        "cosine": 0.9999758005142212,
+        "max_abs": 0.0100860595703125,
+        "mean_abs": 0.0029833840671926737,
+        "rmse": 0.0034766565077006817
+      },
+      "memory": {
+        "bf16_bytes": 16777216,
+        "bf16_mib": 16.0,
+        "int8_bytes": 8519680,
+        "int8_mib": 8.125,
+        "ratio_vs_bf16": 0.5078125,
+        "saved_mib": 7.875
+      },
+      "seed": 1235,
+      "tokens": 1024,
+      "v_error": {
+        "cosine": 0.9999759197235107,
+        "max_abs": 0.010739028453826904,
+        "mean_abs": 0.002981990808621049,
+        "rmse": 0.0034760150592774153
+      }
+    },
+    {
+      "attention_error": {
+        "cosine": 0.9999743103981018,
+        "max_abs": 0.0002971997018903494,
+        "mean_abs": 6.584300717804581e-05,
+        "rmse": 8.175169205060229e-05
+      },
+      "head_dim": 256,
+      "heads": 16,
+      "k_error": {
+        "cosine": 0.9999761581420898,
+        "max_abs": 0.010259568691253662,
+        "mean_abs": 0.0029844881501048803,
+        "rmse": 0.003478365484625101
+      },
+      "memory": {
+        "bf16_bytes": 33554432,
+        "bf16_mib": 32.0,
+        "int8_bytes": 17039360,
+        "int8_mib": 16.25,
+        "ratio_vs_bf16": 0.5078125,
+        "saved_mib": 15.75
+      },
+      "seed": 1236,
+      "tokens": 2048,
+      "v_error": {
+        "cosine": 0.9999762773513794,
+        "max_abs": 0.011461150832474232,
+        "mean_abs": 0.0029824133962392807,
+        "rmse": 0.003475685603916645
+      }
+    }
+  ],
+  "recent_tokens": 2048,
+  "selected_old_tokens": 4096,
+  "tokens": [
+    512,
+    1024,
+    2048
+  ]
+}

@@ -1,0 +1,79 @@
+[
+  {
+    "case": "five_items",
+    "mode": "qfast_sampler",
+    "passed": true,
+    "checks": {
+      "numbered_5": true,
+      "no_obvious_repeat": true
+    },
+    "stats": {
+      "prefill_seconds": 0.7716611209907569,
+      "generate_seconds": 4.353428799979156,
+      "new_tokens": 116.0
+    },
+    "text": "user\nExplain how to optimize a local LLM desktop agent. Output exactly five numbered items, one sentence each.\nassistant\n<think>\n\n</think>\n\n1. Select an LLM model with a smaller parameter count that still fits your specific task requirements.\n2. Implement aggressive quantization techniques to reduce the model's memory footprint and improve inference speed.\n4. Utilize hardware-specific acceleration libraries like ONNX Runtime or llama.cpp to leverage GPU or CPU efficiency.\n3. Optimize system context management by dynamically adjusting window sizes based on conversation length to save VRAM.\n5. Deploy models via vLLM or TensorRT-LLM to enable efficient batched processing and faster response times."
+  },
+  {
+    "case": "json_tool",
+    "mode": "qfast_sampler",
+    "passed": true,
+    "checks": {
+      "json_object": true,
+      "contains_tool_arguments": true
+    },
+    "stats": {
+      "prefill_seconds": 1.1464698650233913,
+      "generate_seconds": 1.3787136329920031,
+      "new_tokens": 37.0
+    },
+    "text": "user\nReturn only one JSON object for a tool call. The user wants to open calculator with expression 17*23. Use keys tool and arguments, where arguments is an object.\nassistant\n<think>\n\n</think>\n\n{\n  \"tool\": \"calculator\",\n  \"arguments\": {\n    \"expression\": \"17*23\"\n  }\n}"
+  },
+  {
+    "case": "memory_follow",
+    "mode": "qfast_sampler",
+    "passed": true,
+    "checks": {
+      "contains_openclaw": true,
+      "contains_5070": true,
+      "no_obvious_repeat": true
+    },
+    "stats": {
+      "prefill_seconds": 1.300818674993934,
+      "generate_seconds": 0.9330327349889558,
+      "new_tokens": 25.0
+    },
+    "text": "user\nRemember these facts: project_name is OpenClaw, target_device is RTX 5070 Laptop, and priority is long sessions. Now answer in one sentence: what is the project_name and target_device?\nassistant\n<think>\n\n</think>\n\nThe project_name is OpenClaw and the target_device is RTX 5070 Laptop."
+  },
+  {
+    "case": "calculator_tool_math",
+    "mode": "qfast_sampler",
+    "passed": true,
+    "checks": {
+      "json_object": true,
+      "contains_tool_arguments": true,
+      "contains_expression_37_24": true
+    },
+    "stats": {
+      "prefill_seconds": 1.1740660030045547,
+      "generate_seconds": 1.2279654899903107,
+      "new_tokens": 33.0
+    },
+    "text": "user\nReturn only one JSON object for a calculator tool call to compute 37*24. Use keys tool and arguments, with arguments.expression set to the arithmetic expression.\nassistant\n<think>\n\n</think>\n\n{\n  \"tool\": \"calculator\",\n  \"arguments\": {\n    \"expression\": \"37*24\"\n  }\n}"
+  },
+  {
+    "case": "long_thinking",
+    "mode": "qfast_sampler",
+    "passed": true,
+    "checks": {
+      "has_think": true,
+      "no_obvious_repeat": true
+    },
+    "stats": {
+      "prefill_seconds": 0.994132694992004,
+      "generate_seconds": 9.74989692500094,
+      "new_tokens": 256.0
+    },
+    "text": "user\nThink through a plan for a local LLM runtime that needs long conversations, low VRAM use, and fast inference. Then provide a concise final plan.\nassistant\n<think>\n\n</think>\n\nHere is a strategic plan to design a local LLM runtime optimized for **long context**, **low VRAM consumption**, and **fast inference**.\n\n### Strategic Analysis & Constraints\n\nTo achieve the \"Holy Trinity\" of Long Context + Low VRAM + Fast Speed on consumer hardware (typically 16GB–24GB GPUs), we must make specific architectural trade-offs:\n\n1.  **Long Conversations**: Standard models (e.g., 7B/8B) choke on 30k+ tokens with standard quantization. We need **context compression** or specialized architectures (like MoE or sliding windows) rather than just raw memory expansion.\n2.  **Low VRAM**: This requires aggressive quantization (GGUF/GGML format) and efficient kernel usage. We cannot afford high-precision tensors (FP16/BF16).\n3.  **Fast Inference**: This demands minimal CPU overhead, zero-copy data movement, and efficient batching strategies (continuous batching vs. static batch size).\n\n---\n\n### Detailed Implementation Plan\n\n#### Phase 1: Model Selection & Quantization Strategy\n*Goal: Fit large models into limited VRAM.*\n- **Base Architecture**: Select open-weight models"
+  }
+]

@@ -1,0 +1,56 @@
+{
+  "head_dim": 256,
+  "heads": 16,
+  "interpretation": {
+    "baseline": "existing qfast_full_attention_store_cache_gated_kernel",
+    "warp1": "one-warp-per-head standalone profile kernel; not wired into full-layer/generate path"
+  },
+  "kv_heads": 4,
+  "mode": "qfast-gated-scan-variants-profile",
+  "rows": [
+    {
+      "baseline_ms_per_call": 0.047157619992503896,
+      "baseline_seconds": 0.002357880999625195,
+      "max_abs_err": 1.4901161193847656e-07,
+      "mean_abs_err": 3.563813777418545e-08,
+      "repeat": 50,
+      "seq_len": 128,
+      "warp1_ms_per_call": 0.08167938009137288,
+      "warp1_seconds": 0.004083969004568644,
+      "warp1_speedup": 0.5773503660256692
+    },
+    {
+      "baseline_ms_per_call": 0.16559625990339555,
+      "baseline_seconds": 0.008279812995169777,
+      "max_abs_err": 1.4901161193847656e-07,
+      "mean_abs_err": 1.9201543466351723e-08,
+      "repeat": 50,
+      "seq_len": 512,
+      "warp1_ms_per_call": 0.29788902000291273,
+      "warp1_seconds": 0.014894451000145636,
+      "warp1_speedup": 0.5558991731275505
+    },
+    {
+      "baseline_ms_per_call": 0.33768223991501145,
+      "baseline_seconds": 0.016884111995750573,
+      "max_abs_err": 5.21540641784668e-08,
+      "mean_abs_err": 1.1670885591286151e-08,
+      "repeat": 50,
+      "seq_len": 1024,
+      "warp1_ms_per_call": 0.628836040123133,
+      "warp1_seconds": 0.03144180200615665,
+      "warp1_speedup": 0.5369956846762306
+    },
+    {
+      "baseline_ms_per_call": 1.438824740034761,
+      "baseline_seconds": 0.07194123700173805,
+      "max_abs_err": 1.7881393432617188e-07,
+      "mean_abs_err": 2.773595220162406e-08,
+      "repeat": 50,
+      "seq_len": 2048,
+      "warp1_ms_per_call": 2.4399882000579964,
+      "warp1_seconds": 0.12199941000289982,
+      "warp1_speedup": 0.5896851222479523
+    }
+  ]
+}

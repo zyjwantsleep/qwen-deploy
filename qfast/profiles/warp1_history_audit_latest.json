@@ -1,0 +1,132 @@
+{
+  "conclusion": {
+    "default_policy": "Keep QFAST_FULL_ATTN_WARP1_MIN_SEQ as an explicit experiment gate, default disabled.",
+    "next_work": [
+      "Investigate what changed in baseline rope_kv_write_attention between the old profile and current build.",
+      "Prioritize baseline internals: shared-score traffic, softmax/V reduce organization, KV reads, and head/block mapping.",
+      "Only reconsider warp1 if an old binary/source snapshot reproduces the previous baseline cliff and explains the delta."
+    ],
+    "summary": "Historical warp1 gains came from a baseline cliff around seq>=2048. The reproduced baseline no longer has that cliff at 2048, so warp1 is not a stable retained win."
+  },
+  "inputs": {
+    "new_latest": "/home/zhao/projects/qwen-deploy/qfast/profiles/gated_scan_variants_repro_latest_params.json",
+    "new_long": "/home/zhao/projects/qwen-deploy/qfast/profiles/gated_scan_variants_repro_long_params.json",
+    "old_latest": "/home/zhao/projects/qwen-deploy/qfast/profiles/gated_scan_variants_latest.json",
+    "old_long": "/home/zhao/projects/qwen-deploy/qfast/profiles/gated_scan_variants_long.json"
+  },
+  "latest_comparison": [
+    {
+      "baseline_ms_new_vs_old": 1.0125023291496444,
+      "new_baseline_ms": 0.047157619992503896,
+      "new_warp1_ms": 0.08167938009137288,
+      "new_warp1_speedup": 0.5773503660256692,
+      "old_baseline_ms": 0.04657532001147047,
+      "old_warp1_ms": 0.0814024600549601,
+      "old_warp1_speedup": 0.5721610867782674,
+      "seq_len": 128,
+      "warp1_ms_new_vs_old": 1.0034018632388482
+    },
+    {
+      "baseline_ms_new_vs_old": 1.0003898946185916,
+      "new_baseline_ms": 0.16559625990339555,
+      "new_warp1_ms": 0.29788902000291273,
+      "new_warp1_speedup": 0.5558991731275505,
+      "old_baseline_ms": 0.16553171997657046,
+      "old_warp1_ms": 0.2976303600007668,
+      "old_warp1_speedup": 0.5561654394939548,
+      "seq_len": 512,
+      "warp1_ms_new_vs_old": 1.0008690645744112
+    },
+    {
+      "baseline_ms_new_vs_old": 0.9985032013132706,
+      "new_baseline_ms": 0.33768223991501145,
+      "new_warp1_ms": 0.628836040123133,
+      "new_warp1_speedup": 0.5369956846762306,
+      "old_baseline_ms": 0.3381884399277624,
+      "old_warp1_ms": 0.6300770799862221,
+      "old_warp1_speedup": 0.5367413776345548,
+      "seq_len": 1024,
+      "warp1_ms_new_vs_old": 0.9980303364421441
+    },
+    {
+      "baseline_ms_new_vs_old": 0.37080255338578805,
+      "new_baseline_ms": 1.438824740034761,
+      "new_warp1_ms": 2.4399882000579964,
+      "new_warp1_speedup": 0.5896851222479523,
+      "old_baseline_ms": 3.8802989000396337,
+      "old_warp1_ms": 2.3872951600060333,
+      "old_warp1_speedup": 1.6253955376132994,
+      "seq_len": 2048,
+      "warp1_ms_new_vs_old": 1.0220722769998118
+    }
+  ],
+  "long_comparison": [
+    {
+      "baseline_ms_new_vs_old": 1.072207894131146,
+      "new_baseline_ms": 0.2649440000823233,
+      "new_warp1_ms": 0.44299483342911117,
+      "new_warp1_speedup": 0.5980746954348399,
+      "old_baseline_ms": 0.24710133317663954,
+      "old_warp1_ms": 0.444658966686499,
+      "old_warp1_speedup": 0.5557097724082446,
+      "seq_len": 768,
+      "warp1_ms_new_vs_old": 0.9962575065790563
+    },
+    {
+      "baseline_ms_new_vs_old": 1.001743719098446,
+      "new_baseline_ms": 0.33825763312052004,
+      "new_warp1_ms": 0.6279241000205124,
+      "new_warp1_speedup": 0.538691910550129,
+      "old_baseline_ms": 0.33766883352654986,
+      "old_warp1_ms": 0.6275496334031535,
+      "old_warp1_speedup": 0.5380751028335364,
+      "seq_len": 1024,
+      "warp1_ms_new_vs_old": 1.000596712351385
+    },
+    {
+      "baseline_ms_new_vs_old": 1.0003761132555904,
+      "new_baseline_ms": 0.9099085667306402,
+      "new_warp1_ms": 1.7972207666995625,
+      "new_warp1_speedup": 0.5062864749785899,
+      "old_baseline_ms": 0.9095664667256642,
+      "old_warp1_ms": 1.7910948665909625,
+      "old_warp1_speedup": 0.507827074763977,
+      "seq_len": 1536,
+      "warp1_ms_new_vs_old": 1.0034201985739928
+    },
+    {
+      "baseline_ms_new_vs_old": 0.2643084172029259,
+      "new_baseline_ms": 1.3170474332582671,
+      "new_warp1_ms": 2.5602144664541506,
+      "new_warp1_speedup": 0.5144285568710004,
+      "old_baseline_ms": 4.982994666594702,
+      "old_warp1_ms": 2.390557233350895,
+      "old_warp1_speedup": 2.0844490134251803,
+      "seq_len": 2048,
+      "warp1_ms_new_vs_old": 1.070969743261676
+    },
+    {
+      "baseline_ms_new_vs_old": 0.5562588004532648,
+      "new_baseline_ms": 4.0492354666639585,
+      "new_warp1_ms": 3.5778679334422727,
+      "new_warp1_speedup": 1.1317453695861217,
+      "old_baseline_ms": 7.279409266629955,
+      "old_warp1_ms": 3.5884907333335527,
+      "old_warp1_speedup": 2.0285434205002666,
+      "seq_len": 3072,
+      "warp1_ms_new_vs_old": 0.9970397583049039
+    },
+    {
+      "baseline_ms_new_vs_old": 0.6403871991595134,
+      "new_baseline_ms": 4.928156600120322,
+      "new_warp1_ms": 4.766894399896652,
+      "new_warp1_speedup": 1.0338296145656523,
+      "old_baseline_ms": 7.695588866530064,
+      "old_warp1_ms": 4.7811630332338,
+      "old_warp1_speedup": 1.6095642029017059,
+      "seq_len": 4096,
+      "warp1_ms_new_vs_old": 0.9970156563919769
+    }
+  ],
+  "mode": "qfast-warp1-history-audit"
+}

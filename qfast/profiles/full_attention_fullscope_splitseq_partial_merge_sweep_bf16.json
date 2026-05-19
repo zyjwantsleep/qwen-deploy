@@ -1,0 +1,135 @@
+{
+  "cases": [
+    {
+      "cache_dtype": "bf16",
+      "kv_cache_dtype_code": 0,
+      "rows": [
+        {
+          "check_against_mode": 8,
+          "max_abs_err": 0.0,
+          "mean_abs_err": 0.0,
+          "mode": 8,
+          "ms_per_call": 0.3243875167148265,
+          "name": "standalone_fused_baseline",
+          "repeat": 60,
+          "seconds": 0.019463251002889592,
+          "vs_fused_baseline": 1.0
+        },
+        {
+          "check_against_mode": 8,
+          "max_abs_err": 1.816079020500183e-08,
+          "mean_abs_err": 1.9553454411180837e-09,
+          "mode": 43,
+          "ms_per_call": 0.060668933413883984,
+          "name": "fullscope_splitseq_tile32_partial_merge",
+          "repeat": 60,
+          "seconds": 0.003640136004833039,
+          "vs_fused_baseline": 0.18702610392747904
+        },
+        {
+          "check_against_mode": 8,
+          "max_abs_err": 2.0954757928848267e-08,
+          "mean_abs_err": 2.149682654106755e-09,
+          "mode": 44,
+          "ms_per_call": 0.06355441667741009,
+          "name": "fullscope_splitseq_tile64_partial_merge",
+          "repeat": 60,
+          "seconds": 0.0038132650006446056,
+          "vs_fused_baseline": 0.19592127749256652
+        }
+      ],
+      "seq_len": 1024
+    },
+    {
+      "cache_dtype": "bf16",
+      "kv_cache_dtype_code": 0,
+      "rows": [
+        {
+          "check_against_mode": 8,
+          "max_abs_err": 0.0,
+          "mean_abs_err": 0.0,
+          "mode": 8,
+          "ms_per_call": 0.6674504333204823,
+          "name": "standalone_fused_baseline",
+          "repeat": 60,
+          "seconds": 0.040047025999228936,
+          "vs_fused_baseline": 1.0
+        },
+        {
+          "check_against_mode": 8,
+          "max_abs_err": 1.1920928955078125e-07,
+          "mean_abs_err": 1.23042180888433e-08,
+          "mode": 43,
+          "ms_per_call": 0.10904141660527482,
+          "name": "fullscope_splitseq_tile32_partial_merge",
+          "repeat": 60,
+          "seconds": 0.006542484996316489,
+          "vs_fused_baseline": 0.16337005890131412
+        },
+        {
+          "check_against_mode": 8,
+          "max_abs_err": 1.1920928955078125e-07,
+          "mean_abs_err": 1.0076702139372173e-08,
+          "mode": 44,
+          "ms_per_call": 0.10599110003871222,
+          "name": "fullscope_splitseq_tile64_partial_merge",
+          "repeat": 60,
+          "seconds": 0.006359466002322733,
+          "vs_fused_baseline": 0.1587999568918096
+        }
+      ],
+      "seq_len": 2048
+    },
+    {
+      "cache_dtype": "bf16",
+      "kv_cache_dtype_code": 0,
+      "rows": [
+        {
+          "check_against_mode": 8,
+          "max_abs_err": 0.0,
+          "mean_abs_err": 0.0,
+          "mode": 8,
+          "ms_per_call": 2.3498320166254416,
+          "name": "standalone_fused_baseline",
+          "repeat": 60,
+          "seconds": 0.1409899209975265,
+          "vs_fused_baseline": 1.0
+        },
+        {
+          "check_against_mode": 8,
+          "max_abs_err": 1.7881393432617188e-07,
+          "mean_abs_err": 8.430539821802085e-09,
+          "mode": 43,
+          "ms_per_call": 0.2861334665794857,
+          "name": "fullscope_splitseq_tile32_partial_merge",
+          "repeat": 60,
+          "seconds": 0.01716800799476914,
+          "vs_fused_baseline": 0.12176762617712462
+        },
+        {
+          "check_against_mode": 8,
+          "max_abs_err": 1.1920928955078125e-07,
+          "mean_abs_err": 4.74458605737027e-09,
+          "mode": 44,
+          "ms_per_call": 0.2863056333202015,
+          "name": "fullscope_splitseq_tile64_partial_merge",
+          "repeat": 60,
+          "seconds": 0.01717833799921209,
+          "vs_fused_baseline": 0.12184089385732376
+        }
+      ],
+      "seq_len": 4096
+    }
+  ],
+  "head_dim": 256,
+  "heads": 16,
+  "kv_heads": 4,
+  "mode": "qfast-full-attention-attribution-profile",
+  "notes": {
+    "bf16_cache": "matches the default runtime KV cache storage more closely than the older standalone FP32-only profile",
+    "default_warp1_decode_path": "disabled unless QFAST_FULL_ATTN_WARP1_MIN_SEQ is set to a positive threshold",
+    "mode_0": "q/k norm plus current-token KV write on the fused baseline path",
+    "mode_7": "split path that adds q/k norm plus current-token KV write before QK scores, softmax, and V reduce"
+  },
+  "repeat": 60
+}

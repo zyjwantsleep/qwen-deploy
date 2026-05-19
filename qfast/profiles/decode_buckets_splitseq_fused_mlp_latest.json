@@ -1,0 +1,1798 @@
+{
+  "bucket_notes": {
+    "full_attention_rope_kv_scan_fused": "Fused full-attention decode kernel event. Includes Q/K norm/RoPE-like work, current KV write, historical KV load/scan, softmax/value mix, and splitseq tile+merge work when enabled.",
+    "wall_event_gap": "Outer wall time minus CUDA-event-visible operator time. In this profiling mode it includes Python/C++ dispatch, launch/synchronization overhead, and profiler event overhead."
+  },
+  "disable_splitseq": false,
+  "failures": [],
+  "gate_semantics": "Splitseq default gate is based on current full-attention KV length (kv_len), not generated-token count.",
+  "lengths": [
+    128,
+    512,
+    2048,
+    4096
+  ],
+  "mode": "qfast-decode-bucket-profile",
+  "new_tokens": 16,
+  "ran_profiles": true,
+  "runs": [
+    {
+      "command": [
+        "/home/zhao/projects/qwen-deploy/.venv/bin/python",
+        "qfast/tools/profile_decode_events.py",
+        "--model-dir",
+        "models/Qwen3.5-4B",
+        "--qfast-path",
+        "qfast/qwen35_4b.qfast",
+        "--prompt-tokens",
+        "128",
+        "--new-tokens",
+        "16",
+        "--max-seq",
+        "400",
+        "--out",
+        "qfast/profiles/decode_buckets_len128_nt16.json"
+      ],
+      "ok": true,
+      "output": "mode: qfast-decode-events-profile\nprofile_path: /home/zhao/projects/qwen-deploy/qfast/profiles/decode_buckets_len128_nt16.json\nprompt_tokens: 128\nprompt_prepare_mode: bf16_chunk_prefill\nnew_tokens: 16\nrecords: 4176\ndecode_wall_ms_per_token: 45.328548\ndecode_measured_ms_per_token: 31.044928\nsplitseq_hit_count: 0\nfirst_priority: int4_gemv\nop: int4_gate_up_silu ms: 117.233248 share: 0.236015\nop: int4_qkv_z_projection ms: 90.671904 share: 0.182542\nop: int4_down ms: 70.314368 share: 0.141558\nop: lm_head ms: 70.207487 share: 0.141343\nop: linear_attention_scan ms: 29.91552 share: 0.060226\nop: int4_o_projection ms: 28.98576 share: 0.058354\nop: full_qkv_projection ms: 28.304896 share: 0.056984\nop: residual_norm ms: 18.640352 share: 0.037527\nop: input_norm ms: 15.751808 share: 0.031712\nop: rope_kv_write_attention ms: 13.018528 share: 0.026209\nop: full_int4_o_projection ms: 11.775552 share: 0.023707\nop: decode_final_norm ms: 0.785952 share: 0.001582\nop: sampling_argmax ms: 0.7656 share: 0.001541\nop: token_embedding ms: 0.347872 share: 0.0007\nkernel_launch_estimate_top:\nop: residual_norm launches_per_token: 96.0\nop: input_norm launches_per_token: 64.0\nop: linear_attention_scan launches_per_token: 48.0\nop: int4_gate_up_silu launches_per_token: 32.0\nop: int4_down launches_per_token: 32.0\nop: int4_qkv_z_projection launches_per_token: 24.0\nop: int4_o_projection launches_per_token: 24.0\nop: full_qkv_projection launches_per_token: 24.0\ntoken_window_summary:\nwindow: 0-15 measured_ms_per_token: 31.044928 rope_kv_ms_per_token: 0.813658\n",
+      "profile_path": "qfast/profiles/decode_buckets_len128_nt16.json",
+      "returncode": 0,
+      "seconds": 18.73762733199692
+    },
+    {
+      "command": [
+        "/home/zhao/projects/qwen-deploy/.venv/bin/python",
+        "qfast/tools/profile_decode_events.py",
+        "--model-dir",
+        "models/Qwen3.5-4B",
+        "--qfast-path",
+        "qfast/qwen35_4b.qfast",
+        "--prompt-tokens",
+        "512",
+        "--new-tokens",
+        "16",
+        "--max-seq",
+        "784",
+        "--out",
+        "qfast/profiles/decode_buckets_len512_nt16.json"
+      ],
+      "ok": true,
+      "output": "mode: qfast-decode-events-profile\nprofile_path: /home/zhao/projects/qwen-deploy/qfast/profiles/decode_buckets_len512_nt16.json\nprompt_tokens: 512\nprompt_prepare_mode: bf16_chunk_prefill\nnew_tokens: 16\nrecords: 4176\ndecode_wall_ms_per_token: 43.009462\ndecode_measured_ms_per_token: 30.44035\nsplitseq_hit_count: 128\nfirst_priority: int4_gemv\nop: int4_gate_up_silu ms: 116.580928 share: 0.239363\nop: int4_qkv_z_projection ms: 90.354272 share: 0.185515\nop: lm_head ms: 70.227295 share: 0.14419\nop: int4_down ms: 69.274432 share: 0.142234\nop: linear_attention_scan ms: 28.576544 share: 0.058673\nop: full_qkv_projection ms: 28.022144 share: 0.057535\nop: int4_o_projection ms: 27.316192 share: 0.056085\nop: residual_norm ms: 15.735392 share: 0.032308\nop: input_norm ms: 15.228448 share: 0.031267\nop: full_int4_o_projection ms: 12.318304 share: 0.025292\nop: rope_kv_write_attention ms: 11.436544 share: 0.023481\nop: decode_final_norm ms: 0.775712 share: 0.001593\nop: sampling_argmax ms: 0.758368 share: 0.001557\nop: token_embedding ms: 0.441024 share: 0.000906\nkernel_launch_estimate_top:\nop: residual_norm launches_per_token: 96.0\nop: input_norm launches_per_token: 64.0\nop: linear_attention_scan launches_per_token: 48.0\nop: int4_gate_up_silu launches_per_token: 32.0\nop: int4_down launches_per_token: 32.0\nop: int4_qkv_z_projection launches_per_token: 24.0\nop: int4_o_projection launches_per_token: 24.0\nop: full_qkv_projection launches_per_token: 24.0\ntoken_window_summary:\nwindow: 0-15 measured_ms_per_token: 30.44035 rope_kv_ms_per_token: 0.714784\n",
+      "profile_path": "qfast/profiles/decode_buckets_len512_nt16.json",
+      "returncode": 0,
+      "seconds": 17.89982065699587
+    },
+    {
+      "command": [
+        "/home/zhao/projects/qwen-deploy/.venv/bin/python",
+        "qfast/tools/profile_decode_events.py",
+        "--model-dir",
+        "models/Qwen3.5-4B",
+        "--qfast-path",
+        "qfast/qwen35_4b.qfast",
+        "--prompt-tokens",
+        "2048",
+        "--new-tokens",
+        "16",
+        "--max-seq",
+        "2320",
+        "--out",
+        "qfast/profiles/decode_buckets_len2048_nt16.json"
+      ],
+      "ok": true,
+      "output": "mode: qfast-decode-events-profile\nprofile_path: /home/zhao/projects/qwen-deploy/qfast/profiles/decode_buckets_len2048_nt16.json\nprompt_tokens: 2048\nprompt_prepare_mode: bf16_chunk_prefill\nnew_tokens: 16\nrecords: 4176\ndecode_wall_ms_per_token: 43.951939\ndecode_measured_ms_per_token: 31.286086\nsplitseq_hit_count: 128\nfirst_priority: int4_gemv\nop: int4_gate_up_silu ms: 118.040288 share: 0.235808\nop: int4_qkv_z_projection ms: 88.832224 share: 0.17746\nop: lm_head ms: 70.158496 share: 0.140155\nop: int4_down ms: 68.93808 share: 0.137717\nop: linear_attention_scan ms: 28.468 share: 0.05687\nop: int4_o_projection ms: 27.88448 share: 0.055705\nop: full_qkv_projection ms: 27.51872 share: 0.054974\nop: rope_kv_write_attention ms: 23.870336 share: 0.047686\nop: residual_norm ms: 19.639104 share: 0.039233\nop: input_norm ms: 13.492224 share: 0.026953\nop: full_int4_o_projection ms: 11.676512 share: 0.023326\nop: sampling_argmax ms: 0.928416 share: 0.001855\nop: decode_final_norm ms: 0.720288 share: 0.001439\nop: token_embedding ms: 0.410208 share: 0.000819\nkernel_launch_estimate_top:\nop: residual_norm launches_per_token: 96.0\nop: input_norm launches_per_token: 64.0\nop: linear_attention_scan launches_per_token: 48.0\nop: int4_gate_up_silu launches_per_token: 32.0\nop: int4_down launches_per_token: 32.0\nop: int4_qkv_z_projection launches_per_token: 24.0\nop: int4_o_projection launches_per_token: 24.0\nop: full_qkv_projection launches_per_token: 24.0\ntoken_window_summary:\nwindow: 0-15 measured_ms_per_token: 31.286086 rope_kv_ms_per_token: 1.491896\n",
+      "profile_path": "qfast/profiles/decode_buckets_len2048_nt16.json",
+      "returncode": 0,
+      "seconds": 40.99565777099633
+    },
+    {
+      "command": [
+        "/home/zhao/projects/qwen-deploy/.venv/bin/python",
+        "qfast/tools/profile_decode_events.py",
+        "--model-dir",
+        "models/Qwen3.5-4B",
+        "--qfast-path",
+        "qfast/qwen35_4b.qfast",
+        "--prompt-tokens",
+        "4096",
+        "--new-tokens",
+        "16",
+        "--max-seq",
+        "4368",
+        "--out",
+        "qfast/profiles/decode_buckets_len4096_nt16.json"
+      ],
+      "ok": true,
+      "output": "mode: qfast-decode-events-profile\nprofile_path: /home/zhao/projects/qwen-deploy/qfast/profiles/decode_buckets_len4096_nt16.json\nprompt_tokens: 4096\nprompt_prepare_mode: bf16_chunk_prefill\nnew_tokens: 16\nrecords: 4176\ndecode_wall_ms_per_token: 44.871357\ndecode_measured_ms_per_token: 32.033742\nsplitseq_hit_count: 128\nfirst_priority: int4_gemv\nop: int4_gate_up_silu ms: 117.882816 share: 0.229997\nop: int4_qkv_z_projection ms: 89.500992 share: 0.174622\nop: lm_head ms: 70.21856 share: 0.137001\nop: int4_down ms: 68.7384 share: 0.134113\nop: rope_kv_write_attention ms: 38.8512 share: 0.075801\nop: linear_attention_scan ms: 28.361408 share: 0.055335\nop: full_qkv_projection ms: 28.032576 share: 0.054693\nop: int4_o_projection ms: 27.326336 share: 0.053316\nop: residual_norm ms: 18.685504 share: 0.036457\nop: input_norm ms: 11.799488 share: 0.023022\nop: full_int4_o_projection ms: 11.187008 share: 0.021827\nop: sampling_argmax ms: 0.811296 share: 0.001583\nop: decode_final_norm ms: 0.630688 share: 0.001231\nop: token_embedding ms: 0.5136 share: 0.001002\nkernel_launch_estimate_top:\nop: residual_norm launches_per_token: 96.0\nop: input_norm launches_per_token: 64.0\nop: linear_attention_scan launches_per_token: 48.0\nop: int4_gate_up_silu launches_per_token: 32.0\nop: int4_down launches_per_token: 32.0\nop: int4_qkv_z_projection launches_per_token: 24.0\nop: int4_o_projection launches_per_token: 24.0\nop: full_qkv_projection launches_per_token: 24.0\ntoken_window_summary:\nwindow: 0-15 measured_ms_per_token: 32.033742 rope_kv_ms_per_token: 2.4282\n",
+      "profile_path": "qfast/profiles/decode_buckets_len4096_nt16.json",
+      "returncode": 0,
+      "seconds": 90.5357538209937
+    }
+  ],
+  "summaries": [
+    {
+      "bucket_op_summary": [
+        {
+          "event_share": 0.23601530096157064,
+          "ms": 117.23324811458588,
+          "ms_per_token": 7.327078007161617,
+          "name": "mlp_int4::int4_gate_up_silu",
+          "wall_share": 0.16164378300638435
+        },
+        {
+          "event_share": 0.18254170300805977,
+          "ms": 90.67190420627594,
+          "ms_per_token": 5.666994012892246,
+          "name": "linear_attention_projection::int4_qkv_z_projection",
+          "wall_share": 0.12502041736461453
+        },
+        {
+          "event_share": 0.14155768051193476,
+          "ms": 70.31436781585217,
+          "ms_per_token": 4.39464798849076,
+          "name": "mlp_int4::int4_down",
+          "wall_share": 0.09695099808500987
+        },
+        {
+          "event_share": 0.14134250609876262,
+          "ms": 70.20748662948608,
+          "ms_per_token": 4.38796791434288,
+          "name": "lm_head::lm_head",
+          "wall_share": 0.09680362795260906
+        },
+        {
+          "event_share": 0.06022626318300283,
+          "ms": 29.91551999375224,
+          "ms_per_token": 1.869719999609515,
+          "name": "linear_attention_scan::linear_attention_scan",
+          "wall_share": 0.04124817745957854
+        },
+        {
+          "event_share": 0.058354459780100426,
+          "ms": 28.98575996607542,
+          "ms_per_token": 1.8116099978797138,
+          "name": "linear_attention_projection::int4_o_projection",
+          "wall_share": 0.039966203867795896
+        },
+        {
+          "event_share": 0.05698373682737408,
+          "ms": 28.304896041750908,
+          "ms_per_token": 1.7690560026094317,
+          "name": "full_attention_qkv_o_projection::full_qkv_projection",
+          "wall_share": 0.039027413701947934
+        },
+        {
+          "event_share": 0.03752696747855746,
+          "ms": 18.640352008864284,
+          "ms_per_token": 1.1650220005540177,
+          "name": "norm_residual::residual_norm",
+          "wall_share": 0.02570172765612042
+        },
+        {
+          "event_share": 0.031711718052570115,
+          "ms": 15.751808020286262,
+          "ms_per_token": 0.9844880012678914,
+          "name": "norm_residual::input_norm",
+          "wall_share": 0.021718939622833732
+        },
+        {
+          "event_share": 0.026209047802550275,
+          "ms": 13.018527999520302,
+          "ms_per_token": 0.8136579999700189,
+          "name": "full_attention_rope_kv_scan_fused::rope_kv_write_attention",
+          "wall_share": 0.017950232965994045
+        },
+        {
+          "event_share": 0.023706674412009066,
+          "ms": 11.775551974773407,
+          "ms_per_token": 0.7359719984233379,
+          "name": "full_attention_qkv_o_projection::full_int4_o_projection",
+          "wall_share": 0.016236390263026854
+        },
+        {
+          "event_share": 0.0015822874550710472,
+          "ms": 0.7859519999474287,
+          "ms_per_token": 0.049121999996714294,
+          "name": "norm_residual::decode_final_norm",
+          "wall_share": 0.0010836879176866331
+        },
+        {
+          "event_share": 0.0015413145852523943,
+          "ms": 0.7656000033020973,
+          "ms_per_token": 0.04785000020638108,
+          "name": "sampling::sampling_argmax",
+          "wall_share": 0.001055626136729501
+        },
+        {
+          "event_share": 0.0007003398431845282,
+          "ms": 0.34787199925631285,
+          "ms_per_token": 0.021741999953519553,
+          "name": "token_embedding::token_embedding",
+          "wall_share": 0.0004796535698373127
+        }
+      ],
+      "bucket_summary": [
+        {
+          "event_share": 0.3775729814735054,
+          "ms": 187.54761593043804,
+          "ms_per_token": 11.721725995652378,
+          "name": "mlp_int4",
+          "wall_share": 0.2585947810913942
+        },
+        {
+          "event_share": 0.2408961627881602,
+          "ms": 119.65766417235136,
+          "ms_per_token": 7.47860401077196,
+          "name": "linear_attention_projection",
+          "wall_share": 0.16498662123241042
+        },
+        {
+          "event_share": 0.14134250609876262,
+          "ms": 70.20748662948608,
+          "ms_per_token": 4.38796791434288,
+          "name": "lm_head",
+          "wall_share": 0.09680362795260906
+        },
+        {
+          "event_share": 0.08069041123938314,
+          "ms": 40.080448016524315,
+          "ms_per_token": 2.5050280010327697,
+          "name": "full_attention_qkv_o_projection",
+          "wall_share": 0.05526380396497479
+        },
+        {
+          "event_share": 0.07082097298619862,
+          "ms": 35.178112029097974,
+          "ms_per_token": 2.1986320018186234,
+          "name": "norm_residual",
+          "wall_share": 0.048504355196640786
+        },
+        {
+          "event_share": 0.06022626318300283,
+          "ms": 29.91551999375224,
+          "ms_per_token": 1.869719999609515,
+          "name": "linear_attention_scan",
+          "wall_share": 0.04124817745957854
+        },
+        {
+          "event_share": 0.026209047802550275,
+          "ms": 13.018527999520302,
+          "ms_per_token": 0.8136579999700189,
+          "name": "full_attention_rope_kv_scan_fused",
+          "wall_share": 0.017950232965994045
+        },
+        {
+          "event_share": 0.0015413145852523943,
+          "ms": 0.7656000033020973,
+          "ms_per_token": 0.04785000020638108,
+          "name": "sampling",
+          "wall_share": 0.001055626136729501
+        },
+        {
+          "event_share": 0.0007003398431845282,
+          "ms": 0.34787199925631285,
+          "ms_per_token": 0.021741999953519553,
+          "name": "token_embedding",
+          "wall_share": 0.0004796535698373127
+        }
+      ],
+      "event_measured_ms": 496.7188467737287,
+      "event_measured_ms_per_token": 31.044927923358046,
+      "generated_tokens": [
+        2629,
+        53,
+        11,
+        91613,
+        11,
+        1167,
+        79852,
+        20952,
+        11,
+        496,
+        20952,
+        11,
+        11491,
+        1679,
+        11,
+        31088
+      ],
+      "launch_estimate_by_bucket": [
+        {
+          "launches": 2592,
+          "launches_per_token": 162.0,
+          "name": "norm_residual",
+          "records": 1040,
+          "records_per_token": 65.0
+        },
+        {
+          "launches": 1024,
+          "launches_per_token": 64.0,
+          "name": "mlp_int4",
+          "records": 1024,
+          "records_per_token": 64.0
+        },
+        {
+          "launches": 768,
+          "launches_per_token": 48.0,
+          "name": "linear_attention_projection",
+          "records": 768,
+          "records_per_token": 48.0
+        },
+        {
+          "launches": 768,
+          "launches_per_token": 48.0,
+          "name": "linear_attention_scan",
+          "records": 384,
+          "records_per_token": 24.0
+        },
+        {
+          "launches": 512,
+          "launches_per_token": 32.0,
+          "name": "full_attention_qkv_o_projection",
+          "records": 256,
+          "records_per_token": 16.0
+        },
+        {
+          "launches": 128,
+          "launches_per_token": 8.0,
+          "name": "full_attention_rope_kv_scan_fused",
+          "records": 128,
+          "records_per_token": 8.0
+        },
+        {
+          "launches": 32,
+          "launches_per_token": 2.0,
+          "name": "sampling",
+          "records": 16,
+          "records_per_token": 1.0
+        },
+        {
+          "launches": 16,
+          "launches_per_token": 1.0,
+          "name": "lm_head",
+          "records": 16,
+          "records_per_token": 1.0
+        },
+        {
+          "launches": 16,
+          "launches_per_token": 1.0,
+          "name": "token_embedding",
+          "records": 16,
+          "records_per_token": 1.0
+        }
+      ],
+      "layer_type_bucket_summary": [
+        {
+          "event_share": 0.2846564829693475,
+          "ms": 141.39423994719982,
+          "ms_per_token": 8.837139996699989,
+          "name": "linear_attention::mlp_int4",
+          "wall_share": 0.19495749037029525
+        },
+        {
+          "event_share": 0.2408961627881602,
+          "ms": 119.65766417235136,
+          "ms_per_token": 7.47860401077196,
+          "name": "linear_attention::linear_attention_projection",
+          "wall_share": 0.16498662123241042
+        },
+        {
+          "event_share": 0.14134250609876262,
+          "ms": 70.20748662948608,
+          "ms_per_token": 4.38796791434288,
+          "name": "none::lm_head",
+          "wall_share": 0.09680362795260906
+        },
+        {
+          "event_share": 0.09291649850415794,
+          "ms": 46.15337598323822,
+          "ms_per_token": 2.8845859989523888,
+          "name": "full_attention::mlp_int4",
+          "wall_share": 0.06363729072109897
+        },
+        {
+          "event_share": 0.08069041123938314,
+          "ms": 40.080448016524315,
+          "ms_per_token": 2.5050280010327697,
+          "name": "full_attention::full_attention_qkv_o_projection",
+          "wall_share": 0.05526380396497479
+        },
+        {
+          "event_share": 0.06022626318300283,
+          "ms": 29.91551999375224,
+          "ms_per_token": 1.869719999609515,
+          "name": "linear_attention::linear_attention_scan",
+          "wall_share": 0.04124817745957854
+        },
+        {
+          "event_share": 0.05119219491267104,
+          "ms": 25.428128020837903,
+          "ms_per_token": 1.589258001302369,
+          "name": "linear_attention::norm_residual",
+          "wall_share": 0.03506086263208713
+        },
+        {
+          "event_share": 0.026209047802550275,
+          "ms": 13.018527999520302,
+          "ms_per_token": 0.8136579999700189,
+          "name": "full_attention::full_attention_rope_kv_scan_fused",
+          "wall_share": 0.017950232965994045
+        },
+        {
+          "event_share": 0.01804649061845653,
+          "ms": 8.964032008312643,
+          "ms_per_token": 0.5602520005195402,
+          "name": "full_attention::norm_residual",
+          "wall_share": 0.012359804646867017
+        },
+        {
+          "event_share": 0.0015822874550710472,
+          "ms": 0.7859519999474287,
+          "ms_per_token": 0.049121999996714294,
+          "name": "none::norm_residual",
+          "wall_share": 0.0010836879176866331
+        },
+        {
+          "event_share": 0.0015413145852523943,
+          "ms": 0.7656000033020973,
+          "ms_per_token": 0.04785000020638108,
+          "name": "none::sampling",
+          "wall_share": 0.001055626136729501
+        },
+        {
+          "event_share": 0.0007003398431845282,
+          "ms": 0.34787199925631285,
+          "ms_per_token": 0.021741999953519553,
+          "name": "none::token_embedding",
+          "wall_share": 0.0004796535698373127
+        }
+      ],
+      "length_target": 128,
+      "new_tokens": 16,
+      "profile_path": "qfast/profiles/decode_buckets_len128_nt16.json",
+      "prompt_actual_tokens": 128,
+      "splitseq_hit_count": 0,
+      "top_event_bucket": "mlp_int4",
+      "top_wall_component": "wall_event_gap",
+      "wall_components": [
+        {
+          "event_share": null,
+          "ms": 228.53792422101833,
+          "ms_per_token": 14.283620263813646,
+          "name": "wall_event_gap",
+          "wall_share": 0.3151131204298313
+        },
+        {
+          "event_share": 0.3775729814735054,
+          "ms": 187.54761593043804,
+          "ms_per_token": 11.721725995652378,
+          "name": "mlp_int4",
+          "wall_share": 0.2585947810913942
+        },
+        {
+          "event_share": 0.2408961627881602,
+          "ms": 119.65766417235136,
+          "ms_per_token": 7.47860401077196,
+          "name": "linear_attention_projection",
+          "wall_share": 0.16498662123241042
+        },
+        {
+          "event_share": 0.14134250609876262,
+          "ms": 70.20748662948608,
+          "ms_per_token": 4.38796791434288,
+          "name": "lm_head",
+          "wall_share": 0.09680362795260906
+        },
+        {
+          "event_share": 0.08069041123938314,
+          "ms": 40.080448016524315,
+          "ms_per_token": 2.5050280010327697,
+          "name": "full_attention_qkv_o_projection",
+          "wall_share": 0.05526380396497479
+        },
+        {
+          "event_share": 0.07082097298619862,
+          "ms": 35.178112029097974,
+          "ms_per_token": 2.1986320018186234,
+          "name": "norm_residual",
+          "wall_share": 0.048504355196640786
+        },
+        {
+          "event_share": 0.06022626318300283,
+          "ms": 29.91551999375224,
+          "ms_per_token": 1.869719999609515,
+          "name": "linear_attention_scan",
+          "wall_share": 0.04124817745957854
+        },
+        {
+          "event_share": 0.026209047802550275,
+          "ms": 13.018527999520302,
+          "ms_per_token": 0.8136579999700189,
+          "name": "full_attention_rope_kv_scan_fused",
+          "wall_share": 0.017950232965994045
+        },
+        {
+          "event_share": 0.0015413145852523943,
+          "ms": 0.7656000033020973,
+          "ms_per_token": 0.04785000020638108,
+          "name": "sampling",
+          "wall_share": 0.001055626136729501
+        },
+        {
+          "event_share": 0.0007003398431845282,
+          "ms": 0.34787199925631285,
+          "ms_per_token": 0.021741999953519553,
+          "name": "token_embedding",
+          "wall_share": 0.0004796535698373127
+        }
+      ],
+      "wall_event_gap_ms": 228.53792422101833,
+      "wall_event_gap_ms_per_token": 14.283620263813646,
+      "wall_ms": 725.2567709947471,
+      "wall_ms_per_token": 45.32854818717169
+    },
+    {
+      "bucket_op_summary": [
+        {
+          "event_share": 0.23936347667627772,
+          "ms": 116.58092786371708,
+          "ms_per_token": 7.2863079914823174,
+          "name": "mlp_int4::int4_gate_up_silu",
+          "wall_share": 0.1694117450864939
+        },
+        {
+          "event_share": 0.18551501532928405,
+          "ms": 90.35427175462246,
+          "ms_per_token": 5.647141984663904,
+          "name": "linear_attention_projection::int4_qkv_z_projection",
+          "wall_share": 0.13129999164068965
+        },
+        {
+          "event_share": 0.14419039110632564,
+          "ms": 70.22729539871216,
+          "ms_per_token": 4.38920596241951,
+          "name": "lm_head::lm_head",
+          "wall_share": 0.10205210135322038
+        },
+        {
+          "event_share": 0.14223397566722593,
+          "ms": 69.27443186938763,
+          "ms_per_token": 4.329651991836727,
+          "name": "mlp_int4::int4_down",
+          "wall_share": 0.10066742998123704
+        },
+        {
+          "event_share": 0.0586732415339344,
+          "ms": 28.57654406502843,
+          "ms_per_token": 1.7860340040642768,
+          "name": "linear_attention_scan::linear_attention_scan",
+          "wall_share": 0.04152653686421945
+        },
+        {
+          "event_share": 0.05753494954191451,
+          "ms": 28.022143959999084,
+          "ms_per_token": 1.7513839974999428,
+          "name": "full_attention_qkv_o_projection::full_qkv_projection",
+          "wall_share": 0.04072090003330529
+        },
+        {
+          "event_share": 0.05608549203564185,
+          "ms": 27.316192060709,
+          "ms_per_token": 1.7072620037943125,
+          "name": "linear_attention_projection::int4_o_projection",
+          "wall_share": 0.03969503289193491
+        },
+        {
+          "event_share": 0.03230784137665137,
+          "ms": 15.735391953960061,
+          "ms_per_token": 0.9834619971225038,
+          "name": "norm_residual::residual_norm",
+          "wall_share": 0.022866177679222267
+        },
+        {
+          "event_share": 0.0312669861640674,
+          "ms": 15.228448003530502,
+          "ms_per_token": 0.9517780002206564,
+          "name": "norm_residual::input_norm",
+          "wall_share": 0.02212950264260128
+        },
+        {
+          "event_share": 0.025291890608148997,
+          "ms": 12.318304009735584,
+          "ms_per_token": 0.769894000608474,
+          "name": "full_attention_qkv_o_projection::full_int4_o_projection",
+          "wall_share": 0.01790057273548897
+        },
+        {
+          "event_share": 0.023481464652880667,
+          "ms": 11.436544016003609,
+          "ms_per_token": 0.7147840010002255,
+          "name": "full_attention_rope_kv_scan_fused::rope_kv_write_attention",
+          "wall_share": 0.01661922678960479
+        },
+        {
+          "event_share": 0.0015926886403109094,
+          "ms": 0.7757119927555323,
+          "ms_per_token": 0.04848199954722077,
+          "name": "norm_residual::decode_final_norm",
+          "wall_share": 0.0011272403195388874
+        },
+        {
+          "event_share": 0.0015570780234250422,
+          "ms": 0.7583679985255003,
+          "ms_per_token": 0.04739799990784377,
+          "name": "sampling::sampling_argmax",
+          "wall_share": 0.0011020365715234777
+        },
+        {
+          "event_share": 0.0009055086439114996,
+          "ms": 0.44102399982511997,
+          "ms_per_token": 0.027563999989069998,
+          "name": "token_embedding::token_embedding",
+          "wall_share": 0.000640882233522283
+        }
+      ],
+      "bucket_summary": [
+        {
+          "event_share": 0.3815974523435037,
+          "ms": 185.8553597331047,
+          "ms_per_token": 11.615959983319044,
+          "name": "mlp_int4",
+          "wall_share": 0.27007917506773094
+        },
+        {
+          "event_share": 0.24160050736492591,
+          "ms": 117.67046381533146,
+          "ms_per_token": 7.354403988458216,
+          "name": "linear_attention_projection",
+          "wall_share": 0.17099502453262455
+        },
+        {
+          "event_share": 0.14419039110632564,
+          "ms": 70.22729539871216,
+          "ms_per_token": 4.38920596241951,
+          "name": "lm_head",
+          "wall_share": 0.10205210135322038
+        },
+        {
+          "event_share": 0.08282684015006352,
+          "ms": 40.34044796973467,
+          "ms_per_token": 2.521277998108417,
+          "name": "full_attention_qkv_o_projection",
+          "wall_share": 0.058621472768794265
+        },
+        {
+          "event_share": 0.06516751618102967,
+          "ms": 31.739551950246096,
+          "ms_per_token": 1.983721996890381,
+          "name": "norm_residual",
+          "wall_share": 0.04612292064136243
+        },
+        {
+          "event_share": 0.0586732415339344,
+          "ms": 28.57654406502843,
+          "ms_per_token": 1.7860340040642768,
+          "name": "linear_attention_scan",
+          "wall_share": 0.04152653686421945
+        },
+        {
+          "event_share": 0.023481464652880667,
+          "ms": 11.436544016003609,
+          "ms_per_token": 0.7147840010002255,
+          "name": "full_attention_rope_kv_scan_fused",
+          "wall_share": 0.01661922678960479
+        },
+        {
+          "event_share": 0.0015570780234250422,
+          "ms": 0.7583679985255003,
+          "ms_per_token": 0.04739799990784377,
+          "name": "sampling",
+          "wall_share": 0.0011020365715234777
+        },
+        {
+          "event_share": 0.0009055086439114996,
+          "ms": 0.44102399982511997,
+          "ms_per_token": 0.027563999989069998,
+          "name": "token_embedding",
+          "wall_share": 0.000640882233522283
+        }
+      ],
+      "event_measured_ms": 487.04559894651175,
+      "event_measured_ms_per_token": 30.440349934156984,
+      "generated_tokens": [
+        6326,
+        11,
+        2400,
+        6326,
+        11,
+        81726,
+        6297,
+        11,
+        8948,
+        19,
+        51072,
+        23,
+        55,
+        21,
+        19,
+        469
+      ],
+      "launch_estimate_by_bucket": [
+        {
+          "launches": 2592,
+          "launches_per_token": 162.0,
+          "name": "norm_residual",
+          "records": 1040,
+          "records_per_token": 65.0
+        },
+        {
+          "launches": 1024,
+          "launches_per_token": 64.0,
+          "name": "mlp_int4",
+          "records": 1024,
+          "records_per_token": 64.0
+        },
+        {
+          "launches": 768,
+          "launches_per_token": 48.0,
+          "name": "linear_attention_projection",
+          "records": 768,
+          "records_per_token": 48.0
+        },
+        {
+          "launches": 768,
+          "launches_per_token": 48.0,
+          "name": "linear_attention_scan",
+          "records": 384,
+          "records_per_token": 24.0
+        },
+        {
+          "launches": 512,
+          "launches_per_token": 32.0,
+          "name": "full_attention_qkv_o_projection",
+          "records": 256,
+          "records_per_token": 16.0
+        },
+        {
+          "launches": 128,
+          "launches_per_token": 8.0,
+          "name": "full_attention_rope_kv_scan_fused",
+          "records": 128,
+          "records_per_token": 8.0
+        },
+        {
+          "launches": 32,
+          "launches_per_token": 2.0,
+          "name": "sampling",
+          "records": 16,
+          "records_per_token": 1.0
+        },
+        {
+          "launches": 16,
+          "launches_per_token": 1.0,
+          "name": "lm_head",
+          "records": 16,
+          "records_per_token": 1.0
+        },
+        {
+          "launches": 16,
+          "launches_per_token": 1.0,
+          "name": "token_embedding",
+          "records": 16,
+          "records_per_token": 1.0
+        }
+      ],
+      "layer_type_bucket_summary": [
+        {
+          "event_share": 0.28697968344228425,
+          "ms": 139.77219180762768,
+          "ms_per_token": 8.73576198797673,
+          "name": "linear_attention::mlp_int4",
+          "wall_share": 0.20311256191385887
+        },
+        {
+          "event_share": 0.24160050736492591,
+          "ms": 117.67046381533146,
+          "ms_per_token": 7.354403988458216,
+          "name": "linear_attention::linear_attention_projection",
+          "wall_share": 0.17099502453262455
+        },
+        {
+          "event_share": 0.14419039110632564,
+          "ms": 70.22729539871216,
+          "ms_per_token": 4.38920596241951,
+          "name": "none::lm_head",
+          "wall_share": 0.10205210135322038
+        },
+        {
+          "event_share": 0.09461776890121938,
+          "ms": 46.08316792547703,
+          "ms_per_token": 2.8801979953423142,
+          "name": "full_attention::mlp_int4",
+          "wall_share": 0.06696661315387206
+        },
+        {
+          "event_share": 0.08282684015006352,
+          "ms": 40.34044796973467,
+          "ms_per_token": 2.521277998108417,
+          "name": "full_attention::full_attention_qkv_o_projection",
+          "wall_share": 0.058621472768794265
+        },
+        {
+          "event_share": 0.0586732415339344,
+          "ms": 28.57654406502843,
+          "ms_per_token": 1.7860340040642768,
+          "name": "linear_attention::linear_attention_scan",
+          "wall_share": 0.04152653686421945
+        },
+        {
+          "event_share": 0.04684466512004809,
+          "ms": 22.81548798084259,
+          "ms_per_token": 1.425967998802662,
+          "name": "linear_attention::norm_residual",
+          "wall_share": 0.033154750992828746
+        },
+        {
+          "event_share": 0.023481464652880667,
+          "ms": 11.436544016003609,
+          "ms_per_token": 0.7147840010002255,
+          "name": "full_attention::full_attention_rope_kv_scan_fused",
+          "wall_share": 0.01661922678960479
+        },
+        {
+          "event_share": 0.01673016242067068,
+          "ms": 8.148351976647973,
+          "ms_per_token": 0.5092719985404983,
+          "name": "full_attention::norm_residual",
+          "wall_share": 0.011840929328994802
+        },
+        {
+          "event_share": 0.0015926886403109094,
+          "ms": 0.7757119927555323,
+          "ms_per_token": 0.04848199954722077,
+          "name": "none::norm_residual",
+          "wall_share": 0.0011272403195388874
+        },
+        {
+          "event_share": 0.0015570780234250422,
+          "ms": 0.7583679985255003,
+          "ms_per_token": 0.04739799990784377,
+          "name": "none::sampling",
+          "wall_share": 0.0011020365715234777
+        },
+        {
+          "event_share": 0.0009055086439114996,
+          "ms": 0.44102399982511997,
+          "ms_per_token": 0.027563999989069998,
+          "name": "none::token_embedding",
+          "wall_share": 0.000640882233522283
+        }
+      ],
+      "length_target": 512,
+      "new_tokens": 16,
+      "profile_path": "qfast/profiles/decode_buckets_len512_nt16.json",
+      "prompt_actual_tokens": 512,
+      "splitseq_hit_count": 128,
+      "top_event_bucket": "mlp_int4",
+      "top_wall_component": "wall_event_gap",
+      "wall_components": [
+        {
+          "event_share": null,
+          "ms": 201.10579105420038,
+          "ms_per_token": 12.569111940887524,
+          "name": "wall_event_gap",
+          "wall_share": 0.29224062317739746
+        },
+        {
+          "event_share": 0.3815974523435037,
+          "ms": 185.8553597331047,
+          "ms_per_token": 11.615959983319044,
+          "name": "mlp_int4",
+          "wall_share": 0.27007917506773094
+        },
+        {
+          "event_share": 0.24160050736492591,
+          "ms": 117.67046381533146,
+          "ms_per_token": 7.354403988458216,
+          "name": "linear_attention_projection",
+          "wall_share": 0.17099502453262455
+        },
+        {
+          "event_share": 0.14419039110632564,
+          "ms": 70.22729539871216,
+          "ms_per_token": 4.38920596241951,
+          "name": "lm_head",
+          "wall_share": 0.10205210135322038
+        },
+        {
+          "event_share": 0.08282684015006352,
+          "ms": 40.34044796973467,
+          "ms_per_token": 2.521277998108417,
+          "name": "full_attention_qkv_o_projection",
+          "wall_share": 0.058621472768794265
+        },
+        {
+          "event_share": 0.06516751618102967,
+          "ms": 31.739551950246096,
+          "ms_per_token": 1.983721996890381,
+          "name": "norm_residual",
+          "wall_share": 0.04612292064136243
+        },
+        {
+          "event_share": 0.0586732415339344,
+          "ms": 28.57654406502843,
+          "ms_per_token": 1.7860340040642768,
+          "name": "linear_attention_scan",
+          "wall_share": 0.04152653686421945
+        },
+        {
+          "event_share": 0.023481464652880667,
+          "ms": 11.436544016003609,
+          "ms_per_token": 0.7147840010002255,
+          "name": "full_attention_rope_kv_scan_fused",
+          "wall_share": 0.01661922678960479
+        },
+        {
+          "event_share": 0.0015570780234250422,
+          "ms": 0.7583679985255003,
+          "ms_per_token": 0.04739799990784377,
+          "name": "sampling",
+          "wall_share": 0.0011020365715234777
+        },
+        {
+          "event_share": 0.0009055086439114996,
+          "ms": 0.44102399982511997,
+          "ms_per_token": 0.027563999989069998,
+          "name": "token_embedding",
+          "wall_share": 0.000640882233522283
+        }
+      ],
+      "wall_event_gap_ms": 201.10579105420038,
+      "wall_event_gap_ms_per_token": 12.569111940887524,
+      "wall_ms": 688.1513900007121,
+      "wall_ms_per_token": 43.00946187504451
+    },
+    {
+      "bucket_op_summary": [
+        {
+          "event_share": 0.23580827582231634,
+          "ms": 118.04028789699078,
+          "ms_per_token": 7.3775179935619235,
+          "name": "mlp_int4::int4_gate_up_silu",
+          "wall_share": 0.16785421011949728
+        },
+        {
+          "event_share": 0.17745952618136673,
+          "ms": 88.83222392201424,
+          "ms_per_token": 5.55201399512589,
+          "name": "linear_attention_projection::int4_qkv_z_projection",
+          "wall_share": 0.1263201153202892
+        },
+        {
+          "event_share": 0.14015514743249624,
+          "ms": 70.15849590301514,
+          "ms_per_token": 4.384905993938446,
+          "name": "lm_head::lm_head",
+          "wall_share": 0.09976592841970533
+        },
+        {
+          "event_share": 0.13771713077675724,
+          "ms": 68.93807992339134,
+          "ms_per_token": 4.308629995211959,
+          "name": "mlp_int4::int4_down",
+          "wall_share": 0.09803048737727302
+        },
+        {
+          "event_share": 0.05687032891892659,
+          "ms": 28.468000009655952,
+          "ms_per_token": 1.779250000603497,
+          "name": "linear_attention_scan::linear_attention_scan",
+          "wall_share": 0.040481718067924666
+        },
+        {
+          "event_share": 0.05570463507487767,
+          "ms": 27.88448004424572,
+          "ms_per_token": 1.7427800027653575,
+          "name": "linear_attention_projection::int4_o_projection",
+          "wall_share": 0.03965194812557782
+        },
+        {
+          "event_share": 0.05497395888682205,
+          "ms": 27.51872007548809,
+          "ms_per_token": 1.7199200047180057,
+          "name": "full_attention_qkv_o_projection::full_qkv_projection",
+          "wall_share": 0.03913183459702797
+        },
+        {
+          "event_share": 0.04768560699358518,
+          "ms": 23.87033601105213,
+          "ms_per_token": 1.4918960006907582,
+          "name": "full_attention_rope_kv_scan_fused::rope_kv_write_attention",
+          "wall_share": 0.03394380399951813
+        },
+        {
+          "event_share": 0.039232903690278514,
+          "ms": 19.639103973284364,
+          "ms_per_token": 1.2274439983302727,
+          "name": "norm_residual::residual_norm",
+          "wall_share": 0.027926959037638588
+        },
+        {
+          "event_share": 0.02695332359558977,
+          "ms": 13.492223993875086,
+          "ms_per_token": 0.8432639996171929,
+          "name": "norm_residual::input_norm",
+          "wall_share": 0.019186047760435584
+        },
+        {
+          "event_share": 0.0233260881992227,
+          "ms": 11.676512017846107,
+          "ms_per_token": 0.7297820011153817,
+          "name": "full_attention_qkv_o_projection::full_int4_o_projection",
+          "wall_share": 0.01660409116772699
+        },
+        {
+          "event_share": 0.0018546902911472094,
+          "ms": 0.9284159988164902,
+          "ms_per_token": 0.058025999926030636,
+          "name": "sampling::sampling_argmax",
+          "wall_share": 0.0013202147920855663
+        },
+        {
+          "event_share": 0.0014389144133547193,
+          "ms": 0.7202880010008812,
+          "ms_per_token": 0.045018000062555075,
+          "name": "norm_residual::decode_final_norm",
+          "wall_share": 0.001024255155765651
+        },
+        {
+          "event_share": 0.0008194697232590248,
+          "ms": 0.4102080035954714,
+          "ms_per_token": 0.02563800022471696,
+          "name": "token_embedding::token_embedding",
+          "wall_share": 0.0005833189807898552
+        }
+      ],
+      "bucket_summary": [
+        {
+          "event_share": 0.3735254065990736,
+          "ms": 186.97836782038212,
+          "ms_per_token": 11.686147988773882,
+          "name": "mlp_int4",
+          "wall_share": 0.2658846974967703
+        },
+        {
+          "event_share": 0.2331641612562444,
+          "ms": 116.71670396625996,
+          "ms_per_token": 7.294793997891247,
+          "name": "linear_attention_projection",
+          "wall_share": 0.165972063445867
+        },
+        {
+          "event_share": 0.14015514743249624,
+          "ms": 70.15849590301514,
+          "ms_per_token": 4.384905993938446,
+          "name": "lm_head",
+          "wall_share": 0.09976592841970533
+        },
+        {
+          "event_share": 0.07830004708604475,
+          "ms": 39.1952320933342,
+          "ms_per_token": 2.4497020058333874,
+          "name": "full_attention_qkv_o_projection",
+          "wall_share": 0.05573592576475496
+        },
+        {
+          "event_share": 0.06762514169922301,
+          "ms": 33.85161596816033,
+          "ms_per_token": 2.1157259980100207,
+          "name": "norm_residual",
+          "wall_share": 0.04813726195383982
+        },
+        {
+          "event_share": 0.05687032891892659,
+          "ms": 28.468000009655952,
+          "ms_per_token": 1.779250000603497,
+          "name": "linear_attention_scan",
+          "wall_share": 0.040481718067924666
+        },
+        {
+          "event_share": 0.04768560699358518,
+          "ms": 23.87033601105213,
+          "ms_per_token": 1.4918960006907582,
+          "name": "full_attention_rope_kv_scan_fused",
+          "wall_share": 0.03394380399951813
+        },
+        {
+          "event_share": 0.0018546902911472094,
+          "ms": 0.9284159988164902,
+          "ms_per_token": 0.058025999926030636,
+          "name": "sampling",
+          "wall_share": 0.0013202147920855663
+        },
+        {
+          "event_share": 0.0008194697232590248,
+          "ms": 0.4102080035954714,
+          "ms_per_token": 0.02563800022471696,
+          "name": "token_embedding",
+          "wall_share": 0.0005833189807898552
+        }
+      ],
+      "event_measured_ms": 500.5773757742718,
+      "event_measured_ms_per_token": 31.286085985891987,
+      "generated_tokens": [
+        13,
+        198,
+        1919,
+        2715,
+        9071,
+        829,
+        7320,
+        53236,
+        9640,
+        42151,
+        10597,
+        2144,
+        883,
+        13094,
+        6326,
+        11
+      ],
+      "launch_estimate_by_bucket": [
+        {
+          "launches": 2592,
+          "launches_per_token": 162.0,
+          "name": "norm_residual",
+          "records": 1040,
+          "records_per_token": 65.0
+        },
+        {
+          "launches": 1024,
+          "launches_per_token": 64.0,
+          "name": "mlp_int4",
+          "records": 1024,
+          "records_per_token": 64.0
+        },
+        {
+          "launches": 768,
+          "launches_per_token": 48.0,
+          "name": "linear_attention_projection",
+          "records": 768,
+          "records_per_token": 48.0
+        },
+        {
+          "launches": 768,
+          "launches_per_token": 48.0,
+          "name": "linear_attention_scan",
+          "records": 384,
+          "records_per_token": 24.0
+        },
+        {
+          "launches": 512,
+          "launches_per_token": 32.0,
+          "name": "full_attention_qkv_o_projection",
+          "records": 256,
+          "records_per_token": 16.0
+        },
+        {
+          "launches": 128,
+          "launches_per_token": 8.0,
+          "name": "full_attention_rope_kv_scan_fused",
+          "records": 128,
+          "records_per_token": 8.0
+        },
+        {
+          "launches": 32,
+          "launches_per_token": 2.0,
+          "name": "sampling",
+          "records": 16,
+          "records_per_token": 1.0
+        },
+        {
+          "launches": 16,
+          "launches_per_token": 1.0,
+          "name": "lm_head",
+          "records": 16,
+          "records_per_token": 1.0
+        },
+        {
+          "launches": 16,
+          "launches_per_token": 1.0,
+          "name": "token_embedding",
+          "records": 16,
+          "records_per_token": 1.0
+        }
+      ],
+      "layer_type_bucket_summary": [
+        {
+          "event_share": 0.28105164700008056,
+          "ms": 140.6880959123373,
+          "ms_per_token": 8.793005994521081,
+          "name": "linear_attention::mlp_int4",
+          "wall_share": 0.20005956977324074
+        },
+        {
+          "event_share": 0.2331641612562444,
+          "ms": 116.71670396625996,
+          "ms_per_token": 7.294793997891247,
+          "name": "linear_attention::linear_attention_projection",
+          "wall_share": 0.165972063445867
+        },
+        {
+          "event_share": 0.14015514743249624,
+          "ms": 70.15849590301514,
+          "ms_per_token": 4.384905993938446,
+          "name": "none::lm_head",
+          "wall_share": 0.09976592841970533
+        },
+        {
+          "event_share": 0.09247375959899305,
+          "ms": 46.290271908044815,
+          "ms_per_token": 2.893141994252801,
+          "name": "full_attention::mlp_int4",
+          "wall_share": 0.06582512772352954
+        },
+        {
+          "event_share": 0.07830004708604475,
+          "ms": 39.1952320933342,
+          "ms_per_token": 2.4497020058333874,
+          "name": "full_attention::full_attention_qkv_o_projection",
+          "wall_share": 0.05573592576475496
+        },
+        {
+          "event_share": 0.05687032891892659,
+          "ms": 28.468000009655952,
+          "ms_per_token": 1.779250000603497,
+          "name": "linear_attention::linear_attention_scan",
+          "wall_share": 0.040481718067924666
+        },
+        {
+          "event_share": 0.050186079486653,
+          "ms": 25.12201596982777,
+          "ms_per_token": 1.5701259981142357,
+          "name": "linear_attention::norm_residual",
+          "wall_share": 0.03572370266416757
+        },
+        {
+          "event_share": 0.04768560699358518,
+          "ms": 23.87033601105213,
+          "ms_per_token": 1.4918960006907582,
+          "name": "full_attention::full_attention_rope_kv_scan_fused",
+          "wall_share": 0.03394380399951813
+        },
+        {
+          "event_share": 0.016000147799215287,
+          "ms": 8.009311997331679,
+          "ms_per_token": 0.5005819998332299,
+          "name": "full_attention::norm_residual",
+          "wall_share": 0.011389304133906599
+        },
+        {
+          "event_share": 0.0018546902911472094,
+          "ms": 0.9284159988164902,
+          "ms_per_token": 0.058025999926030636,
+          "name": "none::sampling",
+          "wall_share": 0.0013202147920855663
+        },
+        {
+          "event_share": 0.0014389144133547193,
+          "ms": 0.7202880010008812,
+          "ms_per_token": 0.045018000062555075,
+          "name": "none::norm_residual",
+          "wall_share": 0.001024255155765651
+        },
+        {
+          "event_share": 0.0008194697232590248,
+          "ms": 0.4102080035954714,
+          "ms_per_token": 0.02563800022471696,
+          "name": "none::token_embedding",
+          "wall_share": 0.0005833189807898552
+        }
+      ],
+      "length_target": 2048,
+      "new_tokens": 16,
+      "profile_path": "qfast/profiles/decode_buckets_len2048_nt16.json",
+      "prompt_actual_tokens": 2048,
+      "splitseq_hit_count": 128,
+      "top_event_bucket": "mlp_int4",
+      "top_wall_component": "wall_event_gap",
+      "wall_components": [
+        {
+          "event_share": null,
+          "ms": 202.65364722453523,
+          "ms_per_token": 12.665852951533452,
+          "name": "wall_event_gap",
+          "wall_share": 0.28817506707874435
+        },
+        {
+          "event_share": 0.3735254065990736,
+          "ms": 186.97836782038212,
+          "ms_per_token": 11.686147988773882,
+          "name": "mlp_int4",
+          "wall_share": 0.2658846974967703
+        },
+        {
+          "event_share": 0.2331641612562444,
+          "ms": 116.71670396625996,
+          "ms_per_token": 7.294793997891247,
+          "name": "linear_attention_projection",
+          "wall_share": 0.165972063445867
+        },
+        {
+          "event_share": 0.14015514743249624,
+          "ms": 70.15849590301514,
+          "ms_per_token": 4.384905993938446,
+          "name": "lm_head",
+          "wall_share": 0.09976592841970533
+        },
+        {
+          "event_share": 0.07830004708604475,
+          "ms": 39.1952320933342,
+          "ms_per_token": 2.4497020058333874,
+          "name": "full_attention_qkv_o_projection",
+          "wall_share": 0.05573592576475496
+        },
+        {
+          "event_share": 0.06762514169922301,
+          "ms": 33.85161596816033,
+          "ms_per_token": 2.1157259980100207,
+          "name": "norm_residual",
+          "wall_share": 0.04813726195383982
+        },
+        {
+          "event_share": 0.05687032891892659,
+          "ms": 28.468000009655952,
+          "ms_per_token": 1.779250000603497,
+          "name": "linear_attention_scan",
+          "wall_share": 0.040481718067924666
+        },
+        {
+          "event_share": 0.04768560699358518,
+          "ms": 23.87033601105213,
+          "ms_per_token": 1.4918960006907582,
+          "name": "full_attention_rope_kv_scan_fused",
+          "wall_share": 0.03394380399951813
+        },
+        {
+          "event_share": 0.0018546902911472094,
+          "ms": 0.9284159988164902,
+          "ms_per_token": 0.058025999926030636,
+          "name": "sampling",
+          "wall_share": 0.0013202147920855663
+        },
+        {
+          "event_share": 0.0008194697232590248,
+          "ms": 0.4102080035954714,
+          "ms_per_token": 0.02563800022471696,
+          "name": "token_embedding",
+          "wall_share": 0.0005833189807898552
+        }
+      ],
+      "wall_event_gap_ms": 202.65364722453523,
+      "wall_event_gap_ms_per_token": 12.665852951533452,
+      "wall_ms": 703.231022998807,
+      "wall_ms_per_token": 43.95193893742544
+    },
+    {
+      "bucket_op_summary": [
+        {
+          "event_share": 0.22999735712869995,
+          "ms": 117.88281594216824,
+          "ms_per_token": 7.367675996385515,
+          "name": "mlp_int4::int4_gate_up_silu",
+          "wall_share": 0.16419552309946828
+        },
+        {
+          "event_share": 0.17462249684289533,
+          "ms": 89.50099214911461,
+          "ms_per_token": 5.593812009319663,
+          "name": "linear_attention_projection::int4_qkv_z_projection",
+          "wall_share": 0.1246633116658392
+        },
+        {
+          "event_share": 0.1370011653773247,
+          "ms": 70.21855974197388,
+          "ms_per_token": 4.388659983873367,
+          "name": "lm_head::lm_head",
+          "wall_share": 0.09780537609299156
+        },
+        {
+          "event_share": 0.1341132733603331,
+          "ms": 68.73839993774891,
+          "ms_per_token": 4.296149996109307,
+          "name": "mlp_int4::int4_down",
+          "wall_share": 0.09574370483596326
+        },
+        {
+          "event_share": 0.07580132212314993,
+          "ms": 38.85119992494583,
+          "ms_per_token": 2.4281999953091145,
+          "name": "full_attention_rope_kv_scan_fused::rope_kv_write_attention",
+          "wall_share": 0.05411469893837667
+        },
+        {
+          "event_share": 0.05533502760896341,
+          "ms": 28.361407957971096,
+          "ms_per_token": 1.7725879973731935,
+          "name": "linear_attention_scan::linear_attention_scan",
+          "wall_share": 0.03950377481465203
+        },
+        {
+          "event_share": 0.054693454441276705,
+          "ms": 28.032576128840446,
+          "ms_per_token": 1.752036008052528,
+          "name": "full_attention_qkv_o_projection::full_qkv_projection",
+          "wall_share": 0.039045754586985004
+        },
+        {
+          "event_share": 0.05331553208600415,
+          "ms": 27.326335981488228,
+          "ms_per_token": 1.7078959988430142,
+          "name": "linear_attention_projection::int4_o_projection",
+          "wall_share": 0.038062053362158205
+        },
+        {
+          "event_share": 0.036456683755806685,
+          "ms": 18.685504019260406,
+          "ms_per_token": 1.1678440012037754,
+          "name": "norm_residual::residual_norm",
+          "wall_share": 0.026026491497495592
+        },
+        {
+          "event_share": 0.02302160019057319,
+          "ms": 11.799488010816276,
+          "ms_per_token": 0.7374680006760173,
+          "name": "norm_residual::input_norm",
+          "wall_share": 0.016435161399540685
+        },
+        {
+          "event_share": 0.021826610271201127,
+          "ms": 11.187008030712605,
+          "ms_per_token": 0.6991880019195378,
+          "name": "full_attention_qkv_o_projection::full_int4_o_projection",
+          "wall_share": 0.015582055966680898
+        },
+        {
+          "event_share": 0.0015828934186458887,
+          "ms": 0.8112959899008274,
+          "ms_per_token": 0.05070599936880171,
+          "name": "sampling::sampling_argmax",
+          "wall_share": 0.0011300304322185428
+        },
+        {
+          "event_share": 0.0012305150074540638,
+          "ms": 0.6306880041956902,
+          "ms_per_token": 0.039418000262230635,
+          "name": "norm_residual::decode_final_norm",
+          "wall_share": 0.0008784668565456926
+        },
+        {
+          "event_share": 0.0010020683876717565,
+          "ms": 0.5136000029742718,
+          "ms_per_token": 0.032100000185891986,
+          "name": "token_embedding::token_embedding",
+          "wall_share": 0.0007153784076011605
+        }
+      ],
+      "bucket_summary": [
+        {
+          "event_share": 0.3641106304890331,
+          "ms": 186.62121587991714,
+          "ms_per_token": 11.663825992494822,
+          "name": "mlp_int4",
+          "wall_share": 0.25993922793543156
+        },
+        {
+          "event_share": 0.22793802892889947,
+          "ms": 116.82732813060284,
+          "ms_per_token": 7.301708008162677,
+          "name": "linear_attention_projection",
+          "wall_share": 0.16272536502799742
+        },
+        {
+          "event_share": 0.1370011653773247,
+          "ms": 70.21855974197388,
+          "ms_per_token": 4.388659983873367,
+          "name": "lm_head",
+          "wall_share": 0.09780537609299156
+        },
+        {
+          "event_share": 0.07652006471247784,
+          "ms": 39.21958415955305,
+          "ms_per_token": 2.4512240099720657,
+          "name": "full_attention_qkv_o_projection",
+          "wall_share": 0.054627810553665904
+        },
+        {
+          "event_share": 0.07580132212314993,
+          "ms": 38.85119992494583,
+          "ms_per_token": 2.4281999953091145,
+          "name": "full_attention_rope_kv_scan_fused",
+          "wall_share": 0.05411469893837667
+        },
+        {
+          "event_share": 0.06070879895383394,
+          "ms": 31.115680034272373,
+          "ms_per_token": 1.9447300021420233,
+          "name": "norm_residual",
+          "wall_share": 0.04334011975358197
+        },
+        {
+          "event_share": 0.05533502760896341,
+          "ms": 28.361407957971096,
+          "ms_per_token": 1.7725879973731935,
+          "name": "linear_attention_scan",
+          "wall_share": 0.03950377481465203
+        },
+        {
+          "event_share": 0.0015828934186458887,
+          "ms": 0.8112959899008274,
+          "ms_per_token": 0.05070599936880171,
+          "name": "sampling",
+          "wall_share": 0.0011300304322185428
+        },
+        {
+          "event_share": 0.0010020683876717565,
+          "ms": 0.5136000029742718,
+          "ms_per_token": 0.032100000185891986,
+          "name": "token_embedding",
+          "wall_share": 0.0007153784076011605
+        }
+      ],
+      "event_measured_ms": 512.5398718221113,
+      "event_measured_ms_per_token": 32.03374198888196,
+      "generated_tokens": [
+        11493,
+        22512,
+        13,
+        198,
+        1919,
+        2715,
+        9071,
+        829,
+        7320,
+        53236,
+        9640,
+        42151,
+        10597,
+        2144,
+        883,
+        13094
+      ],
+      "launch_estimate_by_bucket": [
+        {
+          "launches": 2592,
+          "launches_per_token": 162.0,
+          "name": "norm_residual",
+          "records": 1040,
+          "records_per_token": 65.0
+        },
+        {
+          "launches": 1024,
+          "launches_per_token": 64.0,
+          "name": "mlp_int4",
+          "records": 1024,
+          "records_per_token": 64.0
+        },
+        {
+          "launches": 768,
+          "launches_per_token": 48.0,
+          "name": "linear_attention_projection",
+          "records": 768,
+          "records_per_token": 48.0
+        },
+        {
+          "launches": 768,
+          "launches_per_token": 48.0,
+          "name": "linear_attention_scan",
+          "records": 384,
+          "records_per_token": 24.0
+        },
+        {
+          "launches": 512,
+          "launches_per_token": 32.0,
+          "name": "full_attention_qkv_o_projection",
+          "records": 256,
+          "records_per_token": 16.0
+        },
+        {
+          "launches": 128,
+          "launches_per_token": 8.0,
+          "name": "full_attention_rope_kv_scan_fused",
+          "records": 128,
+          "records_per_token": 8.0
+        },
+        {
+          "launches": 32,
+          "launches_per_token": 2.0,
+          "name": "sampling",
+          "records": 16,
+          "records_per_token": 1.0
+        },
+        {
+          "launches": 16,
+          "launches_per_token": 1.0,
+          "name": "lm_head",
+          "records": 16,
+          "records_per_token": 1.0
+        },
+        {
+          "launches": 16,
+          "launches_per_token": 1.0,
+          "name": "token_embedding",
+          "records": 16,
+          "records_per_token": 1.0
+        }
+      ],
+      "layer_type_bucket_summary": [
+        {
+          "event_share": 0.27377650719663266,
+          "ms": 140.32137590646744,
+          "ms_per_token": 8.770085994154215,
+          "name": "linear_attention::mlp_int4",
+          "wall_share": 0.19544953634550719
+        },
+        {
+          "event_share": 0.22793802892889947,
+          "ms": 116.82732813060284,
+          "ms_per_token": 7.301708008162677,
+          "name": "linear_attention::linear_attention_projection",
+          "wall_share": 0.16272536502799742
+        },
+        {
+          "event_share": 0.1370011653773247,
+          "ms": 70.21855974197388,
+          "ms_per_token": 4.388659983873367,
+          "name": "none::lm_head",
+          "wall_share": 0.09780537609299156
+        },
+        {
+          "event_share": 0.09033412329240041,
+          "ms": 46.29983997344971,
+          "ms_per_token": 2.8937399983406067,
+          "name": "full_attention::mlp_int4",
+          "wall_share": 0.06448969158992435
+        },
+        {
+          "event_share": 0.07652006471247784,
+          "ms": 39.21958415955305,
+          "ms_per_token": 2.4512240099720657,
+          "name": "full_attention::full_attention_qkv_o_projection",
+          "wall_share": 0.054627810553665904
+        },
+        {
+          "event_share": 0.07580132212314993,
+          "ms": 38.85119992494583,
+          "ms_per_token": 2.4281999953091145,
+          "name": "full_attention::full_attention_rope_kv_scan_fused",
+          "wall_share": 0.05411469893837667
+        },
+        {
+          "event_share": 0.05533502760896341,
+          "ms": 28.361407957971096,
+          "ms_per_token": 1.7725879973731935,
+          "name": "linear_attention::linear_attention_scan",
+          "wall_share": 0.03950377481465203
+        },
+        {
+          "event_share": 0.04463587179078116,
+          "ms": 22.87766400631517,
+          "ms_per_token": 1.4298540003946982,
+          "name": "linear_attention::norm_residual",
+          "wall_share": 0.031865628410621294
+        },
+        {
+          "event_share": 0.014842412155598712,
+          "ms": 7.607328023761511,
+          "ms_per_token": 0.47545800148509443,
+          "name": "full_attention::norm_residual",
+          "wall_share": 0.010596024486414985
+        },
+        {
+          "event_share": 0.0015828934186458887,
+          "ms": 0.8112959899008274,
+          "ms_per_token": 0.05070599936880171,
+          "name": "none::sampling",
+          "wall_share": 0.0011300304322185428
+        },
+        {
+          "event_share": 0.0012305150074540638,
+          "ms": 0.6306880041956902,
+          "ms_per_token": 0.039418000262230635,
+          "name": "none::norm_residual",
+          "wall_share": 0.0008784668565456926
+        },
+        {
+          "event_share": 0.0010020683876717565,
+          "ms": 0.5136000029742718,
+          "ms_per_token": 0.032100000185891986,
+          "name": "none::token_embedding",
+          "wall_share": 0.0007153784076011605
+        }
+      ],
+      "length_target": 4096,
+      "new_tokens": 16,
+      "profile_path": "qfast/profiles/decode_buckets_len4096_nt16.json",
+      "prompt_actual_tokens": 4096,
+      "splitseq_hit_count": 128,
+      "top_event_bucket": "mlp_int4",
+      "top_wall_component": "wall_event_gap",
+      "wall_components": [
+        {
+          "event_share": null,
+          "ms": 205.40184617927298,
+          "ms_per_token": 12.837615386204561,
+          "name": "wall_event_gap",
+          "wall_share": 0.28609821804348323
+        },
+        {
+          "event_share": 0.3641106304890331,
+          "ms": 186.62121587991714,
+          "ms_per_token": 11.663825992494822,
+          "name": "mlp_int4",
+          "wall_share": 0.25993922793543156
+        },
+        {
+          "event_share": 0.22793802892889947,
+          "ms": 116.82732813060284,
+          "ms_per_token": 7.301708008162677,
+          "name": "linear_attention_projection",
+          "wall_share": 0.16272536502799742
+        },
+        {
+          "event_share": 0.1370011653773247,
+          "ms": 70.21855974197388,
+          "ms_per_token": 4.388659983873367,
+          "name": "lm_head",
+          "wall_share": 0.09780537609299156
+        },
+        {
+          "event_share": 0.07652006471247784,
+          "ms": 39.21958415955305,
+          "ms_per_token": 2.4512240099720657,
+          "name": "full_attention_qkv_o_projection",
+          "wall_share": 0.054627810553665904
+        },
+        {
+          "event_share": 0.07580132212314993,
+          "ms": 38.85119992494583,
+          "ms_per_token": 2.4281999953091145,
+          "name": "full_attention_rope_kv_scan_fused",
+          "wall_share": 0.05411469893837667
+        },
+        {
+          "event_share": 0.06070879895383394,
+          "ms": 31.115680034272373,
+          "ms_per_token": 1.9447300021420233,
+          "name": "norm_residual",
+          "wall_share": 0.04334011975358197
+        },
+        {
+          "event_share": 0.05533502760896341,
+          "ms": 28.361407957971096,
+          "ms_per_token": 1.7725879973731935,
+          "name": "linear_attention_scan",
+          "wall_share": 0.03950377481465203
+        },
+        {
+          "event_share": 0.0015828934186458887,
+          "ms": 0.8112959899008274,
+          "ms_per_token": 0.05070599936880171,
+          "name": "sampling",
+          "wall_share": 0.0011300304322185428
+        },
+        {
+          "event_share": 0.0010020683876717565,
+          "ms": 0.5136000029742718,
+          "ms_per_token": 0.032100000185891986,
+          "name": "token_embedding",
+          "wall_share": 0.0007153784076011605
+        }
+      ],
+      "wall_event_gap_ms": 205.40184617927298,
+      "wall_event_gap_ms_per_token": 12.837615386204561,
+      "wall_ms": 717.9417180013843,
+      "wall_ms_per_token": 44.87135737508652
+    }
+  ]
+}

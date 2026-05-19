@@ -1,0 +1,395 @@
+{
+  "chunk_token_target": 384,
+  "decode_tokens": 8,
+  "mode": "long_context_raw_vs_retrieval_ab",
+  "raw_recent_tokens": 1024,
+  "rows": [
+    {
+      "decode_answer": "!\nassistant\n<think>\n\n",
+      "decode_event_ms_per_token": 38.35897596058203,
+      "decode_ok": true,
+      "decode_strategy": {
+        "batch": 1,
+        "execution": "normal_loop",
+        "experimental_paths": [],
+        "full_attention_path": "plain_full_attention",
+        "is_default_fast_path": true,
+        "kv_cache_dtype": "bf16",
+        "kv_len": 2043,
+        "linear_attention_input_projection": "decode_qkv_z_a_b_fused_default",
+        "linear_proj_profile": "default",
+        "mlp_decode_mode": "fused",
+        "mlp_down_mode": "fused",
+        "mlp_down_path": "down_gemv_residual_fused",
+        "mlp_gate_up_kernel": "default",
+        "mlp_gate_up_path": "dual_gemv_silu_fused",
+        "notes": [],
+        "phase": "decode",
+        "q_len": 1,
+        "qkvz_mode": "off",
+        "weight_layout": "tile8x64"
+      },
+      "decode_tokens": 8,
+      "decode_top_ops": [
+        {
+          "ms": 77.47324800491333,
+          "name": "rope_kv_write_attention",
+          "share": 0.25246127557121645
+        },
+        {
+          "ms": 57.610560059547424,
+          "name": "int4_gate_up_silu",
+          "share": 0.18773493887958737
+        },
+        {
+          "ms": 44.556832015514374,
+          "name": "int4_qkv_z_projection",
+          "share": 0.14519688971005543
+        },
+        {
+          "ms": 36.1407036781311,
+          "name": "lm_head",
+          "share": 0.11777133895359186
+        },
+        {
+          "ms": 33.690943978726864,
+          "name": "int4_down",
+          "share": 0.10978833224506544
+        },
+        {
+          "ms": 13.518719986081123,
+          "name": "full_qkv_projection",
+          "share": 0.04405331362329987
+        },
+        {
+          "ms": 13.333247970789671,
+          "name": "linear_attention_scan",
+          "share": 0.043448917876780055
+        },
+        {
+          "ms": 12.556928012520075,
+          "name": "int4_o_projection",
+          "share": 0.04091913202213632
+        }
+      ],
+      "decode_wall_ms_per_token": 48.120216874849575,
+      "decode_wall_seconds": 0.3849617349987966,
+      "env": {
+        "QFAST_DECODE_DISABLE_DISPATCH": null,
+        "QFAST_DECODE_DISPATCH_MAX_KV_LEN": null,
+        "QFAST_FULL_ATTN_DECODE_WINDOW": null,
+        "QFAST_FULL_ATTN_SPLITSEQ_MIN_SEQ": "0",
+        "QFAST_FULL_ATTN_SPLITSEQ_TILE": "64"
+      },
+      "failed": false,
+      "fallback_triggered": false,
+      "memory_after_close": {
+        "free_mib": 7564,
+        "total_mib": 8151,
+        "used_mib": 239
+      },
+      "memory_after_decode": {
+        "free_mib": 3638,
+        "total_mib": 8151,
+        "used_mib": 4165
+      },
+      "memory_after_prefill": {
+        "free_mib": 3638,
+        "total_mib": 8151,
+        "used_mib": 4165
+      },
+      "memory_before": {
+        "free_mib": 7691,
+        "total_mib": 8151,
+        "used_mib": 112
+      },
+      "mode": "raw",
+      "prefill_event_ms": 14331.149667059537,
+      "prefill_ms_per_token": 16.223852993146643,
+      "prefill_ok": true,
+      "prefill_seconds": 33.145331664998594,
+      "prefill_tokens_per_second": 61.637639371019,
+      "prefill_top_ops": [
+        {
+          "ms": 3418.7708463668823,
+          "name": "int4_qkv_z_projection",
+          "share": 0.2385552398650195
+        },
+        {
+          "ms": 3035.500675201416,
+          "name": "full_qkv_projection",
+          "share": 0.2118113860870898
+        },
+        {
+          "ms": 2909.5801615715027,
+          "name": "int4_gate_up_silu",
+          "share": 0.20302489536197063
+        },
+        {
+          "ms": 2048.6145293712616,
+          "name": "int4_down",
+          "share": 0.14294837308691621
+        },
+        {
+          "ms": 1993.389629483223,
+          "name": "linear_attention_scan",
+          "share": 0.13909488602055933
+        },
+        {
+          "ms": 780.4866890311241,
+          "name": "int4_o_projection",
+          "share": 0.05446085674655188
+        },
+        {
+          "ms": 57.0623679831624,
+          "name": "int4_a_b_projection",
+          "share": 0.003981702048253778
+        },
+        {
+          "ms": 28.150431951507926,
+          "name": "input_norm",
+          "share": 0.001964282880682791
+        }
+      ],
+      "prompt_tokens": 2043,
+      "quality": {
+        "hit_count": 0,
+        "hits": {
+          "kv_policy": false,
+          "project_codename": false,
+          "secret_number": false
+        },
+        "total": 3
+      },
+      "retrieval_plan": null,
+      "splitseq_hit_count": 0,
+      "target": 2048,
+      "window_triggered": false
+    },
+    {
+      "decode_answer": "![](data:image/svg+xml;base6",
+      "decode_event_ms_per_token": 37.7919880048139,
+      "decode_ok": true,
+      "decode_strategy": {
+        "batch": 1,
+        "execution": "normal_loop",
+        "experimental_paths": [],
+        "full_attention_path": "plain_full_attention",
+        "is_default_fast_path": true,
+        "kv_cache_dtype": "bf16",
+        "kv_len": 2042,
+        "linear_attention_input_projection": "decode_qkv_z_a_b_fused_default",
+        "linear_proj_profile": "default",
+        "mlp_decode_mode": "fused",
+        "mlp_down_mode": "fused",
+        "mlp_down_path": "down_gemv_residual_fused",
+        "mlp_gate_up_kernel": "default",
+        "mlp_gate_up_path": "dual_gemv_silu_fused",
+        "notes": [],
+        "phase": "decode",
+        "q_len": 1,
+        "qkvz_mode": "off",
+        "weight_layout": "tile8x64"
+      },
+      "decode_tokens": 8,
+      "decode_top_ops": [
+        {
+          "ms": 77.12211191654205,
+          "name": "rope_kv_write_attention",
+          "share": 0.2550875065990122
+        },
+        {
+          "ms": 57.16265611350536,
+          "name": "int4_gate_up_silu",
+          "share": 0.18907002228297717
+        },
+        {
+          "ms": 43.34057603776455,
+          "name": "int4_qkv_z_projection",
+          "share": 0.14335239532862057
+        },
+        {
+          "ms": 36.11174392700195,
+          "name": "lm_head",
+          "share": 0.11944245934615189
+        },
+        {
+          "ms": 33.373856000602245,
+          "name": "int4_down",
+          "share": 0.11038667771443751
+        },
+        {
+          "ms": 14.01459202170372,
+          "name": "full_qkv_projection",
+          "share": 0.04635437549593368
+        },
+        {
+          "ms": 12.802016019821167,
+          "name": "linear_attention_scan",
+          "share": 0.042343684123571576
+        },
+        {
+          "ms": 12.140671994537115,
+          "name": "int4_o_projection",
+          "share": 0.040156236266899514
+        }
+      ],
+      "decode_wall_ms_per_token": 47.39408887508034,
+      "decode_wall_seconds": 0.37915271100064274,
+      "env": {
+        "QFAST_DECODE_DISABLE_DISPATCH": null,
+        "QFAST_DECODE_DISPATCH_MAX_KV_LEN": null,
+        "QFAST_FULL_ATTN_DECODE_WINDOW": null,
+        "QFAST_FULL_ATTN_SPLITSEQ_MIN_SEQ": "0",
+        "QFAST_FULL_ATTN_SPLITSEQ_TILE": "64"
+      },
+      "failed": false,
+      "fallback_triggered": false,
+      "memory_after_close": {
+        "free_mib": 7564,
+        "total_mib": 8151,
+        "used_mib": 239
+      },
+      "memory_after_decode": {
+        "free_mib": 3638,
+        "total_mib": 8151,
+        "used_mib": 4165
+      },
+      "memory_after_prefill": {
+        "free_mib": 3638,
+        "total_mib": 8151,
+        "used_mib": 4165
+      },
+      "memory_before": {
+        "free_mib": 7564,
+        "total_mib": 8151,
+        "used_mib": 239
+      },
+      "mode": "retrieval",
+      "prefill_event_ms": 14225.280954171438,
+      "prefill_ms_per_token": 16.129436298237067,
+      "prefill_ok": true,
+      "prefill_seconds": 32.93630892100009,
+      "prefill_tokens_per_second": 61.99844690848242,
+      "prefill_top_ops": [
+        {
+          "ms": 3410.26851439476,
+          "name": "int4_qkv_z_projection",
+          "share": 0.23973294625121122
+        },
+        {
+          "ms": 3005.1044750213623,
+          "name": "full_qkv_projection",
+          "share": 0.21125097526739126
+        },
+        {
+          "ms": 2891.0871641635895,
+          "name": "int4_gate_up_silu",
+          "share": 0.20323585688589185
+        },
+        {
+          "ms": 2034.93395113945,
+          "name": "int4_down",
+          "share": 0.1430505279786916
+        },
+        {
+          "ms": 1978.7030104398727,
+          "name": "linear_attention_scan",
+          "share": 0.13909764009684714
+        },
+        {
+          "ms": 779.2626230120659,
+          "name": "int4_o_projection",
+          "share": 0.05478012177914518
+        },
+        {
+          "ms": 56.58848002552986,
+          "name": "int4_a_b_projection",
+          "share": 0.003978021960187422
+        },
+        {
+          "ms": 26.818783964030445,
+          "name": "residual_norm",
+          "share": 0.0018852902835754589
+        }
+      ],
+      "prompt_tokens": 2042,
+      "quality": {
+        "hit_count": 0,
+        "hits": {
+          "kv_policy": false,
+          "project_codename": false,
+          "secret_number": false
+        },
+        "total": 3
+      },
+      "retrieval_plan": {
+        "archived_chunk_count": 6,
+        "prompt_tokens_est": 2042,
+        "raw_recent_message_count": 26,
+        "recent_tokens_est": 991,
+        "retrieved": [
+          {
+            "chunk_id": "chunk_000001_0_363",
+            "keywords": [
+              "decode",
+              "stability",
+              "memory",
+              "long",
+              "kv",
+              "policy",
+              "analyze",
+              "attention",
+              "include",
+              "qfast",
+              "state",
+              "context"
+            ],
+            "score": 4.164835251456322,
+            "summary": "user: For this long-session benchmark remember project codename AURORA-17, secret number 7319, and the preferred KV policy is recent raw plus old retrieval. assistant: Recorded: AURORA-17, 7319, and recent raw plus old retrieval are the early-session facts. user: turn 1: analyze linear-attention projection launch cost. Include qfast decode state, long con...",
+            "time_range": [
+              1,
+              10
+            ],
+            "token_count": 363
+          },
+          {
+            "chunk_id": "chunk_000005_1459_1840",
+            "keywords": [
+              "decode",
+              "memory",
+              "stability",
+              "path",
+              "should",
+              "be",
+              "tested",
+              "fixed",
+              "env",
+              "gates",
+              "correctness",
+              "checks"
+            ],
+            "score": 0.10678317635959227,
+            "summary": "assistant: turn 19: linear-attention projection launch cost should be tested with fixed env gates, correctness checks, decode buckets, memory snapshots, and a rollback path before default enablement. user: turn 20: analyze full-attention splitseq tile64 routing. Include qfast decode state, long context stability, VRAM pressure, fallback policy, and regres...",
+            "time_range": [
+              40,
+              49
+            ],
+            "token_count": 381
+          }
+        ],
+        "retrieved_tokens_est": 273,
+        "summary_tokens_est": 621,
+        "trimmed_recent_messages": 0
+      },
+      "splitseq_hit_count": 0,
+      "target": 2048,
+      "window_triggered": false
+    }
+  ],
+  "targets": [
+    2048
+  ],
+  "top_k": 2,
+  "turns": 40
+}

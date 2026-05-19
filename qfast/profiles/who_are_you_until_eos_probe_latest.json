@@ -1,0 +1,17 @@
+{
+  "mode": "who_are_you_until_eos_probe",
+  "prompt": "<|im_start|>user\n你是谁？<|im_end|>\n<|im_start|>assistant\n",
+  "prompt_tokens": 10,
+  "generation_cap_was_remaining_tokens": 2038,
+  "generated_tokens": 64,
+  "ended_by_eos": true,
+  "last_token_id": 248046,
+  "eos_ids": [
+    248044,
+    248046
+  ],
+  "prefill_seconds": 0.14318117999937385,
+  "decode_seconds": 1.881090167000366,
+  "decode_ms_per_token": 29.392033859380717,
+  "answer": "<think>\n\n</think>\n\n你好！我是 Qwen3.5，阿里巴巴最新推出的通义千问大语言模型。我支持多种语言的流畅对话、逻辑推理、数学计算及代码生成，能协助你完成从日常问答到复杂任务规划的全场景需求。有什么我可以帮你的吗？ 😊"
+}

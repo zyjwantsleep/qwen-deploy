@@ -1,0 +1,1 @@
+Please answer in detail: I want to connect a local large language model to a desktop agent that works for long sessions. It must handle long conversations, tool calls, limited GPU memory, and fast inference. Explain which parts I should optimize first, in priority order, and give a short reason for each item.

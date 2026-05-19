@@ -1,0 +1,62 @@
+{
+  "archived_chunk_count": 2,
+  "chunk_token_target": 768,
+  "max_prompt_tokens": 12288,
+  "mode": "recent_raw_old_retrieval_plan",
+  "prompt_preview": "<|im_start|>system\nYou are a qfast local inference assistant. Use retrieved context when relevant.<|im_end|>\n<|im_start|>system\nOlder conversation summary:\n- turns 1-29: user: turn 1: please analyze MLP INT4 gate up fused decode for qfast long decode. assistant: turn 1: notes cover MLP INT4 gate up fused decode, full-attention splitseq, linear projection launch cost, and stability. user: turn 2: please analyze MLP INT4 gate up fused decode for qfast long decode. assistant: turn 2: notes cover MLP INT4 gate up fused decode... keywords=[decode, mlp, int4, gate, up, fused]\n- turns 30-41: assistant: turn 15: notes cover KV cache FP8 quantization and paged KV, full-attention splitseq, linear projection launch cost, and stability. user: turn 16: please analyze MLP INT4 gate up fused decode for qfast long decode. assistant: turn 16: notes cover MLP INT4 gate up fused decode, full-attention splitseq, linear projection launch cost, and stabilit... keywords=[decode, mlp, int4, gate, up, fused]<|im_end|>\n<|im_start|>system\nRetrieved older context:\n[chunk_000002_761_1088 turns 30-41 score=1.133]\nsummary: assistant: turn 15: notes cover KV cache FP8 quantization and paged KV, full-attention splitseq, linear projection launch cost, and stability. user: turn 16: please analyze MLP INT4 gate up fused decode for qfast long decode. assistant: turn 16: notes cover MLP INT4 gate up fused decode, full-attention splitseq, linear projection launch cost, and stabilit...\nkeywords: decode, mlp, int4, gate, up, fused, cover, kv\n\n[chunk_000001_0_761 turns 1-29 score=1.124]\nsummary: user: turn 1: please analyze MLP INT4 gate up fused decode for qfast long decode. assistant: turn 1: notes cover MLP INT4 gate up fused decode, full-attention splitseq, linear projection launch cost, and stability. user: turn 2: please analyze MLP INT4 gate up fused decode for qfast long decode. assistant: turn 2: notes cover MLP INT4 gate up fused decode...\nkeywords: decode, mlp, int4, gate, up, fused, analyze, qfast<|im_end|>\n<|im_start|>assistant\nturn 21: notes cover MLP INT4 gate up fused decode, full-attention splitseq, linear projection launch cost, and stability.<|im_end|>\n<|im_start|>user\nturn 22: please analyze MLP INT4 gate up fused decode for qfast long decode.<|im_end|>\n<|im_start|>assistant\nturn 22: notes cover MLP INT4 gate up fused decode, full-attention splitseq, linear projection launch cost",
+  "prompt_tokens_est": 5131,
+  "raw_recent_message_count": 151,
+  "raw_recent_tokens": 4096,
+  "recent_tokens_est": 4096,
+  "retrieved": [
+    {
+      "chunk_id": "chunk_000002_761_1088",
+      "keywords": [
+        "decode",
+        "mlp",
+        "int4",
+        "gate",
+        "up",
+        "fused",
+        "cover",
+        "kv",
+        "full",
+        "attention"
+      ],
+      "score": 1.1326532798814475,
+      "summary": "assistant: turn 15: notes cover KV cache FP8 quantization and paged KV, full-attention splitseq, linear projection launch cost, and stability. user: turn 16: please analyze MLP INT4 gate up fused decode for qfast long decode. assistant: turn 16: notes cover MLP INT4 gate up fused decode, full-attention splitseq, linear projection launch cost, and stabilit...",
+      "time_range": [
+        30,
+        41
+      ],
+      "token_count": 327
+    },
+    {
+      "chunk_id": "chunk_000001_0_761",
+      "keywords": [
+        "decode",
+        "mlp",
+        "int4",
+        "gate",
+        "up",
+        "fused",
+        "analyze",
+        "qfast",
+        "long",
+        "cover"
+      ],
+      "score": 1.1243032883076096,
+      "summary": "user: turn 1: please analyze MLP INT4 gate up fused decode for qfast long decode. assistant: turn 1: notes cover MLP INT4 gate up fused decode, full-attention splitseq, linear projection launch cost, and stability. user: turn 2: please analyze MLP INT4 gate up fused decode for qfast long decode. assistant: turn 2: notes cover MLP INT4 gate up fused decode...",
+      "time_range": [
+        1,
+        29
+      ],
+      "token_count": 761
+    }
+  ],
+  "retrieved_tokens_est": 285,
+  "summary_tokens_est": 225,
+  "top_k": 4,
+  "trimmed_recent_messages": 0,
+  "turns": 96
+}

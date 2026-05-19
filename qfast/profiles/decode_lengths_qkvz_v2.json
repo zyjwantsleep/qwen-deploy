@@ -1,0 +1,76 @@
+{
+  "graph_argmax": false,
+  "kv_cache_dtype": "bf16",
+  "lengths": [
+    128,
+    512
+  ],
+  "max_seq": 648,
+  "mode": "qfast-decode-length-sweep",
+  "prompt_actual_tokens": 128,
+  "prompt_target_tokens": 128,
+  "qfast_path": "qfast/qwen35_4b.qfast",
+  "qkvz_grouped_decode": "v2",
+  "rows": [
+    {
+      "final_seq_len": 256,
+      "first_generated_ids": [
+        0,
+        55678,
+        267,
+        303,
+        169892,
+        11657,
+        267,
+        267
+      ],
+      "generate_ms_per_token": 26.070422664076887,
+      "generate_seconds": 3.3370141010018415,
+      "generate_tokens_per_second": 38.357644326876446,
+      "generated_tokens": 128,
+      "last_generated_ids": [
+        184224,
+        267,
+        23927,
+        14645,
+        33802,
+        113571,
+        184224,
+        267
+      ],
+      "prefill_seconds": 1.3405976360008935,
+      "requested_new_tokens": 128,
+      "tokens_per_second_vs_first": 1.0
+    },
+    {
+      "final_seq_len": 640,
+      "first_generated_ids": [
+        267,
+        5709,
+        220,
+        328,
+        124862,
+        88450,
+        15987,
+        328
+      ],
+      "generate_ms_per_token": 26.92469989452917,
+      "generate_seconds": 13.785446345998935,
+      "generate_tokens_per_second": 37.14061823965548,
+      "generated_tokens": 512,
+      "last_generated_ids": [
+        97956,
+        11657,
+        184224,
+        184224,
+        97619,
+        7115,
+        50368,
+        50368
+      ],
+      "prefill_seconds": 1.1671809920007945,
+      "requested_new_tokens": 512,
+      "tokens_per_second_vs_first": 0.9682716155129417
+    }
+  ]
+}

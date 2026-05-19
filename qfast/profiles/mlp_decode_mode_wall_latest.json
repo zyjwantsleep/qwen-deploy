@@ -1,0 +1,47 @@
+{
+  "mode": "qfast-mlp-decode-mode-wall",
+  "command": "qfast/bench/bench_session_generate.py --prompt DecodeMLPTimingPrompt --new-tokens 64 --max-seq 128",
+  "notes": [
+    "Each run is a separate process because QFAST_MLP_DECODE_MODE is cached inside the CUDA shared library.",
+    "This is a non-event wall-clock decode check; prefill time is excluded from the comparison.",
+    "The fused path is decode-shaped: dual gate/up INT4 GEMV with SiLU in the same kernel, followed by down_proj residual GEMV. It does not use the batch MLP wrapper."
+  ],
+  "runs": {
+    "split": [
+      {
+        "generate_seconds": 1.807664,
+        "tokens_per_second": 35.404807
+      },
+      {
+        "generate_seconds": 1.649596,
+        "tokens_per_second": 38.797388
+      },
+      {
+        "generate_seconds": 1.666526,
+        "tokens_per_second": 38.403233
+      }
+    ],
+    "fused": [
+      {
+        "generate_seconds": 1.695426,
+        "tokens_per_second": 37.748614
+      },
+      {
+        "generate_seconds": 1.668901,
+        "tokens_per_second": 38.348591
+      },
+      {
+        "generate_seconds": 1.667894,
+        "tokens_per_second": 38.371737
+      }
+    ]
+  },
+  "summary": {
+    "new_tokens": 64,
+    "split_generate_seconds_mean": 1.7079286666666666,
+    "fused_generate_seconds_mean": 1.677407,
+    "split_ms_per_token_mean": 26.686385416666665,
+    "fused_ms_per_token_mean": 26.209484375,
+    "fused_wall_speedup_vs_split": 1.0181969270415514
+  }
+}

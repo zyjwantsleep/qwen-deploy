@@ -1,0 +1,120 @@
+{
+  "cases": [
+    {
+      "fill_used": null,
+      "path": "qfast/profiles/real_old_kv_int8_profile_8k_latest.json",
+      "prompt_tokens": 8192,
+      "seq_len_after_decode": 8200,
+      "summary": [
+        {
+          "attention_cosine_min": 0.9999861717224121,
+          "attention_mean_abs_max": 0.004467100836336613,
+          "k_mean_abs_max": 0.017126217484474182,
+          "label": "recent",
+          "layers": [
+            3,
+            7,
+            11,
+            15,
+            19,
+            23,
+            27,
+            31
+          ],
+          "ratio_max": 0.5078125,
+          "v_mean_abs_max": 0.025231624022126198,
+          "valid_blocks": 24
+        },
+        {
+          "attention_cosine_min": 0.9999852180480957,
+          "attention_mean_abs_max": 0.004498925991356373,
+          "k_mean_abs_max": 0.016842853277921677,
+          "label": "selected_old",
+          "layers": [
+            3,
+            7,
+            11,
+            15,
+            19,
+            23,
+            27,
+            31
+          ],
+          "ratio_max": 0.5078125,
+          "v_mean_abs_max": 0.025401227176189423,
+          "valid_blocks": 32
+        },
+        {
+          "attention_cosine_min": 0.9999371767044067,
+          "attention_mean_abs_max": 0.009442919865250587,
+          "k_mean_abs_max": 0.016808100044727325,
+          "label": "unrelated_old",
+          "layers": [
+            3,
+            7,
+            11,
+            15,
+            19,
+            23,
+            27,
+            31
+          ],
+          "ratio_max": 0.5078125,
+          "v_mean_abs_max": 0.025362055748701096,
+          "valid_blocks": 24
+        }
+      ]
+    },
+    {
+      "fill_used": "token",
+      "path": "qfast/profiles/real_old_kv_int8_profile_16k_latest.json",
+      "prompt_tokens": 16384,
+      "seq_len_after_decode": 16392,
+      "summary": [
+        {
+          "attention_cosine_min": 0.9999852180480957,
+          "attention_mean_abs_max": 0.0044991569593548775,
+          "k_mean_abs_max": 0.016843877732753754,
+          "label": "selected_old",
+          "layers": [
+            3,
+            7,
+            11,
+            15,
+            19,
+            23,
+            27,
+            31
+          ],
+          "ratio_max": 0.5078125,
+          "v_mean_abs_max": 0.025403911247849464,
+          "valid_blocks": 32
+        },
+        {
+          "attention_cosine_min": 0.9999827146530151,
+          "attention_mean_abs_max": 0.004756859038025141,
+          "k_mean_abs_max": 0.017253967002034187,
+          "label": "unrelated_old",
+          "layers": [
+            3,
+            7,
+            11,
+            15,
+            19,
+            23,
+            27,
+            31
+          ],
+          "ratio_max": 0.5078125,
+          "v_mean_abs_max": 0.025262758135795593,
+          "valid_blocks": 16
+        },
+        {
+          "label": "recent",
+          "valid_blocks": 0
+        }
+      ]
+    }
+  ],
+  "mode": "real-old-kv-int8-summary"
+}

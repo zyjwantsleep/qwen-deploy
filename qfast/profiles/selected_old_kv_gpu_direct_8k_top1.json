@@ -1,0 +1,3309 @@
+{
+  "env": {
+    "QFAST_SELECTED_OLD_KV_SCRATCH": "1"
+  },
+  "kernel_repeat": 3,
+  "kv_block_tokens": 512,
+  "kv_status_counts": {
+    "quantized_candidate": 72,
+    "recent_raw": 40,
+    "spilled": 24
+  },
+  "layers": [
+    {
+      "errors": {
+        "gpu_direct_int8_attention_vs_raw_gpu_attention": {
+          "cosine": 0.9999998211860657,
+          "max_abs": 0.0015950947999954224,
+          "mean_abs": 0.00012832562788389623,
+          "rmse": 0.00018602059572003782
+        },
+        "gpu_direct_int8_attention_vs_raw_reference": {
+          "cosine": 0.9999998807907104,
+          "max_abs": 0.0015950053930282593,
+          "mean_abs": 0.00012832408538088202,
+          "rmse": 0.00018601893680170178
+        },
+        "gpu_direct_int8_attention_vs_scratch_attention": {
+          "cosine": 1.0,
+          "max_abs": 0.000273972749710083,
+          "mean_abs": 2.203963595093228e-05,
+          "rmse": 3.189214476151392e-05
+        },
+        "gpu_int8_scratch_attention_vs_raw_gpu_attention": {
+          "cosine": 0.9999998211860657,
+          "max_abs": 0.001665651798248291,
+          "mean_abs": 0.0001299570285482332,
+          "rmse": 0.00018813341739587486
+        },
+        "gpu_int8_scratch_attention_vs_raw_reference": {
+          "cosine": 0.9999998807907104,
+          "max_abs": 0.0016655027866363525,
+          "mean_abs": 0.0001299598952755332,
+          "rmse": 0.00018813219503499568
+        },
+        "gpu_int8_scratch_vs_raw_selected_recent": {
+          "cosine": 0.9999998807907104,
+          "max_abs": 0.0016654431819915771,
+          "mean_abs": 0.00012995867291465402,
+          "rmse": 0.00018812927010003477
+        },
+        "gpu_raw_attention_vs_reference": {
+          "cosine": 0.9999998807907104,
+          "max_abs": 1.9073486328125e-06,
+          "mean_abs": 1.283534771800987e-07,
+          "rmse": 2.1836132191310753e-07
+        },
+        "gpu_recent_attention_vs_reference": {
+          "cosine": 1.0,
+          "max_abs": 2.86102294921875e-06,
+          "mean_abs": 1.0556941276718135e-07,
+          "rmse": 1.8278248603564862e-07
+        },
+        "gpu_scratch_k_vs_cpu_int8_scratch_k": {
+          "cosine": 0.9999970197677612,
+          "max_abs": 0.031003952026367188,
+          "mean_abs": 0.0004552020982373506,
+          "rmse": 0.0012788287131115794
+        },
+        "gpu_scratch_v_vs_cpu_int8_scratch_v": {
+          "cosine": 0.9999937415122986,
+          "max_abs": 0.015501976013183594,
+          "mean_abs": 0.00022819968580733985,
+          "rmse": 0.0006071476964280009
+        },
+        "recent_only_vs_raw_selected_recent": {
+          "cosine": 0.9918251037597656,
+          "max_abs": 0.35339945554733276,
+          "mean_abs": 0.035690873861312866,
+          "rmse": 0.04978213086724281
+        }
+      },
+      "layer": 3,
+      "memory": {
+        "old_bf16_bytes": 8388608,
+        "old_int8_bytes": 4259840,
+        "old_int8_ratio_vs_bf16": 0.5078125,
+        "scratch_contiguous_bf16_bytes": 25165824
+      },
+      "old_ranges": [
+        {
+          "block_id": 0,
+          "layer": 3,
+          "logical_end": 512,
+          "logical_start": 0,
+          "physical_end": 512,
+          "physical_start": 0,
+          "tokens": 512
+        }
+      ],
+      "old_tokens": 512,
+      "recent_ranges": [
+        {
+          "block_id": 12,
+          "layer": 3,
+          "logical_end": 6656,
+          "logical_start": 6144,
+          "physical_end": 6656,
+          "physical_start": 6144,
+          "tokens": 512
+        },
+        {
+          "block_id": 14,
+          "layer": 3,
+          "logical_end": 7680,
+          "logical_start": 7168,
+          "physical_end": 7680,
+          "physical_start": 7168,
+          "tokens": 512
+        }
+      ],
+      "recent_tokens": 1024,
+      "scratch_tokens": 1536,
+      "skipped": false,
+      "timing_ms": {
+        "device_staging_ms": 5.153428006451577,
+        "gpu_gather_dequant_concat": {
+          "kernel_repeat": 3,
+          "max_ms": 1.0522430093260482,
+          "max_ms_per_kernel": 0.3507476697753494,
+          "mean_ms": 0.820116008981131,
+          "mean_ms_per_kernel": 0.27337200299371034,
+          "min_ms": 0.5879890086362138,
+          "min_ms_per_kernel": 0.19599633621207127,
+          "repeat": 2
+        },
+        "gpu_int8_scratch_attention": {
+          "attention": {
+            "kernel_repeat": 3,
+            "max_ms": 1.2307220022194088,
+            "max_ms_per_kernel": 0.4102406674064696,
+            "mean_ms": 1.188356000056956,
+            "mean_ms_per_kernel": 0.396118666685652,
+            "min_ms": 1.1459899978945032,
+            "min_ms_per_kernel": 0.3819966659648344,
+            "repeat": 2
+          },
+          "device_staging_ms": 3.8729710067855194,
+          "output_readback_ms": 0.07266800093930215
+        },
+        "gpu_int8_scratch_gather_plus_attention_mean_ms": 0.6694906696793623,
+        "gpu_raw_selected_recent_attention": {
+          "attention": {
+            "kernel_repeat": 3,
+            "max_ms": 1.4785840030526742,
+            "max_ms_per_kernel": 0.4928613343508914,
+            "mean_ms": 1.3186795040383004,
+            "mean_ms_per_kernel": 0.43955983467943344,
+            "min_ms": 1.1587750050239265,
+            "min_ms_per_kernel": 0.3862583350079755,
+            "repeat": 2
+          },
+          "device_staging_ms": 4.384643994853832,
+          "output_readback_ms": 0.06979300815146416
+        },
+        "gpu_recent_only_attention": {
+          "attention": {
+            "kernel_repeat": 3,
+            "max_ms": 1.0577130015008152,
+            "max_ms_per_kernel": 0.35257100050027174,
+            "mean_ms": 0.933506504225079,
+            "mean_ms_per_kernel": 0.311168834741693,
+            "min_ms": 0.8093000069493428,
+            "min_ms_per_kernel": 0.26976666898311424,
+            "repeat": 2
+          },
+          "device_staging_ms": 3.17017400811892,
+          "output_readback_ms": 0.07551300222985446
+        },
+        "gpu_scratch_attention_reference": {
+          "max_ms": 6.717324999044649,
+          "mean_ms": 6.559539498994127,
+          "min_ms": 6.4017539989436045,
+          "repeat": 2
+        },
+        "gpu_selected_old_int8_direct_attention": {
+          "device_staging_ms": 4.771509993588552,
+          "direct_attention": {
+            "kernel_repeat": 3,
+            "max_ms": 1.4244810008676723,
+            "max_ms_per_kernel": 0.4748270002892241,
+            "mean_ms": 1.325397999607958,
+            "mean_ms_per_kernel": 0.44179933320265263,
+            "min_ms": 1.2263149983482435,
+            "min_ms_per_kernel": 0.4087716661160812,
+            "repeat": 2
+          },
+          "output_readback_ms": 0.06367098831105977
+        },
+        "raw_selected_recent_attention_reference": {
+          "max_ms": 6.8072450085310265,
+          "mean_ms": 6.763411503925454,
+          "min_ms": 6.719577999319881,
+          "repeat": 2
+        },
+        "recent_only_attention_reference": {
+          "max_ms": 4.619391998858191,
+          "mean_ms": 4.5967434998601675,
+          "min_ms": 4.574095000862144,
+          "repeat": 2
+        },
+        "scratch_readback_ms": 3.3819669915828854
+      }
+    },
+    {
+      "errors": {
+        "gpu_direct_int8_attention_vs_raw_gpu_attention": {
+          "cosine": 0.9999999403953552,
+          "max_abs": 0.0026159733533859253,
+          "mean_abs": 0.0001319882139796391,
+          "rmse": 0.0001985549315577373
+        },
+        "gpu_direct_int8_attention_vs_raw_reference": {
+          "cosine": 0.9999998807907104,
+          "max_abs": 0.0026158541440963745,
+          "mean_abs": 0.00013199033855926245,
+          "rmse": 0.00019855784194078296
+        },
+        "gpu_direct_int8_attention_vs_scratch_attention": {
+          "cosine": 0.9999999403953552,
+          "max_abs": 0.0001819133758544922,
+          "mean_abs": 1.813914605008904e-05,
+          "rmse": 2.6502710170461796e-05
+        },
+        "gpu_int8_scratch_attention_vs_raw_gpu_attention": {
+          "cosine": 0.9999998807907104,
+          "max_abs": 0.00247935950756073,
+          "mean_abs": 0.00013395445421338081,
+          "rmse": 0.0002015155041590333
+        },
+        "gpu_int8_scratch_attention_vs_raw_reference": {
+          "cosine": 0.9999997615814209,
+          "max_abs": 0.002479240298271179,
+          "mean_abs": 0.00013395540008787066,
+          "rmse": 0.00020151783246546984
+        },
+        "gpu_int8_scratch_vs_raw_selected_recent": {
+          "cosine": 0.9999997615814209,
+          "max_abs": 0.002479344606399536,
+          "mean_abs": 0.00013395445421338081,
+          "rmse": 0.00020151681383140385
+        },
+        "gpu_raw_attention_vs_reference": {
+          "cosine": 1.0,
+          "max_abs": 2.6226043701171875e-06,
+          "mean_abs": 1.2560586526433326e-07,
+          "rmse": 2.459498773532687e-07
+        },
+        "gpu_recent_attention_vs_reference": {
+          "cosine": 1.0000001192092896,
+          "max_abs": 3.0994415283203125e-06,
+          "mean_abs": 1.1038810754371298e-07,
+          "rmse": 2.1483450041159813e-07
+        },
+        "gpu_scratch_k_vs_cpu_int8_scratch_k": {
+          "cosine": 0.999995768070221,
+          "max_abs": 0.031003952026367188,
+          "mean_abs": 0.0005133063532412052,
+          "rmse": 0.001413104124367237
+        },
+        "gpu_scratch_v_vs_cpu_int8_scratch_v": {
+          "cosine": 0.9999949336051941,
+          "max_abs": 0.015009880065917969,
+          "mean_abs": 0.00022094103042036295,
+          "rmse": 0.0006303776171989739
+        },
+        "recent_only_vs_raw_selected_recent": {
+          "cosine": 0.9864194393157959,
+          "max_abs": 0.9058347940444946,
+          "mean_abs": 0.0525985062122345,
+          "rmse": 0.08069998025894165
+        }
+      },
+      "layer": 7,
+      "memory": {
+        "old_bf16_bytes": 8388608,
+        "old_int8_bytes": 4259840,
+        "old_int8_ratio_vs_bf16": 0.5078125,
+        "scratch_contiguous_bf16_bytes": 25165824
+      },
+      "old_ranges": [
+        {
+          "block_id": 16,
+          "layer": 7,
+          "logical_end": 512,
+          "logical_start": 0,
+          "physical_end": 512,
+          "physical_start": 0,
+          "tokens": 512
+        }
+      ],
+      "old_tokens": 512,
+      "recent_ranges": [
+        {
+          "block_id": 28,
+          "layer": 7,
+          "logical_end": 6656,
+          "logical_start": 6144,
+          "physical_end": 6656,
+          "physical_start": 6144,
+          "tokens": 512
+        },
+        {
+          "block_id": 30,
+          "layer": 7,
+          "logical_end": 7680,
+          "logical_start": 7168,
+          "physical_end": 7680,
+          "physical_start": 7168,
+          "tokens": 512
+        }
+      ],
+      "recent_tokens": 1024,
+      "scratch_tokens": 1536,
+      "skipped": false,
+      "timing_ms": {
+        "device_staging_ms": 5.366533005144447,
+        "gpu_gather_dequant_concat": {
+          "kernel_repeat": 3,
+          "max_ms": 1.1504389985930175,
+          "max_ms_per_kernel": 0.3834796661976725,
+          "mean_ms": 0.9073214969248511,
+          "mean_ms_per_kernel": 0.30244049897495034,
+          "min_ms": 0.6642039952566847,
+          "min_ms_per_kernel": 0.22140133175222823,
+          "repeat": 2
+        },
+        "gpu_int8_scratch_attention": {
+          "attention": {
+            "kernel_repeat": 3,
+            "max_ms": 1.215914002386853,
+            "max_ms_per_kernel": 0.4053046674622844,
+            "mean_ms": 1.1990220009465702,
+            "mean_ms_per_kernel": 0.3996740003155234,
+            "min_ms": 1.1821299995062873,
+            "min_ms_per_kernel": 0.39404333316876244,
+            "repeat": 2
+          },
+          "device_staging_ms": 3.691855992656201,
+          "output_readback_ms": 0.06508399383164942
+        },
+        "gpu_int8_scratch_gather_plus_attention_mean_ms": 0.7021144992904738,
+        "gpu_raw_selected_recent_attention": {
+          "attention": {
+            "kernel_repeat": 3,
+            "max_ms": 1.5354119968833402,
+            "max_ms_per_kernel": 0.5118039989611134,
+            "mean_ms": 1.3469034965964966,
+            "mean_ms_per_kernel": 0.4489678321988322,
+            "min_ms": 1.158394996309653,
+            "min_ms_per_kernel": 0.386131665436551,
+            "repeat": 2
+          },
+          "device_staging_ms": 3.632182997534983,
+          "output_readback_ms": 0.06872099766042084
+        },
+        "gpu_recent_only_attention": {
+          "attention": {
+            "kernel_repeat": 3,
+            "max_ms": 1.3388380029937252,
+            "max_ms_per_kernel": 0.44627933433124173,
+            "mean_ms": 1.1711490078596398,
+            "mean_ms_per_kernel": 0.39038300261987996,
+            "min_ms": 1.0034600127255544,
+            "min_ms_per_kernel": 0.33448667090851814,
+            "repeat": 2
+          },
+          "device_staging_ms": 2.710799002670683,
+          "output_readback_ms": 0.07505300163757056
+        },
+        "gpu_scratch_attention_reference": {
+          "max_ms": 6.847431999631226,
+          "mean_ms": 6.618936495215166,
+          "min_ms": 6.390440990799107,
+          "repeat": 2
+        },
+        "gpu_selected_old_int8_direct_attention": {
+          "device_staging_ms": 4.182741002296098,
+          "direct_attention": {
+            "kernel_repeat": 3,
+            "max_ms": 1.3458320026984438,
+            "max_ms_per_kernel": 0.4486106675661479,
+            "mean_ms": 1.2713850010186434,
+            "mean_ms_per_kernel": 0.4237950003395478,
+            "min_ms": 1.196937999338843,
+            "min_ms_per_kernel": 0.39897933311294764,
+            "repeat": 2
+          },
+          "output_readback_ms": 0.05998401320539415
+        },
+        "raw_selected_recent_attention_reference": {
+          "max_ms": 7.473073012079112,
+          "mean_ms": 7.371499508735724,
+          "min_ms": 7.269926005392335,
+          "repeat": 2
+        },
+        "recent_only_attention_reference": {
+          "max_ms": 5.038429007981904,
+          "mean_ms": 5.024873004003894,
+          "min_ms": 5.011317000025883,
+          "repeat": 2
+        },
+        "scratch_readback_ms": 3.4908039961010218
+      }
+    },
+    {
+      "errors": {
+        "gpu_direct_int8_attention_vs_raw_gpu_attention": {
+          "cosine": 0.9999999403953552,
+          "max_abs": 0.0016193389892578125,
+          "mean_abs": 0.00012674056051764637,
+          "rmse": 0.00018860101408790797
+        },
+        "gpu_direct_int8_attention_vs_raw_reference": {
+          "cosine": 0.9999998211860657,
+          "max_abs": 0.0016191750764846802,
+          "mean_abs": 0.00012674223398789763,
+          "rmse": 0.00018860907584894449
+        },
+        "gpu_direct_int8_attention_vs_scratch_attention": {
+          "cosine": 1.0,
+          "max_abs": 0.00032901763916015625,
+          "mean_abs": 1.720484215184115e-05,
+          "rmse": 2.8493526770034805e-05
+        },
+        "gpu_int8_scratch_attention_vs_raw_gpu_attention": {
+          "cosine": 0.9999999403953552,
+          "max_abs": 0.0017923712730407715,
+          "mean_abs": 0.0001284903264604509,
+          "rmse": 0.00019132437591906637
+        },
+        "gpu_int8_scratch_attention_vs_raw_reference": {
+          "cosine": 0.9999999403953552,
+          "max_abs": 0.0017922073602676392,
+          "mean_abs": 0.00012849083577748388,
+          "rmse": 0.00019133274327032268
+        },
+        "gpu_int8_scratch_vs_raw_selected_recent": {
+          "cosine": 0.9999999403953552,
+          "max_abs": 0.0017924904823303223,
+          "mean_abs": 0.00012849134509451687,
+          "rmse": 0.00019132702436763793
+        },
+        "gpu_raw_attention_vs_reference": {
+          "cosine": 1.0000001192092896,
+          "max_abs": 2.1457672119140625e-06,
+          "mean_abs": 9.695028779788117e-08,
+          "rmse": 1.8413206248624192e-07
+        },
+        "gpu_recent_attention_vs_reference": {
+          "cosine": 1.0000001192092896,
+          "max_abs": 2.1457672119140625e-06,
+          "mean_abs": 8.877907475834945e-08,
+          "rmse": 1.6404085556587233e-07
+        },
+        "gpu_scratch_k_vs_cpu_int8_scratch_k": {
+          "cosine": 0.9999961853027344,
+          "max_abs": 0.031003952026367188,
+          "mean_abs": 0.000507726042997092,
+          "rmse": 0.0014289278769865632
+        },
+        "gpu_scratch_v_vs_cpu_int8_scratch_v": {
+          "cosine": 0.9999940395355225,
+          "max_abs": 0.015255928039550781,
+          "mean_abs": 0.00021440257842186838,
+          "rmse": 0.0005882316618226469
+        },
+        "recent_only_vs_raw_selected_recent": {
+          "cosine": 0.9727382659912109,
+          "max_abs": 1.8124690055847168,
+          "mean_abs": 0.05135854706168175,
+          "rmse": 0.08133915811777115
+        }
+      },
+      "layer": 11,
+      "memory": {
+        "old_bf16_bytes": 8388608,
+        "old_int8_bytes": 4259840,
+        "old_int8_ratio_vs_bf16": 0.5078125,
+        "scratch_contiguous_bf16_bytes": 25165824
+      },
+      "old_ranges": [
+        {
+          "block_id": 32,
+          "layer": 11,
+          "logical_end": 512,
+          "logical_start": 0,
+          "physical_end": 512,
+          "physical_start": 0,
+          "tokens": 512
+        }
+      ],
+      "old_tokens": 512,
+      "recent_ranges": [
+        {
+          "block_id": 44,
+          "layer": 11,
+          "logical_end": 6656,
+          "logical_start": 6144,
+          "physical_end": 6656,
+          "physical_start": 6144,
+          "tokens": 512
+        },
+        {
+          "block_id": 46,
+          "layer": 11,
+          "logical_end": 7680,
+          "logical_start": 7168,
+          "physical_end": 7680,
+          "physical_start": 7168,
+          "tokens": 512
+        }
+      ],
+      "recent_tokens": 1024,
+      "scratch_tokens": 1536,
+      "skipped": false,
+      "timing_ms": {
+        "device_staging_ms": 5.461172011564486,
+        "gpu_gather_dequant_concat": {
+          "kernel_repeat": 3,
+          "max_ms": 1.0888929973589256,
+          "max_ms_per_kernel": 0.3629643324529752,
+          "mean_ms": 0.8808570055407472,
+          "mean_ms_per_kernel": 0.29361900184691575,
+          "min_ms": 0.6728210137225688,
+          "min_ms_per_kernel": 0.22427367124085626,
+          "repeat": 2
+        },
+        "gpu_int8_scratch_attention": {
+          "attention": {
+            "kernel_repeat": 3,
+            "max_ms": 1.2189900007797405,
+            "max_ms_per_kernel": 0.4063300002599135,
+            "mean_ms": 1.1940824988414533,
+            "mean_ms_per_kernel": 0.3980274996138178,
+            "min_ms": 1.1691749969031662,
+            "min_ms_per_kernel": 0.38972499896772206,
+            "repeat": 2
+          },
+          "device_staging_ms": 4.426704996149056,
+          "output_readback_ms": 0.07139499939512461
+        },
+        "gpu_int8_scratch_gather_plus_attention_mean_ms": 0.6916465014607336,
+        "gpu_raw_selected_recent_attention": {
+          "attention": {
+            "kernel_repeat": 3,
+            "max_ms": 1.5629550034645945,
+            "max_ms_per_kernel": 0.5209850011548648,
+            "mean_ms": 1.3639009994221851,
+            "mean_ms_per_kernel": 0.4546336664740617,
+            "min_ms": 1.1648469953797758,
+            "min_ms_per_kernel": 0.3882823317932586,
+            "repeat": 2
+          },
+          "device_staging_ms": 4.136552001000382,
+          "output_readback_ms": 0.07509200077038258
+        },
+        "gpu_recent_only_attention": {
+          "attention": {
+            "kernel_repeat": 3,
+            "max_ms": 1.0400190076325089,
+            "max_ms_per_kernel": 0.3466730025441696,
+            "mean_ms": 0.9239280043402687,
+            "mean_ms_per_kernel": 0.30797600144675624,
+            "min_ms": 0.8078370010480285,
+            "min_ms_per_kernel": 0.2692790003493428,
+            "repeat": 2
+          },
+          "device_staging_ms": 3.412132995435968,
+          "output_readback_ms": 0.052019007853232324
+        },
+        "gpu_scratch_attention_reference": {
+          "max_ms": 6.926832997123711,
+          "mean_ms": 6.853728504211176,
+          "min_ms": 6.780624011298642,
+          "repeat": 2
+        },
+        "gpu_selected_old_int8_direct_attention": {
+          "device_staging_ms": 4.336512996815145,
+          "direct_attention": {
+            "kernel_repeat": 3,
+            "max_ms": 1.3544780085794628,
+            "max_ms_per_kernel": 0.4514926695264876,
+            "mean_ms": 1.275953502045013,
+            "mean_ms_per_kernel": 0.42531783401500434,
+            "min_ms": 1.1974289955105633,
+            "min_ms_per_kernel": 0.3991429985035211,
+            "repeat": 2
+          },
+          "output_readback_ms": 0.0682399986544624
+        },
+        "raw_selected_recent_attention_reference": {
+          "max_ms": 7.388471000012942,
+          "mean_ms": 7.339407995459624,
+          "min_ms": 7.290344990906306,
+          "repeat": 2
+        },
+        "recent_only_attention_reference": {
+          "max_ms": 5.0778040022123605,
+          "mean_ms": 5.035538495576475,
+          "min_ms": 4.993272988940589,
+          "repeat": 2
+        },
+        "scratch_readback_ms": 3.4077659947797656
+      }
+    },
+    {
+      "errors": {
+        "gpu_direct_int8_attention_vs_raw_gpu_attention": {
+          "cosine": 0.9999998211860657,
+          "max_abs": 0.0018175393342971802,
+          "mean_abs": 0.00015552761033177376,
+          "rmse": 0.00022441927285399288
+        },
+        "gpu_direct_int8_attention_vs_raw_reference": {
+          "cosine": 0.9999998807907104,
+          "max_abs": 0.001817554235458374,
+          "mean_abs": 0.00015552723198197782,
+          "rmse": 0.0002244225179310888
+        },
+        "gpu_direct_int8_attention_vs_scratch_attention": {
+          "cosine": 1.0,
+          "max_abs": 0.00031635910272598267,
+          "mean_abs": 2.3340689949691296e-05,
+          "rmse": 3.485377237666398e-05
+        },
+        "gpu_int8_scratch_attention_vs_raw_gpu_attention": {
+          "cosine": 0.9999998807907104,
+          "max_abs": 0.0017906427383422852,
+          "mean_abs": 0.00015723085380159318,
+          "rmse": 0.00022733144578523934
+        },
+        "gpu_int8_scratch_attention_vs_raw_reference": {
+          "cosine": 0.9999998211860657,
+          "max_abs": 0.001790165901184082,
+          "mean_abs": 0.0001572322507854551,
+          "rmse": 0.0002273344580316916
+        },
+        "gpu_int8_scratch_vs_raw_selected_recent": {
+          "cosine": 0.9999998807907104,
+          "max_abs": 0.0017899274826049805,
+          "mean_abs": 0.00015722982061561197,
+          "rmse": 0.0002273295249324292
+        },
+        "gpu_raw_attention_vs_reference": {
+          "cosine": 1.0,
+          "max_abs": 3.814697265625e-06,
+          "mean_abs": 1.113225067683743e-07,
+          "rmse": 2.13006742910693e-07
+        },
+        "gpu_recent_attention_vs_reference": {
+          "cosine": 0.9999998807907104,
+          "max_abs": 2.86102294921875e-06,
+          "mean_abs": 1.0322267485207703e-07,
+          "rmse": 2.0059731298260886e-07
+        },
+        "gpu_scratch_k_vs_cpu_int8_scratch_k": {
+          "cosine": 0.9999963641166687,
+          "max_abs": 0.031003952026367188,
+          "mean_abs": 0.00049925985513255,
+          "rmse": 0.00143662269692868
+        },
+        "gpu_scratch_v_vs_cpu_int8_scratch_v": {
+          "cosine": 0.9999924898147583,
+          "max_abs": 0.015255928039550781,
+          "mean_abs": 0.00024867680622264743,
+          "rmse": 0.0006846850155852735
+        },
+        "recent_only_vs_raw_selected_recent": {
+          "cosine": 0.9630489349365234,
+          "max_abs": 0.941020667552948,
+          "mean_abs": 0.07265068590641022,
+          "rmse": 0.10880561918020248
+        }
+      },
+      "layer": 15,
+      "memory": {
+        "old_bf16_bytes": 8388608,
+        "old_int8_bytes": 4259840,
+        "old_int8_ratio_vs_bf16": 0.5078125,
+        "scratch_contiguous_bf16_bytes": 25165824
+      },
+      "old_ranges": [
+        {
+          "block_id": 48,
+          "layer": 15,
+          "logical_end": 512,
+          "logical_start": 0,
+          "physical_end": 512,
+          "physical_start": 0,
+          "tokens": 512
+        }
+      ],
+      "old_tokens": 512,
+      "recent_ranges": [
+        {
+          "block_id": 60,
+          "layer": 15,
+          "logical_end": 6656,
+          "logical_start": 6144,
+          "physical_end": 6656,
+          "physical_start": 6144,
+          "tokens": 512
+        },
+        {
+          "block_id": 62,
+          "layer": 15,
+          "logical_end": 7680,
+          "logical_start": 7168,
+          "physical_end": 7680,
+          "physical_start": 7168,
+          "tokens": 512
+        }
+      ],
+      "recent_tokens": 1024,
+      "scratch_tokens": 1536,
+      "skipped": false,
+      "timing_ms": {
+        "device_staging_ms": 5.12476300355047,
+        "gpu_gather_dequant_concat": {
+          "kernel_repeat": 3,
+          "max_ms": 0.8557580003980547,
+          "max_ms_per_kernel": 0.2852526667993516,
+          "mean_ms": 0.7488799965358339,
+          "mean_ms_per_kernel": 0.24962666551194465,
+          "min_ms": 0.6420019926736131,
+          "min_ms_per_kernel": 0.2140006642245377,
+          "repeat": 2
+        },
+        "gpu_int8_scratch_attention": {
+          "attention": {
+            "kernel_repeat": 3,
+            "max_ms": 1.2983310007257387,
+            "max_ms_per_kernel": 0.4327770002419129,
+            "mean_ms": 1.2771455003530718,
+            "mean_ms_per_kernel": 0.4257151667843573,
+            "min_ms": 1.255959999980405,
+            "min_ms_per_kernel": 0.41865333332680166,
+            "repeat": 2
+          },
+          "device_staging_ms": 4.634018987417221,
+          "output_readback_ms": 0.06691800081171095
+        },
+        "gpu_int8_scratch_gather_plus_attention_mean_ms": 0.675341832296302,
+        "gpu_raw_selected_recent_attention": {
+          "attention": {
+            "kernel_repeat": 3,
+            "max_ms": 1.557023002533242,
+            "max_ms_per_kernel": 0.5190076675110807,
+            "mean_ms": 1.3565815024776384,
+            "mean_ms_per_kernel": 0.4521938341592128,
+            "min_ms": 1.1561400024220347,
+            "min_ms_per_kernel": 0.3853800008073449,
+            "repeat": 2
+          },
+          "device_staging_ms": 4.077208999660797,
+          "output_readback_ms": 0.06538399611599743
+        },
+        "gpu_recent_only_attention": {
+          "attention": {
+            "kernel_repeat": 3,
+            "max_ms": 1.0248699982184917,
+            "max_ms_per_kernel": 0.34162333273949724,
+            "mean_ms": 0.9128469973802567,
+            "mean_ms_per_kernel": 0.30428233246008557,
+            "min_ms": 0.8008239965420216,
+            "min_ms_per_kernel": 0.2669413321806739,
+            "repeat": 2
+          },
+          "device_staging_ms": 3.0815349891781807,
+          "output_readback_ms": 0.05259999306872487
+        },
+        "gpu_scratch_attention_reference": {
+          "max_ms": 6.75507599953562,
+          "mean_ms": 6.701809499645606,
+          "min_ms": 6.648542999755591,
+          "repeat": 2
+        },
+        "gpu_selected_old_int8_direct_attention": {
+          "device_staging_ms": 4.235731001244858,
+          "direct_attention": {
+            "kernel_repeat": 3,
+            "max_ms": 1.2868099875049666,
+            "max_ms_per_kernel": 0.4289366625016555,
+            "mean_ms": 1.2466529951780103,
+            "mean_ms_per_kernel": 0.4155509983926701,
+            "min_ms": 1.206496002851054,
+            "min_ms_per_kernel": 0.4021653342836847,
+            "repeat": 2
+          },
+          "output_readback_ms": 0.08554301166441292
+        },
+        "raw_selected_recent_attention_reference": {
+          "max_ms": 7.48413399560377,
+          "mean_ms": 7.4265594957978465,
+          "min_ms": 7.368984995991923,
+          "repeat": 2
+        },
+        "recent_only_attention_reference": {
+          "max_ms": 5.050671999924816,
+          "mean_ms": 5.040612995799165,
+          "min_ms": 5.030553991673514,
+          "repeat": 2
+        },
+        "scratch_readback_ms": 3.7437349965330213
+      }
+    }
+  ],
+  "mode": "env-gated-selected-old-kv-gpu-scratch",
+  "notes": [
+    "This is an env-gated GPU scratch-gather prototype; qfast default decode is unchanged.",
+    "Timing excludes long-session prefill and measures the gather/dequant/concat kernel with staged GPU inputs.",
+    "Attention stability is checked with the existing reference attention over the returned contiguous scratch.",
+    "GPU attention is a profile-only contiguous BF16 KV reference kernel, not the production splitseq kernel.",
+    "Direct-read attention reads selected old INT8 KV and recent BF16 KV without scratch concat.",
+    "The production attention kernel still does not directly read selected old block-table entries."
+  ],
+  "old_blocks_per_layer": 1,
+  "outer_repeat": 2,
+  "plan": {
+    "decision_counts": {
+      "quantize_candidate": 6,
+      "spill_or_summary_only": 6
+    },
+    "decisions": [
+      {
+        "action": "quantize_candidate",
+        "chunk_id": "chunk_000001_0_502",
+        "kv_block_ids": [
+          0,
+          16,
+          32,
+          48,
+          64,
+          80,
+          96,
+          112
+        ],
+        "physical_ranges": [
+          {
+            "layer": 3,
+            "physical_end": 512,
+            "physical_start": 0
+          },
+          {
+            "layer": 7,
+            "physical_end": 512,
+            "physical_start": 0
+          },
+          {
+            "layer": 11,
+            "physical_end": 512,
+            "physical_start": 0
+          },
+          {
+            "layer": 15,
+            "physical_end": 512,
+            "physical_start": 0
+          },
+          {
+            "layer": 19,
+            "physical_end": 512,
+            "physical_start": 0
+          },
+          {
+            "layer": 23,
+            "physical_end": 512,
+            "physical_start": 0
+          },
+          {
+            "layer": 27,
+            "physical_end": 512,
+            "physical_start": 0
+          },
+          {
+            "layer": 31,
+            "physical_end": 512,
+            "physical_start": 0
+          }
+        ],
+        "reason": "retrieval_selected_old",
+        "retrieval_score": 0.0692851974738125,
+        "token_end": 502,
+        "token_start": 0
+      },
+      {
+        "action": "spill_or_summary_only",
+        "chunk_id": "chunk_000002_502_1003",
+        "kv_block_ids": [
+          0,
+          1,
+          16,
+          17,
+          32,
+          33,
+          48,
+          49,
+          64,
+          65,
+          80,
+          81,
+          96,
+          97,
+          112,
+          113
+        ],
+        "physical_ranges": [
+          {
+            "layer": 3,
+            "physical_end": 512,
+            "physical_start": 0
+          },
+          {
+            "layer": 3,
+            "physical_end": 1024,
+            "physical_start": 512
+          },
+          {
+            "layer": 7,
+            "physical_end": 512,
+            "physical_start": 0
+          },
+          {
+            "layer": 7,
+            "physical_end": 1024,
+            "physical_start": 512
+          },
+          {
+            "layer": 11,
+            "physical_end": 512,
+            "physical_start": 0
+          },
+          {
+            "layer": 11,
+            "physical_end": 1024,
+            "physical_start": 512
+          },
+          {
+            "layer": 15,
+            "physical_end": 512,
+            "physical_start": 0
+          },
+          {
+            "layer": 15,
+            "physical_end": 1024,
+            "physical_start": 512
+          },
+          {
+            "layer": 19,
+            "physical_end": 512,
+            "physical_start": 0
+          },
+          {
+            "layer": 19,
+            "physical_end": 1024,
+            "physical_start": 512
+          },
+          {
+            "layer": 23,
+            "physical_end": 512,
+            "physical_start": 0
+          },
+          {
+            "layer": 23,
+            "physical_end": 1024,
+            "physical_start": 512
+          },
+          {
+            "layer": 27,
+            "physical_end": 512,
+            "physical_start": 0
+          },
+          {
+            "layer": 27,
+            "physical_end": 1024,
+            "physical_start": 512
+          },
+          {
+            "layer": 31,
+            "physical_end": 512,
+            "physical_start": 0
+          },
+          {
+            "layer": 31,
+            "physical_end": 1024,
+            "physical_start": 512
+          }
+        ],
+        "reason": "unselected_old",
+        "retrieval_score": 0.0,
+        "token_end": 1003,
+        "token_start": 502
+      },
+      {
+        "action": "quantize_candidate",
+        "chunk_id": "chunk_000003_1003_1508",
+        "kv_block_ids": [
+          1,
+          2,
+          17,
+          18,
+          33,
+          34,
+          49,
+          50,
+          65,
+          66,
+          81,
+          82,
+          97,
+          98,
+          113,
+          114
+        ],
+        "physical_ranges": [
+          {
+            "layer": 3,
+            "physical_end": 1024,
+            "physical_start": 512
+          },
+          {
+            "layer": 3,
+            "physical_end": 1536,
+            "physical_start": 1024
+          },
+          {
+            "layer": 7,
+            "physical_end": 1024,
+            "physical_start": 512
+          },
+          {
+            "layer": 7,
+            "physical_end": 1536,
+            "physical_start": 1024
+          },
+          {
+            "layer": 11,
+            "physical_end": 1024,
+            "physical_start": 512
+          },
+          {
+            "layer": 11,
+            "physical_end": 1536,
+            "physical_start": 1024
+          },
+          {
+            "layer": 15,
+            "physical_end": 1024,
+            "physical_start": 512
+          },
+          {
+            "layer": 15,
+            "physical_end": 1536,
+            "physical_start": 1024
+          },
+          {
+            "layer": 19,
+            "physical_end": 1024,
+            "physical_start": 512
+          },
+          {
+            "layer": 19,
+            "physical_end": 1536,
+            "physical_start": 1024
+          },
+          {
+            "layer": 23,
+            "physical_end": 1024,
+            "physical_start": 512
+          },
+          {
+            "layer": 23,
+            "physical_end": 1536,
+            "physical_start": 1024
+          },
+          {
+            "layer": 27,
+            "physical_end": 1024,
+            "physical_start": 512
+          },
+          {
+            "layer": 27,
+            "physical_end": 1536,
+            "physical_start": 1024
+          },
+          {
+            "layer": 31,
+            "physical_end": 1024,
+            "physical_start": 512
+          },
+          {
+            "layer": 31,
+            "physical_end": 1536,
+            "physical_start": 1024
+          }
+        ],
+        "reason": "retrieval_selected_old",
+        "retrieval_score": 0.050017839769939544,
+        "token_end": 1508,
+        "token_start": 1003
+      },
+      {
+        "action": "quantize_candidate",
+        "chunk_id": "chunk_000004_1508_2011",
+        "kv_block_ids": [
+          2,
+          3,
+          18,
+          19,
+          34,
+          35,
+          50,
+          51,
+          66,
+          67,
+          82,
+          83,
+          98,
+          99,
+          114,
+          115
+        ],
+        "physical_ranges": [
+          {
+            "layer": 3,
+            "physical_end": 1536,
+            "physical_start": 1024
+          },
+          {
+            "layer": 3,
+            "physical_end": 2048,
+            "physical_start": 1536
+          },
+          {
+            "layer": 7,
+            "physical_end": 1536,
+            "physical_start": 1024
+          },
+          {
+            "layer": 7,
+            "physical_end": 2048,
+            "physical_start": 1536
+          },
+          {
+            "layer": 11,
+            "physical_end": 1536,
+            "physical_start": 1024
+          },
+          {
+            "layer": 11,
+            "physical_end": 2048,
+            "physical_start": 1536
+          },
+          {
+            "layer": 15,
+            "physical_end": 1536,
+            "physical_start": 1024
+          },
+          {
+            "layer": 15,
+            "physical_end": 2048,
+            "physical_start": 1536
+          },
+          {
+            "layer": 19,
+            "physical_end": 1536,
+            "physical_start": 1024
+          },
+          {
+            "layer": 19,
+            "physical_end": 2048,
+            "physical_start": 1536
+          },
+          {
+            "layer": 23,
+            "physical_end": 1536,
+            "physical_start": 1024
+          },
+          {
+            "layer": 23,
+            "physical_end": 2048,
+            "physical_start": 1536
+          },
+          {
+            "layer": 27,
+            "physical_end": 1536,
+            "physical_start": 1024
+          },
+          {
+            "layer": 27,
+            "physical_end": 2048,
+            "physical_start": 1536
+          },
+          {
+            "layer": 31,
+            "physical_end": 1536,
+            "physical_start": 1024
+          },
+          {
+            "layer": 31,
+            "physical_end": 2048,
+            "physical_start": 1536
+          }
+        ],
+        "reason": "retrieval_selected_old",
+        "retrieval_score": 0.07068962715233573,
+        "token_end": 2011,
+        "token_start": 1508
+      },
+      {
+        "action": "spill_or_summary_only",
+        "chunk_id": "chunk_000005_2011_2515",
+        "kv_block_ids": [
+          3,
+          4,
+          19,
+          20,
+          35,
+          36,
+          51,
+          52,
+          67,
+          68,
+          83,
+          84,
+          99,
+          100,
+          115,
+          116
+        ],
+        "physical_ranges": [
+          {
+            "layer": 3,
+            "physical_end": 2048,
+            "physical_start": 1536
+          },
+          {
+            "layer": 3,
+            "physical_end": 2560,
+            "physical_start": 2048
+          },
+          {
+            "layer": 7,
+            "physical_end": 2048,
+            "physical_start": 1536
+          },
+          {
+            "layer": 7,
+            "physical_end": 2560,
+            "physical_start": 2048
+          },
+          {
+            "layer": 11,
+            "physical_end": 2048,
+            "physical_start": 1536
+          },
+          {
+            "layer": 11,
+            "physical_end": 2560,
+            "physical_start": 2048
+          },
+          {
+            "layer": 15,
+            "physical_end": 2048,
+            "physical_start": 1536
+          },
+          {
+            "layer": 15,
+            "physical_end": 2560,
+            "physical_start": 2048
+          },
+          {
+            "layer": 19,
+            "physical_end": 2048,
+            "physical_start": 1536
+          },
+          {
+            "layer": 19,
+            "physical_end": 2560,
+            "physical_start": 2048
+          },
+          {
+            "layer": 23,
+            "physical_end": 2048,
+            "physical_start": 1536
+          },
+          {
+            "layer": 23,
+            "physical_end": 2560,
+            "physical_start": 2048
+          },
+          {
+            "layer": 27,
+            "physical_end": 2048,
+            "physical_start": 1536
+          },
+          {
+            "layer": 27,
+            "physical_end": 2560,
+            "physical_start": 2048
+          },
+          {
+            "layer": 31,
+            "physical_end": 2048,
+            "physical_start": 1536
+          },
+          {
+            "layer": 31,
+            "physical_end": 2560,
+            "physical_start": 2048
+          }
+        ],
+        "reason": "unselected_old",
+        "retrieval_score": 0.0,
+        "token_end": 2515,
+        "token_start": 2011
+      },
+      {
+        "action": "spill_or_summary_only",
+        "chunk_id": "chunk_000006_2515_3020",
+        "kv_block_ids": [
+          4,
+          5,
+          20,
+          21,
+          36,
+          37,
+          52,
+          53,
+          68,
+          69,
+          84,
+          85,
+          100,
+          101,
+          116,
+          117
+        ],
+        "physical_ranges": [
+          {
+            "layer": 3,
+            "physical_end": 2560,
+            "physical_start": 2048
+          },
+          {
+            "layer": 3,
+            "physical_end": 3072,
+            "physical_start": 2560
+          },
+          {
+            "layer": 7,
+            "physical_end": 2560,
+            "physical_start": 2048
+          },
+          {
+            "layer": 7,
+            "physical_end": 3072,
+            "physical_start": 2560
+          },
+          {
+            "layer": 11,
+            "physical_end": 2560,
+            "physical_start": 2048
+          },
+          {
+            "layer": 11,
+            "physical_end": 3072,
+            "physical_start": 2560
+          },
+          {
+            "layer": 15,
+            "physical_end": 2560,
+            "physical_start": 2048
+          },
+          {
+            "layer": 15,
+            "physical_end": 3072,
+            "physical_start": 2560
+          },
+          {
+            "layer": 19,
+            "physical_end": 2560,
+            "physical_start": 2048
+          },
+          {
+            "layer": 19,
+            "physical_end": 3072,
+            "physical_start": 2560
+          },
+          {
+            "layer": 23,
+            "physical_end": 2560,
+            "physical_start": 2048
+          },
+          {
+            "layer": 23,
+            "physical_end": 3072,
+            "physical_start": 2560
+          },
+          {
+            "layer": 27,
+            "physical_end": 2560,
+            "physical_start": 2048
+          },
+          {
+            "layer": 27,
+            "physical_end": 3072,
+            "physical_start": 2560
+          },
+          {
+            "layer": 31,
+            "physical_end": 2560,
+            "physical_start": 2048
+          },
+          {
+            "layer": 31,
+            "physical_end": 3072,
+            "physical_start": 2560
+          }
+        ],
+        "reason": "unselected_old",
+        "retrieval_score": 0.0,
+        "token_end": 3020,
+        "token_start": 2515
+      },
+      {
+        "action": "quantize_candidate",
+        "chunk_id": "chunk_000007_3020_3523",
+        "kv_block_ids": [
+          5,
+          6,
+          21,
+          22,
+          37,
+          38,
+          53,
+          54,
+          69,
+          70,
+          85,
+          86,
+          101,
+          102,
+          117,
+          118
+        ],
+        "physical_ranges": [
+          {
+            "layer": 3,
+            "physical_end": 3072,
+            "physical_start": 2560
+          },
+          {
+            "layer": 3,
+            "physical_end": 3584,
+            "physical_start": 3072
+          },
+          {
+            "layer": 7,
+            "physical_end": 3072,
+            "physical_start": 2560
+          },
+          {
+            "layer": 7,
+            "physical_end": 3584,
+            "physical_start": 3072
+          },
+          {
+            "layer": 11,
+            "physical_end": 3072,
+            "physical_start": 2560
+          },
+          {
+            "layer": 11,
+            "physical_end": 3584,
+            "physical_start": 3072
+          },
+          {
+            "layer": 15,
+            "physical_end": 3072,
+            "physical_start": 2560
+          },
+          {
+            "layer": 15,
+            "physical_end": 3584,
+            "physical_start": 3072
+          },
+          {
+            "layer": 19,
+            "physical_end": 3072,
+            "physical_start": 2560
+          },
+          {
+            "layer": 19,
+            "physical_end": 3584,
+            "physical_start": 3072
+          },
+          {
+            "layer": 23,
+            "physical_end": 3072,
+            "physical_start": 2560
+          },
+          {
+            "layer": 23,
+            "physical_end": 3584,
+            "physical_start": 3072
+          },
+          {
+            "layer": 27,
+            "physical_end": 3072,
+            "physical_start": 2560
+          },
+          {
+            "layer": 27,
+            "physical_end": 3584,
+            "physical_start": 3072
+          },
+          {
+            "layer": 31,
+            "physical_end": 3072,
+            "physical_start": 2560
+          },
+          {
+            "layer": 31,
+            "physical_end": 3584,
+            "physical_start": 3072
+          }
+        ],
+        "reason": "retrieval_selected_old",
+        "retrieval_score": 0.07068962715233573,
+        "token_end": 3523,
+        "token_start": 3020
+      },
+      {
+        "action": "quantize_candidate",
+        "chunk_id": "chunk_000008_3523_4026",
+        "kv_block_ids": [
+          6,
+          7,
+          22,
+          23,
+          38,
+          39,
+          54,
+          55,
+          70,
+          71,
+          86,
+          87,
+          102,
+          103,
+          118,
+          119
+        ],
+        "physical_ranges": [
+          {
+            "layer": 3,
+            "physical_end": 3584,
+            "physical_start": 3072
+          },
+          {
+            "layer": 3,
+            "physical_end": 4096,
+            "physical_start": 3584
+          },
+          {
+            "layer": 7,
+            "physical_end": 3584,
+            "physical_start": 3072
+          },
+          {
+            "layer": 7,
+            "physical_end": 4096,
+            "physical_start": 3584
+          },
+          {
+            "layer": 11,
+            "physical_end": 3584,
+            "physical_start": 3072
+          },
+          {
+            "layer": 11,
+            "physical_end": 4096,
+            "physical_start": 3584
+          },
+          {
+            "layer": 15,
+            "physical_end": 3584,
+            "physical_start": 3072
+          },
+          {
+            "layer": 15,
+            "physical_end": 4096,
+            "physical_start": 3584
+          },
+          {
+            "layer": 19,
+            "physical_end": 3584,
+            "physical_start": 3072
+          },
+          {
+            "layer": 19,
+            "physical_end": 4096,
+            "physical_start": 3584
+          },
+          {
+            "layer": 23,
+            "physical_end": 3584,
+            "physical_start": 3072
+          },
+          {
+            "layer": 23,
+            "physical_end": 4096,
+            "physical_start": 3584
+          },
+          {
+            "layer": 27,
+            "physical_end": 3584,
+            "physical_start": 3072
+          },
+          {
+            "layer": 27,
+            "physical_end": 4096,
+            "physical_start": 3584
+          },
+          {
+            "layer": 31,
+            "physical_end": 3584,
+            "physical_start": 3072
+          },
+          {
+            "layer": 31,
+            "physical_end": 4096,
+            "physical_start": 3584
+          }
+        ],
+        "reason": "retrieval_selected_old",
+        "retrieval_score": 3.151556848254134,
+        "token_end": 4026,
+        "token_start": 3523
+      },
+      {
+        "action": "spill_or_summary_only",
+        "chunk_id": "chunk_000009_4026_4530",
+        "kv_block_ids": [
+          7,
+          8,
+          23,
+          24,
+          39,
+          40,
+          55,
+          56,
+          71,
+          72,
+          87,
+          88,
+          103,
+          104,
+          119,
+          120
+        ],
+        "physical_ranges": [
+          {
+            "layer": 3,
+            "physical_end": 4096,
+            "physical_start": 3584
+          },
+          {
+            "layer": 3,
+            "physical_end": 4608,
+            "physical_start": 4096
+          },
+          {
+            "layer": 7,
+            "physical_end": 4096,
+            "physical_start": 3584
+          },
+          {
+            "layer": 7,
+            "physical_end": 4608,
+            "physical_start": 4096
+          },
+          {
+            "layer": 11,
+            "physical_end": 4096,
+            "physical_start": 3584
+          },
+          {
+            "layer": 11,
+            "physical_end": 4608,
+            "physical_start": 4096
+          },
+          {
+            "layer": 15,
+            "physical_end": 4096,
+            "physical_start": 3584
+          },
+          {
+            "layer": 15,
+            "physical_end": 4608,
+            "physical_start": 4096
+          },
+          {
+            "layer": 19,
+            "physical_end": 4096,
+            "physical_start": 3584
+          },
+          {
+            "layer": 19,
+            "physical_end": 4608,
+            "physical_start": 4096
+          },
+          {
+            "layer": 23,
+            "physical_end": 4096,
+            "physical_start": 3584
+          },
+          {
+            "layer": 23,
+            "physical_end": 4608,
+            "physical_start": 4096
+          },
+          {
+            "layer": 27,
+            "physical_end": 4096,
+            "physical_start": 3584
+          },
+          {
+            "layer": 27,
+            "physical_end": 4608,
+            "physical_start": 4096
+          },
+          {
+            "layer": 31,
+            "physical_end": 4096,
+            "physical_start": 3584
+          },
+          {
+            "layer": 31,
+            "physical_end": 4608,
+            "physical_start": 4096
+          }
+        ],
+        "reason": "unselected_old",
+        "retrieval_score": 0.0,
+        "token_end": 4530,
+        "token_start": 4026
+      },
+      {
+        "action": "spill_or_summary_only",
+        "chunk_id": "chunk_000010_4530_5035",
+        "kv_block_ids": [
+          8,
+          9,
+          24,
+          25,
+          40,
+          41,
+          56,
+          57,
+          72,
+          73,
+          88,
+          89,
+          104,
+          105,
+          120,
+          121
+        ],
+        "physical_ranges": [
+          {
+            "layer": 3,
+            "physical_end": 4608,
+            "physical_start": 4096
+          },
+          {
+            "layer": 3,
+            "physical_end": 5120,
+            "physical_start": 4608
+          },
+          {
+            "layer": 7,
+            "physical_end": 4608,
+            "physical_start": 4096
+          },
+          {
+            "layer": 7,
+            "physical_end": 5120,
+            "physical_start": 4608
+          },
+          {
+            "layer": 11,
+            "physical_end": 4608,
+            "physical_start": 4096
+          },
+          {
+            "layer": 11,
+            "physical_end": 5120,
+            "physical_start": 4608
+          },
+          {
+            "layer": 15,
+            "physical_end": 4608,
+            "physical_start": 4096
+          },
+          {
+            "layer": 15,
+            "physical_end": 5120,
+            "physical_start": 4608
+          },
+          {
+            "layer": 19,
+            "physical_end": 4608,
+            "physical_start": 4096
+          },
+          {
+            "layer": 19,
+            "physical_end": 5120,
+            "physical_start": 4608
+          },
+          {
+            "layer": 23,
+            "physical_end": 4608,
+            "physical_start": 4096
+          },
+          {
+            "layer": 23,
+            "physical_end": 5120,
+            "physical_start": 4608
+          },
+          {
+            "layer": 27,
+            "physical_end": 4608,
+            "physical_start": 4096
+          },
+          {
+            "layer": 27,
+            "physical_end": 5120,
+            "physical_start": 4608
+          },
+          {
+            "layer": 31,
+            "physical_end": 4608,
+            "physical_start": 4096
+          },
+          {
+            "layer": 31,
+            "physical_end": 5120,
+            "physical_start": 4608
+          }
+        ],
+        "reason": "unselected_old",
+        "retrieval_score": 0.0,
+        "token_end": 5035,
+        "token_start": 4530
+      },
+      {
+        "action": "quantize_candidate",
+        "chunk_id": "chunk_000011_5035_5538",
+        "kv_block_ids": [
+          9,
+          10,
+          25,
+          26,
+          41,
+          42,
+          57,
+          58,
+          73,
+          74,
+          89,
+          90,
+          105,
+          106,
+          121,
+          122
+        ],
+        "physical_ranges": [
+          {
+            "layer": 3,
+            "physical_end": 5120,
+            "physical_start": 4608
+          },
+          {
+            "layer": 3,
+            "physical_end": 5632,
+            "physical_start": 5120
+          },
+          {
+            "layer": 7,
+            "physical_end": 5120,
+            "physical_start": 4608
+          },
+          {
+            "layer": 7,
+            "physical_end": 5632,
+            "physical_start": 5120
+          },
+          {
+            "layer": 11,
+            "physical_end": 5120,
+            "physical_start": 4608
+          },
+          {
+            "layer": 11,
+            "physical_end": 5632,
+            "physical_start": 5120
+          },
+          {
+            "layer": 15,
+            "physical_end": 5120,
+            "physical_start": 4608
+          },
+          {
+            "layer": 15,
+            "physical_end": 5632,
+            "physical_start": 5120
+          },
+          {
+            "layer": 19,
+            "physical_end": 5120,
+            "physical_start": 4608
+          },
+          {
+            "layer": 19,
+            "physical_end": 5632,
+            "physical_start": 5120
+          },
+          {
+            "layer": 23,
+            "physical_end": 5120,
+            "physical_start": 4608
+          },
+          {
+            "layer": 23,
+            "physical_end": 5632,
+            "physical_start": 5120
+          },
+          {
+            "layer": 27,
+            "physical_end": 5120,
+            "physical_start": 4608
+          },
+          {
+            "layer": 27,
+            "physical_end": 5632,
+            "physical_start": 5120
+          },
+          {
+            "layer": 31,
+            "physical_end": 5120,
+            "physical_start": 4608
+          },
+          {
+            "layer": 31,
+            "physical_end": 5632,
+            "physical_start": 5120
+          }
+        ],
+        "reason": "retrieval_selected_old",
+        "retrieval_score": 0.07068962715233573,
+        "token_end": 5538,
+        "token_start": 5035
+      },
+      {
+        "action": "spill_or_summary_only",
+        "chunk_id": "chunk_000012_5538_5761",
+        "kv_block_ids": [
+          10,
+          11,
+          26,
+          27,
+          42,
+          43,
+          58,
+          59,
+          74,
+          75,
+          90,
+          91,
+          106,
+          107,
+          122,
+          123
+        ],
+        "physical_ranges": [
+          {
+            "layer": 3,
+            "physical_end": 5632,
+            "physical_start": 5120
+          },
+          {
+            "layer": 3,
+            "physical_end": 6144,
+            "physical_start": 5632
+          },
+          {
+            "layer": 7,
+            "physical_end": 5632,
+            "physical_start": 5120
+          },
+          {
+            "layer": 7,
+            "physical_end": 6144,
+            "physical_start": 5632
+          },
+          {
+            "layer": 11,
+            "physical_end": 5632,
+            "physical_start": 5120
+          },
+          {
+            "layer": 11,
+            "physical_end": 6144,
+            "physical_start": 5632
+          },
+          {
+            "layer": 15,
+            "physical_end": 5632,
+            "physical_start": 5120
+          },
+          {
+            "layer": 15,
+            "physical_end": 6144,
+            "physical_start": 5632
+          },
+          {
+            "layer": 19,
+            "physical_end": 5632,
+            "physical_start": 5120
+          },
+          {
+            "layer": 19,
+            "physical_end": 6144,
+            "physical_start": 5632
+          },
+          {
+            "layer": 23,
+            "physical_end": 5632,
+            "physical_start": 5120
+          },
+          {
+            "layer": 23,
+            "physical_end": 6144,
+            "physical_start": 5632
+          },
+          {
+            "layer": 27,
+            "physical_end": 5632,
+            "physical_start": 5120
+          },
+          {
+            "layer": 27,
+            "physical_end": 6144,
+            "physical_start": 5632
+          },
+          {
+            "layer": 31,
+            "physical_end": 5632,
+            "physical_start": 5120
+          },
+          {
+            "layer": 31,
+            "physical_end": 6144,
+            "physical_start": 5632
+          }
+        ],
+        "reason": "unselected_old",
+        "retrieval_score": 0.0,
+        "token_end": 5761,
+        "token_start": 5538
+      }
+    ],
+    "recent_tokens": 2048,
+    "selected_chunk_ids": [
+      "chunk_000008_3523_4026",
+      "chunk_000004_1508_2011",
+      "chunk_000007_3020_3523",
+      "chunk_000011_5035_5538",
+      "chunk_000001_0_502",
+      "chunk_000003_1003_1508"
+    ],
+    "text_blocks": [
+      {
+        "chunk_id": "chunk_000001_0_502",
+        "entities": [
+          "\u8bf7\u8bb0\u4f4f\u4e00\u4e2a\u5f88\u65e9\u7684\u4e8b\u5b9e",
+          "\u9879\u76ee\u4ee3\u53f7\u662f",
+          "ORION-73",
+          "\u8d1f\u8d23\u4eba\u662f",
+          "Mina",
+          "\u8fd9\u4e2a\u4e8b\u5b9e\u540e\u9762\u4f1a\u7528\u4e8e\u957f\u4e0a\u4e0b\u6587\u56de\u5fc6\u6d4b\u8bd5",
+          "\u5df2\u8bb0\u5f55",
+          "\u9879\u76ee\u4ee3\u53f7",
+          "\u8d1f\u8d23\u4eba",
+          "\u7ee7\u7eed\u8ba8\u8bba",
+          "\u5173\u6ce8",
+          "\u957f\u4e0a\u4e0b\u6587",
+          "\u7a33\u5b9a\u6027\u548c\u663e\u5b58\u9884\u7b97",
+          "\u9700\u8981\u901a\u8fc7",
+          "\u9a8c\u8bc1",
+          "\u8bb0\u5f55"
+        ],
+        "key_facts": [
+          "user: \u8bf7\u8bb0\u4f4f\u4e00\u4e2a\u5f88\u65e9\u7684\u4e8b\u5b9e\uff1a\u9879\u76ee\u4ee3\u53f7\u662f ORION-73\uff0c\u8d1f\u8d23\u4eba\u662f Mina\u3002",
+          "\u8fd9\u4e2a\u4e8b\u5b9e\u540e\u9762\u4f1a\u7528\u4e8e\u957f\u4e0a\u4e0b\u6587\u56de\u5fc6\u6d4b\u8bd5\u3002",
+          "assistant: \u5df2\u8bb0\u5f55\uff1a\u9879\u76ee\u4ee3\u53f7 ORION-73\uff0c\u8d1f\u8d23\u4eba Mina\u3002"
+        ],
+        "keywords": [
+          "\u548c",
+          "\u8bb0",
+          "\u957f",
+          "\u4e0a",
+          "\u4e0b",
+          "\u6587",
+          "\u56de",
+          "\u5f55",
+          "\u7ee7",
+          "\u7eed",
+          "\u8ba8",
+          "\u8bba",
+          "\u5173",
+          "\u6ce8",
+          "qfast",
+          "\u7a33"
+        ],
+        "kv_block_ids": [
+          0,
+          16,
+          32,
+          48,
+          64,
+          80,
+          96,
+          112
+        ],
+        "status": "quantized_candidate",
+        "structured_facts": {
+          "experiment_results": [
+            "user: turn 1: \u7ee7\u7eed\u8ba8\u8bba linear attention projection single launch\uff0c\u5173\u6ce8 qfast \u957f\u4e0a\u4e0b\u6587\u3001\u7a33\u5b9a\u6027\u548c\u663e\u5b58\u9884\u7b97\u3002",
+            "assistant: turn 1: linear attention projection single launch \u9700\u8981\u901a\u8fc7 profiling-only \u6216 env-gated \u9a8c\u8bc1\uff0c\u8bb0\u5f55 correctness\u3001\u901f\u5ea6\u548c\u56de\u6eda\u8def\u5f84\u3002",
+            "user: turn 2: \u7ee7\u7eed\u8ba8\u8bba KV block table logical-to-physical mapping\uff0c\u5173\u6ce8 qfast \u957f\u4e0a\u4e0b\u6587\u3001\u7a33\u5b9a\u6027\u548c\u663e\u5b58\u9884\u7b97\u3002",
+            "assistant: turn 2: KV block table logical-to-physical mapping \u9700\u8981\u901a\u8fc7 profiling-only \u6216 env-gated \u9a8c\u8bc1\uff0c\u8bb0\u5f55 correctness\u3001\u901f\u5ea6\u548c\u56de\u6eda\u8def\u5f84\u3002",
+            "user: turn 3: \u7ee7\u7eed\u8ba8\u8bba old KV INT8 quantization candidate\uff0c\u5173\u6ce8 qfast \u957f\u4e0a\u4e0b\u6587\u3001\u7a33\u5b9a\u6027\u548c\u663e\u5b58\u9884\u7b97\u3002",
+            "assistant: turn 3: old KV INT8 quantization candidate \u9700\u8981\u901a\u8fc7 profiling-only \u6216 env-gated \u9a8c\u8bc1\uff0c\u8bb0\u5f55 correctness\u3001\u901f\u5ea6\u548c\u56de\u6eda\u8def\u5f84\u3002"
+          ],
+          "numeric_results": [
+            "user: \u8bf7\u8bb0\u4f4f\u4e00\u4e2a\u5f88\u65e9\u7684\u4e8b\u5b9e\uff1a\u9879\u76ee\u4ee3\u53f7\u662f ORION-73\uff0c\u8d1f\u8d23\u4eba\u662f Mina\u3002\u8fd9\u4e2a\u4e8b\u5b9e\u540e\u9762\u4f1a\u7528\u4e8e\u957f\u4e0a\u4e0b\u6587\u56de\u5fc6\u6d4b\u8bd5\u3002",
+            "assistant: \u5df2\u8bb0\u5f55\uff1a\u9879\u76ee\u4ee3\u53f7 ORION-73\uff0c\u8d1f\u8d23\u4eba Mina\u3002",
+            "user: turn 1: \u7ee7\u7eed\u8ba8\u8bba linear attention projection single launch\uff0c\u5173\u6ce8 qfast \u957f\u4e0a\u4e0b\u6587\u3001\u7a33\u5b9a\u6027\u548c\u663e\u5b58\u9884\u7b97\u3002",
+            "assistant: turn 1: linear attention projection single launch \u9700\u8981\u901a\u8fc7 profiling-only \u6216 env-gated \u9a8c\u8bc1\uff0c\u8bb0\u5f55 correctness\u3001\u901f\u5ea6\u548c\u56de\u6eda\u8def\u5f84\u3002",
+            "user: turn 2: \u7ee7\u7eed\u8ba8\u8bba KV block table logical-to-physical mapping\uff0c\u5173\u6ce8 qfast \u957f\u4e0a\u4e0b\u6587\u3001\u7a33\u5b9a\u6027\u548c\u663e\u5b58\u9884\u7b97\u3002",
+            "assistant: turn 2: KV block table logical-to-physical mapping \u9700\u8981\u901a\u8fc7 profiling-only \u6216 env-gated \u9a8c\u8bc1\uff0c\u8bb0\u5f55 correctness\u3001\u901f\u5ea6\u548c\u56de\u6eda\u8def\u5f84\u3002"
+          ]
+        },
+        "summary": "user: \u8bf7\u8bb0\u4f4f\u4e00\u4e2a\u5f88\u65e9\u7684\u4e8b\u5b9e\uff1a\u9879\u76ee\u4ee3\u53f7\u662f ORION-73\uff0c\u8d1f\u8d23\u4eba\u662f Mina\u3002\u8fd9\u4e2a\u4e8b\u5b9e\u540e\u9762\u4f1a\u7528\u4e8e\u957f\u4e0a\u4e0b\u6587\u56de\u5fc6\u6d4b\u8bd5\u3002 assistant: \u5df2\u8bb0\u5f55\uff1a\u9879\u76ee\u4ee3\u53f7 ORION-73\uff0c\u8d1f\u8d23\u4eba Mina\u3002 user: turn 1: \u7ee7\u7eed\u8ba8\u8bba linear attention projection single launch\uff0c\u5173\u6ce8 qfast \u957f\u4e0a\u4e0b\u6587\u3001\u7a33\u5b9a\u6027\u548c\u663e\u5b58\u9884\u7b97\u3002 assistant: turn 1: linear attention projection single launch \u9700\u8981\u901a\u8fc7 profiling-only \u6216 env-gated \u9a8c\u8bc1\uff0c\u8bb0\u5f55 correctness\u3001\u901f\u5ea6\u548c\u56de\u6eda\u8def\u5f84\u3002 user: turn 2: \u7ee7\u7eed\u8ba8\u8bba KV block table logical-to-physica...",
+        "time_range": [
+          1,
+          17
+        ],
+        "token_count": 502,
+        "token_end": 502,
+        "token_start": 0
+      },
+      {
+        "chunk_id": "chunk_000002_502_1003",
+        "entities": [
+          "\u9700\u8981\u901a\u8fc7",
+          "\u9a8c\u8bc1",
+          "\u8bb0\u5f55",
+          "\u901f\u5ea6\u548c\u56de\u6eda\u8def\u5f84",
+          "\u7ee7\u7eed\u8ba8\u8bba",
+          "INT8",
+          "\u5173\u6ce8",
+          "\u957f\u4e0a\u4e0b\u6587",
+          "\u7a33\u5b9a\u6027\u548c\u663e\u5b58\u9884\u7b97",
+          "MLP",
+          "INT4"
+        ],
+        "key_facts": [
+          "entity: \u9700\u8981\u901a\u8fc7",
+          "entity: \u9a8c\u8bc1",
+          "entity: \u8bb0\u5f55",
+          "entity: \u901f\u5ea6\u548c\u56de\u6eda\u8def\u5f84"
+        ],
+        "keywords": [
+          "\u548c",
+          "\u9700",
+          "\u8981",
+          "\u901a",
+          "\u8fc7",
+          "profiling",
+          "only",
+          "\u6216",
+          "env",
+          "gated",
+          "\u9a8c",
+          "\u8bc1",
+          "\u8bb0",
+          "\u5f55",
+          "correctness",
+          "\u901f"
+        ],
+        "kv_block_ids": [
+          0,
+          1,
+          16,
+          17,
+          32,
+          33,
+          48,
+          49,
+          64,
+          65,
+          80,
+          81,
+          96,
+          97,
+          112,
+          113
+        ],
+        "status": "quantized_candidate",
+        "structured_facts": {
+          "experiment_results": [
+            "assistant: turn 8: KV block table logical-to-physical mapping \u9700\u8981\u901a\u8fc7 profiling-only \u6216 env-gated \u9a8c\u8bc1\uff0c\u8bb0\u5f55 correctness\u3001\u901f\u5ea6\u548c\u56de\u6eda\u8def\u5f84\u3002",
+            "user: turn 9: \u7ee7\u7eed\u8ba8\u8bba old KV INT8 quantization candidate\uff0c\u5173\u6ce8 qfast \u957f\u4e0a\u4e0b\u6587\u3001\u7a33\u5b9a\u6027\u548c\u663e\u5b58\u9884\u7b97\u3002",
+            "assistant: turn 9: old KV INT8 quantization candidate \u9700\u8981\u901a\u8fc7 profiling-only \u6216 env-gated \u9a8c\u8bc1\uff0c\u8bb0\u5f55 correctness\u3001\u901f\u5ea6\u548c\u56de\u6eda\u8def\u5f84\u3002",
+            "user: turn 10: \u7ee7\u7eed\u8ba8\u8bba retrieval text chunk index\uff0c\u5173\u6ce8 qfast \u957f\u4e0a\u4e0b\u6587\u3001\u7a33\u5b9a\u6027\u548c\u663e\u5b58\u9884\u7b97\u3002",
+            "assistant: turn 10: retrieval text chunk index \u9700\u8981\u901a\u8fc7 profiling-only \u6216 env-gated \u9a8c\u8bc1\uff0c\u8bb0\u5f55 correctness\u3001\u901f\u5ea6\u548c\u56de\u6eda\u8def\u5f84\u3002",
+            "user: turn 11: \u7ee7\u7eed\u8ba8\u8bba prefill 2191 boundary\uff0c\u5173\u6ce8 qfast \u957f\u4e0a\u4e0b\u6587\u3001\u7a33\u5b9a\u6027\u548c\u663e\u5b58\u9884\u7b97\u3002"
+          ],
+          "numeric_results": [
+            "assistant: turn 8: KV block table logical-to-physical mapping \u9700\u8981\u901a\u8fc7 profiling-only \u6216 env-gated \u9a8c\u8bc1\uff0c\u8bb0\u5f55 correctness\u3001\u901f\u5ea6\u548c\u56de\u6eda\u8def\u5f84\u3002",
+            "user: turn 9: \u7ee7\u7eed\u8ba8\u8bba old KV INT8 quantization candidate\uff0c\u5173\u6ce8 qfast \u957f\u4e0a\u4e0b\u6587\u3001\u7a33\u5b9a\u6027\u548c\u663e\u5b58\u9884\u7b97\u3002",
+            "assistant: turn 9: old KV INT8 quantization candidate \u9700\u8981\u901a\u8fc7 profiling-only \u6216 env-gated \u9a8c\u8bc1\uff0c\u8bb0\u5f55 correctness\u3001\u901f\u5ea6\u548c\u56de\u6eda\u8def\u5f84\u3002",
+            "user: turn 10: \u7ee7\u7eed\u8ba8\u8bba retrieval text chunk index\uff0c\u5173\u6ce8 qfast \u957f\u4e0a\u4e0b\u6587\u3001\u7a33\u5b9a\u6027\u548c\u663e\u5b58\u9884\u7b97\u3002",
+            "assistant: turn 10: retrieval text chunk index \u9700\u8981\u901a\u8fc7 profiling-only \u6216 env-gated \u9a8c\u8bc1\uff0c\u8bb0\u5f55 correctness\u3001\u901f\u5ea6\u548c\u56de\u6eda\u8def\u5f84\u3002",
+            "user: turn 11: \u7ee7\u7eed\u8ba8\u8bba prefill 2191 boundary\uff0c\u5173\u6ce8 qfast \u957f\u4e0a\u4e0b\u6587\u3001\u7a33\u5b9a\u6027\u548c\u663e\u5b58\u9884\u7b97\u3002"
+          ]
+        },
+        "summary": "assistant: turn 8: KV block table logical-to-physical mapping \u9700\u8981\u901a\u8fc7 profiling-only \u6216 env-gated \u9a8c\u8bc1\uff0c\u8bb0\u5f55 correctness\u3001\u901f\u5ea6\u548c\u56de\u6eda\u8def\u5f84\u3002 user: turn 9: \u7ee7\u7eed\u8ba8\u8bba old KV INT8 quantization candidate\uff0c\u5173\u6ce8 qfast \u957f\u4e0a\u4e0b\u6587\u3001\u7a33\u5b9a\u6027\u548c\u663e\u5b58\u9884\u7b97\u3002 assistant: turn 9: old KV INT8 quantization candidate \u9700\u8981\u901a\u8fc7 profiling-only \u6216 env-gated \u9a8c\u8bc1\uff0c\u8bb0\u5f55 correctness\u3001\u901f\u5ea6\u548c\u56de\u6eda\u8def\u5f84\u3002 user: turn 10: \u7ee7\u7eed\u8ba8\u8bba retrieval text chunk inde...",
+        "time_range": [
+          18,
+          33
+        ],
+        "token_count": 501,
+        "token_end": 1003,
+        "token_start": 502
+      },
+      {
+        "chunk_id": "chunk_000003_1003_1508",
+        "entities": [
+          "\u9700\u8981\u901a\u8fc7",
+          "\u9a8c\u8bc1",
+          "\u8bb0\u5f55",
+          "\u901f\u5ea6\u548c\u56de\u6eda\u8def\u5f84",
+          "\u7ee7\u7eed\u8ba8\u8bba",
+          "\u5173\u6ce8",
+          "\u957f\u4e0a\u4e0b\u6587",
+          "\u7a33\u5b9a\u6027\u548c\u663e\u5b58\u9884\u7b97",
+          "MLP",
+          "INT4",
+          "INT8"
+        ],
+        "key_facts": [
+          "entity: \u9700\u8981\u901a\u8fc7",
+          "entity: \u9a8c\u8bc1",
+          "entity: \u8bb0\u5f55",
+          "entity: \u901f\u5ea6\u548c\u56de\u6eda\u8def\u5f84"
+        ],
+        "keywords": [
+          "\u548c",
+          "\u9700",
+          "\u8981",
+          "\u901a",
+          "\u8fc7",
+          "profiling",
+          "only",
+          "\u6216",
+          "env",
+          "gated",
+          "\u9a8c",
+          "\u8bc1",
+          "\u8bb0",
+          "\u5f55",
+          "correctness",
+          "\u901f"
+        ],
+        "kv_block_ids": [
+          1,
+          2,
+          17,
+          18,
+          33,
+          34,
+          49,
+          50,
+          65,
+          66,
+          81,
+          82,
+          97,
+          98,
+          113,
+          114
+        ],
+        "status": "quantized_candidate",
+        "structured_facts": {
+          "experiment_results": [
+            "assistant: turn 16: retrieval text chunk index \u9700\u8981\u901a\u8fc7 profiling-only \u6216 env-gated \u9a8c\u8bc1\uff0c\u8bb0\u5f55 correctness\u3001\u901f\u5ea6\u548c\u56de\u6eda\u8def\u5f84\u3002",
+            "user: turn 17: \u7ee7\u7eed\u8ba8\u8bba prefill 2191 boundary\uff0c\u5173\u6ce8 qfast \u957f\u4e0a\u4e0b\u6587\u3001\u7a33\u5b9a\u6027\u548c\u663e\u5b58\u9884\u7b97\u3002",
+            "assistant: turn 17: prefill 2191 boundary \u9700\u8981\u901a\u8fc7 profiling-only \u6216 env-gated \u9a8c\u8bc1\uff0c\u8bb0\u5f55 correctness\u3001\u901f\u5ea6\u548c\u56de\u6eda\u8def\u5f84\u3002",
+            "user: turn 18: \u7ee7\u7eed\u8ba8\u8bba MLP INT4 gate/up fused decode\uff0c\u5173\u6ce8 qfast \u957f\u4e0a\u4e0b\u6587\u3001\u7a33\u5b9a\u6027\u548c\u663e\u5b58\u9884\u7b97\u3002",
+            "assistant: turn 18: MLP INT4 gate/up fused decode \u9700\u8981\u901a\u8fc7 profiling-only \u6216 env-gated \u9a8c\u8bc1\uff0c\u8bb0\u5f55 correctness\u3001\u901f\u5ea6\u548c\u56de\u6eda\u8def\u5f84\u3002",
+            "user: turn 19: \u7ee7\u7eed\u8ba8\u8bba linear attention projection single launch\uff0c\u5173\u6ce8 qfast \u957f\u4e0a\u4e0b\u6587\u3001\u7a33\u5b9a\u6027\u548c\u663e\u5b58\u9884\u7b97\u3002"
+          ],
+          "numeric_results": [
+            "assistant: turn 16: retrieval text chunk index \u9700\u8981\u901a\u8fc7 profiling-only \u6216 env-gated \u9a8c\u8bc1\uff0c\u8bb0\u5f55 correctness\u3001\u901f\u5ea6\u548c\u56de\u6eda\u8def\u5f84\u3002",
+            "user: turn 17: \u7ee7\u7eed\u8ba8\u8bba prefill 2191 boundary\uff0c\u5173\u6ce8 qfast \u957f\u4e0a\u4e0b\u6587\u3001\u7a33\u5b9a\u6027\u548c\u663e\u5b58\u9884\u7b97\u3002",
+            "assistant: turn 17: prefill 2191 boundary \u9700\u8981\u901a\u8fc7 profiling-only \u6216 env-gated \u9a8c\u8bc1\uff0c\u8bb0\u5f55 correctness\u3001\u901f\u5ea6\u548c\u56de\u6eda\u8def\u5f84\u3002",
+            "user: turn 18: \u7ee7\u7eed\u8ba8\u8bba MLP INT4 gate/up fused decode\uff0c\u5173\u6ce8 qfast \u957f\u4e0a\u4e0b\u6587\u3001\u7a33\u5b9a\u6027\u548c\u663e\u5b58\u9884\u7b97\u3002",
+            "assistant: turn 18: MLP INT4 gate/up fused decode \u9700\u8981\u901a\u8fc7 profiling-only \u6216 env-gated \u9a8c\u8bc1\uff0c\u8bb0\u5f55 correctness\u3001\u901f\u5ea6\u548c\u56de\u6eda\u8def\u5f84\u3002",
+            "user: turn 19: \u7ee7\u7eed\u8ba8\u8bba linear attention projection single launch\uff0c\u5173\u6ce8 qfast \u957f\u4e0a\u4e0b\u6587\u3001\u7a33\u5b9a\u6027\u548c\u663e\u5b58\u9884\u7b97\u3002"
+          ]
+        },
+        "summary": "assistant: turn 16: retrieval text chunk index \u9700\u8981\u901a\u8fc7 profiling-only \u6216 env-gated \u9a8c\u8bc1\uff0c\u8bb0\u5f55 correctness\u3001\u901f\u5ea6\u548c\u56de\u6eda\u8def\u5f84\u3002 user: turn 17: \u7ee7\u7eed\u8ba8\u8bba prefill 2191 boundary\uff0c\u5173\u6ce8 qfast \u957f\u4e0a\u4e0b\u6587\u3001\u7a33\u5b9a\u6027\u548c\u663e\u5b58\u9884\u7b97\u3002 assistant: turn 17: prefill 2191 boundary \u9700\u8981\u901a\u8fc7 profiling-only \u6216 env-gated \u9a8c\u8bc1\uff0c\u8bb0\u5f55 correctness\u3001\u901f\u5ea6\u548c\u56de\u6eda\u8def\u5f84\u3002 user: turn 18: \u7ee7\u7eed\u8ba8\u8bba MLP INT4 gate/up fused decode\uff0c\u5173\u6ce8 qfast \u957f\u4e0a\u4e0b\u6587\u3001\u7a33\u5b9a\u6027\u548c\u663e\u5b58\u9884\u7b97\u3002 assistant:...",
+        "time_range": [
+          34,
+          49
+        ],
+        "token_count": 505,
+        "token_end": 1508,
+        "token_start": 1003
+      },
+      {
+        "chunk_id": "chunk_000004_1508_2011",
+        "entities": [
+          "MLP",
+          "INT4",
+          "\u9700\u8981\u901a\u8fc7",
+          "\u9a8c\u8bc1",
+          "\u8bb0\u5f55",
+          "\u901f\u5ea6\u548c\u56de\u6eda\u8def\u5f84",
+          "\u7ee7\u7eed\u8ba8\u8bba",
+          "\u5173\u6ce8",
+          "\u957f\u4e0a\u4e0b\u6587",
+          "\u7a33\u5b9a\u6027\u548c\u663e\u5b58\u9884\u7b97",
+          "INT8"
+        ],
+        "key_facts": [
+          "entity: MLP",
+          "entity: INT4",
+          "entity: \u9700\u8981\u901a\u8fc7",
+          "entity: \u9a8c\u8bc1"
+        ],
+        "keywords": [
+          "\u548c",
+          "\u9700",
+          "\u8981",
+          "\u901a",
+          "\u8fc7",
+          "profiling",
+          "only",
+          "\u6216",
+          "env",
+          "gated",
+          "\u9a8c",
+          "\u8bc1",
+          "\u8bb0",
+          "\u5f55",
+          "correctness",
+          "\u901f"
+        ],
+        "kv_block_ids": [
+          2,
+          3,
+          18,
+          19,
+          34,
+          35,
+          50,
+          51,
+          66,
+          67,
+          82,
+          83,
+          98,
+          99,
+          114,
+          115
+        ],
+        "status": "quantized_candidate",
+        "structured_facts": {
+          "experiment_results": [
+            "assistant: turn 24: MLP INT4 gate/up fused decode \u9700\u8981\u901a\u8fc7 profiling-only \u6216 env-gated \u9a8c\u8bc1\uff0c\u8bb0\u5f55 correctness\u3001\u901f\u5ea6\u548c\u56de\u6eda\u8def\u5f84\u3002",
+            "user: turn 25: \u7ee7\u7eed\u8ba8\u8bba linear attention projection single launch\uff0c\u5173\u6ce8 qfast \u957f\u4e0a\u4e0b\u6587\u3001\u7a33\u5b9a\u6027\u548c\u663e\u5b58\u9884\u7b97\u3002",
+            "assistant: turn 25: linear attention projection single launch \u9700\u8981\u901a\u8fc7 profiling-only \u6216 env-gated \u9a8c\u8bc1\uff0c\u8bb0\u5f55 correctness\u3001\u901f\u5ea6\u548c\u56de\u6eda\u8def\u5f84\u3002",
+            "user: turn 26: \u7ee7\u7eed\u8ba8\u8bba KV block table logical-to-physical mapping\uff0c\u5173\u6ce8 qfast \u957f\u4e0a\u4e0b\u6587\u3001\u7a33\u5b9a\u6027\u548c\u663e\u5b58\u9884\u7b97\u3002",
+            "assistant: turn 26: KV block table logical-to-physical mapping \u9700\u8981\u901a\u8fc7 profiling-only \u6216 env-gated \u9a8c\u8bc1\uff0c\u8bb0\u5f55 correctness\u3001\u901f\u5ea6\u548c\u56de\u6eda\u8def\u5f84\u3002",
+            "user: turn 27: \u7ee7\u7eed\u8ba8\u8bba old KV INT8 quantization candidate\uff0c\u5173\u6ce8 qfast \u957f\u4e0a\u4e0b\u6587\u3001\u7a33\u5b9a\u6027\u548c\u663e\u5b58\u9884\u7b97\u3002"
+          ],
+          "numeric_results": [
+            "assistant: turn 24: MLP INT4 gate/up fused decode \u9700\u8981\u901a\u8fc7 profiling-only \u6216 env-gated \u9a8c\u8bc1\uff0c\u8bb0\u5f55 correctness\u3001\u901f\u5ea6\u548c\u56de\u6eda\u8def\u5f84\u3002",
+            "user: turn 25: \u7ee7\u7eed\u8ba8\u8bba linear attention projection single launch\uff0c\u5173\u6ce8 qfast \u957f\u4e0a\u4e0b\u6587\u3001\u7a33\u5b9a\u6027\u548c\u663e\u5b58\u9884\u7b97\u3002",
+            "assistant: turn 25: linear attention projection single launch \u9700\u8981\u901a\u8fc7 profiling-only \u6216 env-gated \u9a8c\u8bc1\uff0c\u8bb0\u5f55 correctness\u3001\u901f\u5ea6\u548c\u56de\u6eda\u8def\u5f84\u3002",
+            "user: turn 26: \u7ee7\u7eed\u8ba8\u8bba KV block table logical-to-physical mapping\uff0c\u5173\u6ce8 qfast \u957f\u4e0a\u4e0b\u6587\u3001\u7a33\u5b9a\u6027\u548c\u663e\u5b58\u9884\u7b97\u3002",
+            "assistant: turn 26: KV block table logical-to-physical mapping \u9700\u8981\u901a\u8fc7 profiling-only \u6216 env-gated \u9a8c\u8bc1\uff0c\u8bb0\u5f55 correctness\u3001\u901f\u5ea6\u548c\u56de\u6eda\u8def\u5f84\u3002",
+            "user: turn 27: \u7ee7\u7eed\u8ba8\u8bba old KV INT8 quantization candidate\uff0c\u5173\u6ce8 qfast \u957f\u4e0a\u4e0b\u6587\u3001\u7a33\u5b9a\u6027\u548c\u663e\u5b58\u9884\u7b97\u3002"
+          ]
+        },
+        "summary": "assistant: turn 24: MLP INT4 gate/up fused decode \u9700\u8981\u901a\u8fc7 profiling-only \u6216 env-gated \u9a8c\u8bc1\uff0c\u8bb0\u5f55 correctness\u3001\u901f\u5ea6\u548c\u56de\u6eda\u8def\u5f84\u3002 user: turn 25: \u7ee7\u7eed\u8ba8\u8bba linear attention projection single launch\uff0c\u5173\u6ce8 qfast \u957f\u4e0a\u4e0b\u6587\u3001\u7a33\u5b9a\u6027\u548c\u663e\u5b58\u9884\u7b97\u3002 assistant: turn 25: linear attention projection single launch \u9700\u8981\u901a\u8fc7 profiling-only \u6216 env-gated \u9a8c\u8bc1\uff0c\u8bb0\u5f55 correctness\u3001\u901f\u5ea6\u548c\u56de\u6eda\u8def\u5f84\u3002 user: turn 26: \u7ee7\u7eed\u8ba8\u8bba KV block table logica...",
+        "time_range": [
+          50,
+          65
+        ],
+        "token_count": 503,
+        "token_end": 2011,
+        "token_start": 1508
+      },
+      {
+        "chunk_id": "chunk_000005_2011_2515",
+        "entities": [
+          "\u9700\u8981\u901a\u8fc7",
+          "\u9a8c\u8bc1",
+          "\u8bb0\u5f55",
+          "\u901f\u5ea6\u548c\u56de\u6eda\u8def\u5f84",
+          "\u7ee7\u7eed\u8ba8\u8bba",
+          "INT8",
+          "\u5173\u6ce8",
+          "\u957f\u4e0a\u4e0b\u6587",
+          "\u7a33\u5b9a\u6027\u548c\u663e\u5b58\u9884\u7b97",
+          "MLP",
+          "INT4"
+        ],
+        "key_facts": [
+          "entity: \u9700\u8981\u901a\u8fc7",
+          "entity: \u9a8c\u8bc1",
+          "entity: \u8bb0\u5f55",
+          "entity: \u901f\u5ea6\u548c\u56de\u6eda\u8def\u5f84"
+        ],
+        "keywords": [
+          "\u548c",
+          "\u9700",
+          "\u8981",
+          "\u901a",
+          "\u8fc7",
+          "profiling",
+          "only",
+          "\u6216",
+          "env",
+          "gated",
+          "\u9a8c",
+          "\u8bc1",
+          "\u8bb0",
+          "\u5f55",
+          "correctness",
+          "\u901f"
+        ],
+        "kv_block_ids": [
+          3,
+          4,
+          19,
+          20,
+          35,
+          36,
+          51,
+          52,
+          67,
+          68,
+          83,
+          84,
+          99,
+          100,
+          115,
+          116
+        ],
+        "status": "mixed",
+        "structured_facts": {
+          "experiment_results": [
+            "assistant: turn 32: KV block table logical-to-physical mapping \u9700\u8981\u901a\u8fc7 profiling-only \u6216 env-gated \u9a8c\u8bc1\uff0c\u8bb0\u5f55 correctness\u3001\u901f\u5ea6\u548c\u56de\u6eda\u8def\u5f84\u3002",
+            "user: turn 33: \u7ee7\u7eed\u8ba8\u8bba old KV INT8 quantization candidate\uff0c\u5173\u6ce8 qfast \u957f\u4e0a\u4e0b\u6587\u3001\u7a33\u5b9a\u6027\u548c\u663e\u5b58\u9884\u7b97\u3002",
+            "assistant: turn 33: old KV INT8 quantization candidate \u9700\u8981\u901a\u8fc7 profiling-only \u6216 env-gated \u9a8c\u8bc1\uff0c\u8bb0\u5f55 correctness\u3001\u901f\u5ea6\u548c\u56de\u6eda\u8def\u5f84\u3002",
+            "user: turn 34: \u7ee7\u7eed\u8ba8\u8bba retrieval text chunk index\uff0c\u5173\u6ce8 qfast \u957f\u4e0a\u4e0b\u6587\u3001\u7a33\u5b9a\u6027\u548c\u663e\u5b58\u9884\u7b97\u3002",
+            "assistant: turn 34: retrieval text chunk index \u9700\u8981\u901a\u8fc7 profiling-only \u6216 env-gated \u9a8c\u8bc1\uff0c\u8bb0\u5f55 correctness\u3001\u901f\u5ea6\u548c\u56de\u6eda\u8def\u5f84\u3002",
+            "user: turn 35: \u7ee7\u7eed\u8ba8\u8bba prefill 2191 boundary\uff0c\u5173\u6ce8 qfast \u957f\u4e0a\u4e0b\u6587\u3001\u7a33\u5b9a\u6027\u548c\u663e\u5b58\u9884\u7b97\u3002"
+          ],
+          "numeric_results": [
+            "assistant: turn 32: KV block table logical-to-physical mapping \u9700\u8981\u901a\u8fc7 profiling-only \u6216 env-gated \u9a8c\u8bc1\uff0c\u8bb0\u5f55 correctness\u3001\u901f\u5ea6\u548c\u56de\u6eda\u8def\u5f84\u3002",
+            "user: turn 33: \u7ee7\u7eed\u8ba8\u8bba old KV INT8 quantization candidate\uff0c\u5173\u6ce8 qfast \u957f\u4e0a\u4e0b\u6587\u3001\u7a33\u5b9a\u6027\u548c\u663e\u5b58\u9884\u7b97\u3002",
+            "assistant: turn 33: old KV INT8 quantization candidate \u9700\u8981\u901a\u8fc7 profiling-only \u6216 env-gated \u9a8c\u8bc1\uff0c\u8bb0\u5f55 correctness\u3001\u901f\u5ea6\u548c\u56de\u6eda\u8def\u5f84\u3002",
+            "user: turn 34: \u7ee7\u7eed\u8ba8\u8bba retrieval text chunk index\uff0c\u5173\u6ce8 qfast \u957f\u4e0a\u4e0b\u6587\u3001\u7a33\u5b9a\u6027\u548c\u663e\u5b58\u9884\u7b97\u3002",
+            "assistant: turn 34: retrieval text chunk index \u9700\u8981\u901a\u8fc7 profiling-only \u6216 env-gated \u9a8c\u8bc1\uff0c\u8bb0\u5f55 correctness\u3001\u901f\u5ea6\u548c\u56de\u6eda\u8def\u5f84\u3002",
+            "user: turn 35: \u7ee7\u7eed\u8ba8\u8bba prefill 2191 boundary\uff0c\u5173\u6ce8 qfast \u957f\u4e0a\u4e0b\u6587\u3001\u7a33\u5b9a\u6027\u548c\u663e\u5b58\u9884\u7b97\u3002"
+          ]
+        },
+        "summary": "assistant: turn 32: KV block table logical-to-physical mapping \u9700\u8981\u901a\u8fc7 profiling-only \u6216 env-gated \u9a8c\u8bc1\uff0c\u8bb0\u5f55 correctness\u3001\u901f\u5ea6\u548c\u56de\u6eda\u8def\u5f84\u3002 user: turn 33: \u7ee7\u7eed\u8ba8\u8bba old KV INT8 quantization candidate\uff0c\u5173\u6ce8 qfast \u957f\u4e0a\u4e0b\u6587\u3001\u7a33\u5b9a\u6027\u548c\u663e\u5b58\u9884\u7b97\u3002 assistant: turn 33: old KV INT8 quantization candidate \u9700\u8981\u901a\u8fc7 profiling-only \u6216 env-gated \u9a8c\u8bc1\uff0c\u8bb0\u5f55 correctness\u3001\u901f\u5ea6\u548c\u56de\u6eda\u8def\u5f84\u3002 user: turn 34: \u7ee7\u7eed\u8ba8\u8bba retrieval text chunk i...",
+        "time_range": [
+          66,
+          81
+        ],
+        "token_count": 504,
+        "token_end": 2515,
+        "token_start": 2011
+      },
+      {
+        "chunk_id": "chunk_000006_2515_3020",
+        "entities": [
+          "\u9700\u8981\u901a\u8fc7",
+          "\u9a8c\u8bc1",
+          "\u8bb0\u5f55",
+          "\u901f\u5ea6\u548c\u56de\u6eda\u8def\u5f84",
+          "\u7ee7\u7eed\u8ba8\u8bba",
+          "\u5173\u6ce8",
+          "\u957f\u4e0a\u4e0b\u6587",
+          "\u7a33\u5b9a\u6027\u548c\u663e\u5b58\u9884\u7b97",
+          "MLP",
+          "INT4",
+          "INT8"
+        ],
+        "key_facts": [
+          "entity: \u9700\u8981\u901a\u8fc7",
+          "entity: \u9a8c\u8bc1",
+          "entity: \u8bb0\u5f55",
+          "entity: \u901f\u5ea6\u548c\u56de\u6eda\u8def\u5f84"
+        ],
+        "keywords": [
+          "\u548c",
+          "\u9700",
+          "\u8981",
+          "\u901a",
+          "\u8fc7",
+          "profiling",
+          "only",
+          "\u6216",
+          "env",
+          "gated",
+          "\u9a8c",
+          "\u8bc1",
+          "\u8bb0",
+          "\u5f55",
+          "correctness",
+          "\u901f"
+        ],
+        "kv_block_ids": [
+          4,
+          5,
+          20,
+          21,
+          36,
+          37,
+          52,
+          53,
+          68,
+          69,
+          84,
+          85,
+          100,
+          101,
+          116,
+          117
+        ],
+        "status": "mixed",
+        "structured_facts": {
+          "experiment_results": [
+            "assistant: turn 40: retrieval text chunk index \u9700\u8981\u901a\u8fc7 profiling-only \u6216 env-gated \u9a8c\u8bc1\uff0c\u8bb0\u5f55 correctness\u3001\u901f\u5ea6\u548c\u56de\u6eda\u8def\u5f84\u3002",
+            "user: turn 41: \u7ee7\u7eed\u8ba8\u8bba prefill 2191 boundary\uff0c\u5173\u6ce8 qfast \u957f\u4e0a\u4e0b\u6587\u3001\u7a33\u5b9a\u6027\u548c\u663e\u5b58\u9884\u7b97\u3002",
+            "assistant: turn 41: prefill 2191 boundary \u9700\u8981\u901a\u8fc7 profiling-only \u6216 env-gated \u9a8c\u8bc1\uff0c\u8bb0\u5f55 correctness\u3001\u901f\u5ea6\u548c\u56de\u6eda\u8def\u5f84\u3002",
+            "user: turn 42: \u7ee7\u7eed\u8ba8\u8bba MLP INT4 gate/up fused decode\uff0c\u5173\u6ce8 qfast \u957f\u4e0a\u4e0b\u6587\u3001\u7a33\u5b9a\u6027\u548c\u663e\u5b58\u9884\u7b97\u3002",
+            "assistant: turn 42: MLP INT4 gate/up fused decode \u9700\u8981\u901a\u8fc7 profiling-only \u6216 env-gated \u9a8c\u8bc1\uff0c\u8bb0\u5f55 correctness\u3001\u901f\u5ea6\u548c\u56de\u6eda\u8def\u5f84\u3002",
+            "user: turn 43: \u7ee7\u7eed\u8ba8\u8bba linear attention projection single launch\uff0c\u5173\u6ce8 qfast \u957f\u4e0a\u4e0b\u6587\u3001\u7a33\u5b9a\u6027\u548c\u663e\u5b58\u9884\u7b97\u3002"
+          ],
+          "numeric_results": [
+            "assistant: turn 40: retrieval text chunk index \u9700\u8981\u901a\u8fc7 profiling-only \u6216 env-gated \u9a8c\u8bc1\uff0c\u8bb0\u5f55 correctness\u3001\u901f\u5ea6\u548c\u56de\u6eda\u8def\u5f84\u3002",
+            "user: turn 41: \u7ee7\u7eed\u8ba8\u8bba prefill 2191 boundary\uff0c\u5173\u6ce8 qfast \u957f\u4e0a\u4e0b\u6587\u3001\u7a33\u5b9a\u6027\u548c\u663e\u5b58\u9884\u7b97\u3002",
+            "assistant: turn 41: prefill 2191 boundary \u9700\u8981\u901a\u8fc7 profiling-only \u6216 env-gated \u9a8c\u8bc1\uff0c\u8bb0\u5f55 correctness\u3001\u901f\u5ea6\u548c\u56de\u6eda\u8def\u5f84\u3002",
+            "user: turn 42: \u7ee7\u7eed\u8ba8\u8bba MLP INT4 gate/up fused decode\uff0c\u5173\u6ce8 qfast \u957f\u4e0a\u4e0b\u6587\u3001\u7a33\u5b9a\u6027\u548c\u663e\u5b58\u9884\u7b97\u3002",
+            "assistant: turn 42: MLP INT4 gate/up fused decode \u9700\u8981\u901a\u8fc7 profiling-only \u6216 env-gated \u9a8c\u8bc1\uff0c\u8bb0\u5f55 correctness\u3001\u901f\u5ea6\u548c\u56de\u6eda\u8def\u5f84\u3002",
+            "user: turn 43: \u7ee7\u7eed\u8ba8\u8bba linear attention projection single launch\uff0c\u5173\u6ce8 qfast \u957f\u4e0a\u4e0b\u6587\u3001\u7a33\u5b9a\u6027\u548c\u663e\u5b58\u9884\u7b97\u3002"
+          ]
+        },
+        "summary": "assistant: turn 40: retrieval text chunk index \u9700\u8981\u901a\u8fc7 profiling-only \u6216 env-gated \u9a8c\u8bc1\uff0c\u8bb0\u5f55 correctness\u3001\u901f\u5ea6\u548c\u56de\u6eda\u8def\u5f84\u3002 user: turn 41: \u7ee7\u7eed\u8ba8\u8bba prefill 2191 boundary\uff0c\u5173\u6ce8 qfast \u957f\u4e0a\u4e0b\u6587\u3001\u7a33\u5b9a\u6027\u548c\u663e\u5b58\u9884\u7b97\u3002 assistant: turn 41: prefill 2191 boundary \u9700\u8981\u901a\u8fc7 profiling-only \u6216 env-gated \u9a8c\u8bc1\uff0c\u8bb0\u5f55 correctness\u3001\u901f\u5ea6\u548c\u56de\u6eda\u8def\u5f84\u3002 user: turn 42: \u7ee7\u7eed\u8ba8\u8bba MLP INT4 gate/up fused decode\uff0c\u5173\u6ce8 qfast \u957f\u4e0a\u4e0b\u6587\u3001\u7a33\u5b9a\u6027\u548c\u663e\u5b58\u9884\u7b97\u3002 assistant:...",
+        "time_range": [
+          82,
+          97
+        ],
+        "token_count": 505,
+        "token_end": 3020,
+        "token_start": 2515
+      },
+      {
+        "chunk_id": "chunk_000007_3020_3523",
+        "entities": [
+          "MLP",
+          "INT4",
+          "\u9700\u8981\u901a\u8fc7",
+          "\u9a8c\u8bc1",
+          "\u8bb0\u5f55",
+          "\u901f\u5ea6\u548c\u56de\u6eda\u8def\u5f84",
+          "\u7ee7\u7eed\u8ba8\u8bba",
+          "\u5173\u6ce8",
+          "\u957f\u4e0a\u4e0b\u6587",
+          "\u7a33\u5b9a\u6027\u548c\u663e\u5b58\u9884\u7b97",
+          "INT8"
+        ],
+        "key_facts": [
+          "entity: MLP",
+          "entity: INT4",
+          "entity: \u9700\u8981\u901a\u8fc7",
+          "entity: \u9a8c\u8bc1"
+        ],
+        "keywords": [
+          "\u548c",
+          "\u9700",
+          "\u8981",
+          "\u901a",
+          "\u8fc7",
+          "profiling",
+          "only",
+          "\u6216",
+          "env",
+          "gated",
+          "\u9a8c",
+          "\u8bc1",
+          "\u8bb0",
+          "\u5f55",
+          "correctness",
+          "\u901f"
+        ],
+        "kv_block_ids": [
+          5,
+          6,
+          21,
+          22,
+          37,
+          38,
+          53,
+          54,
+          69,
+          70,
+          85,
+          86,
+          101,
+          102,
+          117,
+          118
+        ],
+        "status": "quantized_candidate",
+        "structured_facts": {
+          "experiment_results": [
+            "assistant: turn 48: MLP INT4 gate/up fused decode \u9700\u8981\u901a\u8fc7 profiling-only \u6216 env-gated \u9a8c\u8bc1\uff0c\u8bb0\u5f55 correctness\u3001\u901f\u5ea6\u548c\u56de\u6eda\u8def\u5f84\u3002",
+            "user: turn 49: \u7ee7\u7eed\u8ba8\u8bba linear attention projection single launch\uff0c\u5173\u6ce8 qfast \u957f\u4e0a\u4e0b\u6587\u3001\u7a33\u5b9a\u6027\u548c\u663e\u5b58\u9884\u7b97\u3002",
+            "assistant: turn 49: linear attention projection single launch \u9700\u8981\u901a\u8fc7 profiling-only \u6216 env-gated \u9a8c\u8bc1\uff0c\u8bb0\u5f55 correctness\u3001\u901f\u5ea6\u548c\u56de\u6eda\u8def\u5f84\u3002",
+            "user: turn 50: \u7ee7\u7eed\u8ba8\u8bba KV block table logical-to-physical mapping\uff0c\u5173\u6ce8 qfast \u957f\u4e0a\u4e0b\u6587\u3001\u7a33\u5b9a\u6027\u548c\u663e\u5b58\u9884\u7b97\u3002",
+            "assistant: turn 50: KV block table logical-to-physical mapping \u9700\u8981\u901a\u8fc7 profiling-only \u6216 env-gated \u9a8c\u8bc1\uff0c\u8bb0\u5f55 correctness\u3001\u901f\u5ea6\u548c\u56de\u6eda\u8def\u5f84\u3002",
+            "user: turn 51: \u7ee7\u7eed\u8ba8\u8bba old KV INT8 quantization candidate\uff0c\u5173\u6ce8 qfast \u957f\u4e0a\u4e0b\u6587\u3001\u7a33\u5b9a\u6027\u548c\u663e\u5b58\u9884\u7b97\u3002"
+          ],
+          "numeric_results": [
+            "assistant: turn 48: MLP INT4 gate/up fused decode \u9700\u8981\u901a\u8fc7 profiling-only \u6216 env-gated \u9a8c\u8bc1\uff0c\u8bb0\u5f55 correctness\u3001\u901f\u5ea6\u548c\u56de\u6eda\u8def\u5f84\u3002",
+            "user: turn 49: \u7ee7\u7eed\u8ba8\u8bba linear attention projection single launch\uff0c\u5173\u6ce8 qfast \u957f\u4e0a\u4e0b\u6587\u3001\u7a33\u5b9a\u6027\u548c\u663e\u5b58\u9884\u7b97\u3002",
+            "assistant: turn 49: linear attention projection single launch \u9700\u8981\u901a\u8fc7 profiling-only \u6216 env-gated \u9a8c\u8bc1\uff0c\u8bb0\u5f55 correctness\u3001\u901f\u5ea6\u548c\u56de\u6eda\u8def\u5f84\u3002",
+            "user: turn 50: \u7ee7\u7eed\u8ba8\u8bba KV block table logical-to-physical mapping\uff0c\u5173\u6ce8 qfast \u957f\u4e0a\u4e0b\u6587\u3001\u7a33\u5b9a\u6027\u548c\u663e\u5b58\u9884\u7b97\u3002",
+            "assistant: turn 50: KV block table logical-to-physical mapping \u9700\u8981\u901a\u8fc7 profiling-only \u6216 env-gated \u9a8c\u8bc1\uff0c\u8bb0\u5f55 correctness\u3001\u901f\u5ea6\u548c\u56de\u6eda\u8def\u5f84\u3002",
+            "user: turn 51: \u7ee7\u7eed\u8ba8\u8bba old KV INT8 quantization candidate\uff0c\u5173\u6ce8 qfast \u957f\u4e0a\u4e0b\u6587\u3001\u7a33\u5b9a\u6027\u548c\u663e\u5b58\u9884\u7b97\u3002"
+          ]
+        },
+        "summary": "assistant: turn 48: MLP INT4 gate/up fused decode \u9700\u8981\u901a\u8fc7 profiling-only \u6216 env-gated \u9a8c\u8bc1\uff0c\u8bb0\u5f55 correctness\u3001\u901f\u5ea6\u548c\u56de\u6eda\u8def\u5f84\u3002 user: turn 49: \u7ee7\u7eed\u8ba8\u8bba linear attention projection single launch\uff0c\u5173\u6ce8 qfast \u957f\u4e0a\u4e0b\u6587\u3001\u7a33\u5b9a\u6027\u548c\u663e\u5b58\u9884\u7b97\u3002 assistant: turn 49: linear attention projection single launch \u9700\u8981\u901a\u8fc7 profiling-only \u6216 env-gated \u9a8c\u8bc1\uff0c\u8bb0\u5f55 correctness\u3001\u901f\u5ea6\u548c\u56de\u6eda\u8def\u5f84\u3002 user: turn 50: \u7ee7\u7eed\u8ba8\u8bba KV block table logica...",
+        "time_range": [
+          98,
+          113
+        ],
+        "token_count": 503,
+        "token_end": 3523,
+        "token_start": 3020
+      },
+      {
+        "chunk_id": "chunk_000008_3523_4026",
+        "entities": [
+          "\u9700\u8981\u901a\u8fc7",
+          "\u9a8c\u8bc1",
+          "\u8bb0\u5f55",
+          "\u901f\u5ea6\u548c\u56de\u6eda\u8def\u5f84",
+          "\u7ee7\u7eed\u8ba8\u8bba",
+          "INT8",
+          "\u5173\u6ce8",
+          "\u957f\u4e0a\u4e0b\u6587",
+          "\u7a33\u5b9a\u6027\u548c\u663e\u5b58\u9884\u7b97",
+          "\u4e2d\u6bb5\u51b3\u7b56",
+          "\u9ed8\u8ba4",
+          "\u56fa\u5b9a\u4e3a",
+          "\u5f53\u524d\u9ed8\u8ba4\u63a8\u7406\u8def\u5f84\u4fdd\u6301",
+          "MLP",
+          "\u786e\u8ba4\u4e2d\u6bb5\u51b3\u7b56",
+          "\u9ed8\u8ba4\u8def\u5f84\u4fdd\u6301"
+        ],
+        "key_facts": [
+          "user: \u540c\u65f6\u8bb0\u4f4f\uff1a\u6682\u65f6\u4e0d\u8981\u9ed8\u8ba4\u542f\u7528 graph default\u3001qkvz v1/v2\u3001split projection\u3001split down/residual\u3002"
+        ],
+        "keywords": [
+          "\u548c",
+          "\u8def",
+          "\u5f84",
+          "\u8bb0",
+          "\u8981",
+          "\u9a8c",
+          "\u5f55",
+          "\u5173",
+          "\u5b9a",
+          "\u8ba4",
+          "\u9700",
+          "\u901a",
+          "\u8fc7",
+          "profiling",
+          "only",
+          "\u6216"
+        ],
+        "kv_block_ids": [
+          6,
+          7,
+          22,
+          23,
+          38,
+          39,
+          54,
+          55,
+          70,
+          71,
+          86,
+          87,
+          102,
+          103,
+          118,
+          119
+        ],
+        "status": "quantized_candidate",
+        "structured_facts": {
+          "default_strategy": [
+            "user: \u4e2d\u6bb5\u51b3\u7b56\uff1a\u9ed8\u8ba4 recent window \u56fa\u5b9a\u4e3a 2048 tokens\uff1b\u5f53\u524d\u9ed8\u8ba4\u63a8\u7406\u8def\u5f84\u4fdd\u6301 normal loop + splitseq tile64 + fused MLP + qkvz off\u3002",
+            "assistant: \u786e\u8ba4\u4e2d\u6bb5\u51b3\u7b56\uff1arecent window \u662f 2048 tokens\uff0c\u9ed8\u8ba4\u8def\u5f84\u4fdd\u6301 normal loop\u3001splitseq tile64\u3001fused MLP\uff0c\u5e76\u4e14 qkvz \u9ed8\u8ba4\u5173\u95ed\u3002",
+            "user: \u540c\u65f6\u8bb0\u4f4f\uff1a\u6682\u65f6\u4e0d\u8981\u9ed8\u8ba4\u542f\u7528 graph default\u3001qkvz v1/v2\u3001split projection\u3001split down/residual\u3002",
+            "assistant: \u5df2\u8bb0\u5f55\u8fd9\u4e9b\u5b9e\u9a8c\u8def\u5f84\u6682\u65f6\u4e0d\u9ed8\u8ba4\u542f\u7528\u3002"
+          ],
+          "excluded_paths": [
+            "user: \u540c\u65f6\u8bb0\u4f4f\uff1a\u6682\u65f6\u4e0d\u8981\u9ed8\u8ba4\u542f\u7528 graph default\u3001qkvz v1/v2\u3001split projection\u3001split down/residual\u3002",
+            "assistant: \u5df2\u8bb0\u5f55\u8fd9\u4e9b\u5b9e\u9a8c\u8def\u5f84\u6682\u65f6\u4e0d\u9ed8\u8ba4\u542f\u7528\u3002"
+          ],
+          "experiment_results": [
+            "assistant: turn 56: KV block table logical-to-physical mapping \u9700\u8981\u901a\u8fc7 profiling-only \u6216 env-gated \u9a8c\u8bc1\uff0c\u8bb0\u5f55 correctness\u3001\u901f\u5ea6\u548c\u56de\u6eda\u8def\u5f84\u3002",
+            "user: turn 57: \u7ee7\u7eed\u8ba8\u8bba old KV INT8 quantization candidate\uff0c\u5173\u6ce8 qfast \u957f\u4e0a\u4e0b\u6587\u3001\u7a33\u5b9a\u6027\u548c\u663e\u5b58\u9884\u7b97\u3002",
+            "assistant: turn 57: old KV INT8 quantization candidate \u9700\u8981\u901a\u8fc7 profiling-only \u6216 env-gated \u9a8c\u8bc1\uff0c\u8bb0\u5f55 correctness\u3001\u901f\u5ea6\u548c\u56de\u6eda\u8def\u5f84\u3002",
+            "user: turn 58: \u7ee7\u7eed\u8ba8\u8bba retrieval text chunk index\uff0c\u5173\u6ce8 qfast \u957f\u4e0a\u4e0b\u6587\u3001\u7a33\u5b9a\u6027\u548c\u663e\u5b58\u9884\u7b97\u3002",
+            "assistant: turn 58: retrieval text chunk index \u9700\u8981\u901a\u8fc7 profiling-only \u6216 env-gated \u9a8c\u8bc1\uff0c\u8bb0\u5f55 correctness\u3001\u901f\u5ea6\u548c\u56de\u6eda\u8def\u5f84\u3002",
+            "user: turn 59: \u7ee7\u7eed\u8ba8\u8bba prefill 2191 boundary\uff0c\u5173\u6ce8 qfast \u957f\u4e0a\u4e0b\u6587\u3001\u7a33\u5b9a\u6027\u548c\u663e\u5b58\u9884\u7b97\u3002"
+          ],
+          "key_decisions": [
+            "user: \u4e2d\u6bb5\u51b3\u7b56\uff1a\u9ed8\u8ba4 recent window \u56fa\u5b9a\u4e3a 2048 tokens\uff1b\u5f53\u524d\u9ed8\u8ba4\u63a8\u7406\u8def\u5f84\u4fdd\u6301 normal loop + splitseq tile64 + fused MLP + qkvz off\u3002",
+            "assistant: \u786e\u8ba4\u4e2d\u6bb5\u51b3\u7b56\uff1arecent window \u662f 2048 tokens\uff0c\u9ed8\u8ba4\u8def\u5f84\u4fdd\u6301 normal loop\u3001splitseq tile64\u3001fused MLP\uff0c\u5e76\u4e14 qkvz \u9ed8\u8ba4\u5173\u95ed\u3002",
+            "user: \u540c\u65f6\u8bb0\u4f4f\uff1a\u6682\u65f6\u4e0d\u8981\u9ed8\u8ba4\u542f\u7528 graph default\u3001qkvz v1/v2\u3001split projection\u3001split down/residual\u3002",
+            "assistant: \u5df2\u8bb0\u5f55\u8fd9\u4e9b\u5b9e\u9a8c\u8def\u5f84\u6682\u65f6\u4e0d\u9ed8\u8ba4\u542f\u7528\u3002"
+          ],
+          "numeric_results": [
+            "assistant: turn 56: KV block table logical-to-physical mapping \u9700\u8981\u901a\u8fc7 profiling-only \u6216 env-gated \u9a8c\u8bc1\uff0c\u8bb0\u5f55 correctness\u3001\u901f\u5ea6\u548c\u56de\u6eda\u8def\u5f84\u3002",
+            "user: turn 57: \u7ee7\u7eed\u8ba8\u8bba old KV INT8 quantization candidate\uff0c\u5173\u6ce8 qfast \u957f\u4e0a\u4e0b\u6587\u3001\u7a33\u5b9a\u6027\u548c\u663e\u5b58\u9884\u7b97\u3002",
+            "assistant: turn 57: old KV INT8 quantization candidate \u9700\u8981\u901a\u8fc7 profiling-only \u6216 env-gated \u9a8c\u8bc1\uff0c\u8bb0\u5f55 correctness\u3001\u901f\u5ea6\u548c\u56de\u6eda\u8def\u5f84\u3002",
+            "user: turn 58: \u7ee7\u7eed\u8ba8\u8bba retrieval text chunk index\uff0c\u5173\u6ce8 qfast \u957f\u4e0a\u4e0b\u6587\u3001\u7a33\u5b9a\u6027\u548c\u663e\u5b58\u9884\u7b97\u3002",
+            "assistant: turn 58: retrieval text chunk index \u9700\u8981\u901a\u8fc7 profiling-only \u6216 env-gated \u9a8c\u8bc1\uff0c\u8bb0\u5f55 correctness\u3001\u901f\u5ea6\u548c\u56de\u6eda\u8def\u5f84\u3002",
+            "user: turn 59: \u7ee7\u7eed\u8ba8\u8bba prefill 2191 boundary\uff0c\u5173\u6ce8 qfast \u957f\u4e0a\u4e0b\u6587\u3001\u7a33\u5b9a\u6027\u548c\u663e\u5b58\u9884\u7b97\u3002"
+          ]
+        },
+        "summary": "assistant: turn 56: KV block table logical-to-physical mapping \u9700\u8981\u901a\u8fc7 profiling-only \u6216 env-gated \u9a8c\u8bc1\uff0c\u8bb0\u5f55 correctness\u3001\u901f\u5ea6\u548c\u56de\u6eda\u8def\u5f84\u3002 user: turn 57: \u7ee7\u7eed\u8ba8\u8bba old KV INT8 quantization candidate\uff0c\u5173\u6ce8 qfast \u957f\u4e0a\u4e0b\u6587\u3001\u7a33\u5b9a\u6027\u548c\u663e\u5b58\u9884\u7b97\u3002 assistant: turn 57: old KV INT8 quantization candidate \u9700\u8981\u901a\u8fc7 profiling-only \u6216 env-gated \u9a8c\u8bc1\uff0c\u8bb0\u5f55 correctness\u3001\u901f\u5ea6\u548c\u56de\u6eda\u8def\u5f84\u3002 user: turn 58: \u7ee7\u7eed\u8ba8\u8bba retrieval text chunk i...",
+        "time_range": [
+          114,
+          129
+        ],
+        "token_count": 503,
+        "token_end": 4026,
+        "token_start": 3523
+      },
+      {
+        "chunk_id": "chunk_000009_4026_4530",
+        "entities": [
+          "\u9700\u8981\u901a\u8fc7",
+          "\u9a8c\u8bc1",
+          "\u8bb0\u5f55",
+          "\u901f\u5ea6\u548c\u56de\u6eda\u8def\u5f84",
+          "\u7ee7\u7eed\u8ba8\u8bba",
+          "INT8",
+          "\u5173\u6ce8",
+          "\u957f\u4e0a\u4e0b\u6587",
+          "\u7a33\u5b9a\u6027\u548c\u663e\u5b58\u9884\u7b97",
+          "MLP",
+          "INT4"
+        ],
+        "key_facts": [
+          "entity: \u9700\u8981\u901a\u8fc7",
+          "entity: \u9a8c\u8bc1",
+          "entity: \u8bb0\u5f55",
+          "entity: \u901f\u5ea6\u548c\u56de\u6eda\u8def\u5f84"
+        ],
+        "keywords": [
+          "\u548c",
+          "\u9700",
+          "\u8981",
+          "\u901a",
+          "\u8fc7",
+          "profiling",
+          "only",
+          "\u6216",
+          "env",
+          "gated",
+          "\u9a8c",
+          "\u8bc1",
+          "\u8bb0",
+          "\u5f55",
+          "correctness",
+          "\u901f"
+        ],
+        "kv_block_ids": [
+          7,
+          8,
+          23,
+          24,
+          39,
+          40,
+          55,
+          56,
+          71,
+          72,
+          87,
+          88,
+          103,
+          104,
+          119,
+          120
+        ],
+        "status": "mixed",
+        "structured_facts": {
+          "experiment_results": [
+            "assistant: turn 62: KV block table logical-to-physical mapping \u9700\u8981\u901a\u8fc7 profiling-only \u6216 env-gated \u9a8c\u8bc1\uff0c\u8bb0\u5f55 correctness\u3001\u901f\u5ea6\u548c\u56de\u6eda\u8def\u5f84\u3002",
+            "user: turn 63: \u7ee7\u7eed\u8ba8\u8bba old KV INT8 quantization candidate\uff0c\u5173\u6ce8 qfast \u957f\u4e0a\u4e0b\u6587\u3001\u7a33\u5b9a\u6027\u548c\u663e\u5b58\u9884\u7b97\u3002",
+            "assistant: turn 63: old KV INT8 quantization candidate \u9700\u8981\u901a\u8fc7 profiling-only \u6216 env-gated \u9a8c\u8bc1\uff0c\u8bb0\u5f55 correctness\u3001\u901f\u5ea6\u548c\u56de\u6eda\u8def\u5f84\u3002",
+            "user: turn 64: \u7ee7\u7eed\u8ba8\u8bba retrieval text chunk index\uff0c\u5173\u6ce8 qfast \u957f\u4e0a\u4e0b\u6587\u3001\u7a33\u5b9a\u6027\u548c\u663e\u5b58\u9884\u7b97\u3002",
+            "assistant: turn 64: retrieval text chunk index \u9700\u8981\u901a\u8fc7 profiling-only \u6216 env-gated \u9a8c\u8bc1\uff0c\u8bb0\u5f55 correctness\u3001\u901f\u5ea6\u548c\u56de\u6eda\u8def\u5f84\u3002",
+            "user: turn 65: \u7ee7\u7eed\u8ba8\u8bba prefill 2191 boundary\uff0c\u5173\u6ce8 qfast \u957f\u4e0a\u4e0b\u6587\u3001\u7a33\u5b9a\u6027\u548c\u663e\u5b58\u9884\u7b97\u3002"
+          ],
+          "numeric_results": [
+            "assistant: turn 62: KV block table logical-to-physical mapping \u9700\u8981\u901a\u8fc7 profiling-only \u6216 env-gated \u9a8c\u8bc1\uff0c\u8bb0\u5f55 correctness\u3001\u901f\u5ea6\u548c\u56de\u6eda\u8def\u5f84\u3002",
+            "user: turn 63: \u7ee7\u7eed\u8ba8\u8bba old KV INT8 quantization candidate\uff0c\u5173\u6ce8 qfast \u957f\u4e0a\u4e0b\u6587\u3001\u7a33\u5b9a\u6027\u548c\u663e\u5b58\u9884\u7b97\u3002",
+            "assistant: turn 63: old KV INT8 quantization candidate \u9700\u8981\u901a\u8fc7 profiling-only \u6216 env-gated \u9a8c\u8bc1\uff0c\u8bb0\u5f55 correctness\u3001\u901f\u5ea6\u548c\u56de\u6eda\u8def\u5f84\u3002",
+            "user: turn 64: \u7ee7\u7eed\u8ba8\u8bba retrieval text chunk index\uff0c\u5173\u6ce8 qfast \u957f\u4e0a\u4e0b\u6587\u3001\u7a33\u5b9a\u6027\u548c\u663e\u5b58\u9884\u7b97\u3002",
+            "assistant: turn 64: retrieval text chunk index \u9700\u8981\u901a\u8fc7 profiling-only \u6216 env-gated \u9a8c\u8bc1\uff0c\u8bb0\u5f55 correctness\u3001\u901f\u5ea6\u548c\u56de\u6eda\u8def\u5f84\u3002",
+            "user: turn 65: \u7ee7\u7eed\u8ba8\u8bba prefill 2191 boundary\uff0c\u5173\u6ce8 qfast \u957f\u4e0a\u4e0b\u6587\u3001\u7a33\u5b9a\u6027\u548c\u663e\u5b58\u9884\u7b97\u3002"
+          ]
+        },
+        "summary": "assistant: turn 62: KV block table logical-to-physical mapping \u9700\u8981\u901a\u8fc7 profiling-only \u6216 env-gated \u9a8c\u8bc1\uff0c\u8bb0\u5f55 correctness\u3001\u901f\u5ea6\u548c\u56de\u6eda\u8def\u5f84\u3002 user: turn 63: \u7ee7\u7eed\u8ba8\u8bba old KV INT8 quantization candidate\uff0c\u5173\u6ce8 qfast \u957f\u4e0a\u4e0b\u6587\u3001\u7a33\u5b9a\u6027\u548c\u663e\u5b58\u9884\u7b97\u3002 assistant: turn 63: old KV INT8 quantization candidate \u9700\u8981\u901a\u8fc7 profiling-only \u6216 env-gated \u9a8c\u8bc1\uff0c\u8bb0\u5f55 correctness\u3001\u901f\u5ea6\u548c\u56de\u6eda\u8def\u5f84\u3002 user: turn 64: \u7ee7\u7eed\u8ba8\u8bba retrieval text chunk i...",
+        "time_range": [
+          130,
+          145
+        ],
+        "token_count": 504,
+        "token_end": 4530,
+        "token_start": 4026
+      },
+      {
+        "chunk_id": "chunk_000010_4530_5035",
+        "entities": [
+          "\u9700\u8981\u901a\u8fc7",
+          "\u9a8c\u8bc1",
+          "\u8bb0\u5f55",
+          "\u901f\u5ea6\u548c\u56de\u6eda\u8def\u5f84",
+          "\u7ee7\u7eed\u8ba8\u8bba",
+          "\u5173\u6ce8",
+          "\u957f\u4e0a\u4e0b\u6587",
+          "\u7a33\u5b9a\u6027\u548c\u663e\u5b58\u9884\u7b97",
+          "MLP",
+          "INT4",
+          "INT8"
+        ],
+        "key_facts": [
+          "entity: \u9700\u8981\u901a\u8fc7",
+          "entity: \u9a8c\u8bc1",
+          "entity: \u8bb0\u5f55",
+          "entity: \u901f\u5ea6\u548c\u56de\u6eda\u8def\u5f84"
+        ],
+        "keywords": [
+          "\u548c",
+          "\u9700",
+          "\u8981",
+          "\u901a",
+          "\u8fc7",
+          "profiling",
+          "only",
+          "\u6216",
+          "env",
+          "gated",
+          "\u9a8c",
+          "\u8bc1",
+          "\u8bb0",
+          "\u5f55",
+          "correctness",
+          "\u901f"
+        ],
+        "kv_block_ids": [
+          8,
+          9,
+          24,
+          25,
+          40,
+          41,
+          56,
+          57,
+          72,
+          73,
+          88,
+          89,
+          104,
+          105,
+          120,
+          121
+        ],
+        "status": "mixed",
+        "structured_facts": {
+          "experiment_results": [
+            "assistant: turn 70: retrieval text chunk index \u9700\u8981\u901a\u8fc7 profiling-only \u6216 env-gated \u9a8c\u8bc1\uff0c\u8bb0\u5f55 correctness\u3001\u901f\u5ea6\u548c\u56de\u6eda\u8def\u5f84\u3002",
+            "user: turn 71: \u7ee7\u7eed\u8ba8\u8bba prefill 2191 boundary\uff0c\u5173\u6ce8 qfast \u957f\u4e0a\u4e0b\u6587\u3001\u7a33\u5b9a\u6027\u548c\u663e\u5b58\u9884\u7b97\u3002",
+            "assistant: turn 71: prefill 2191 boundary \u9700\u8981\u901a\u8fc7 profiling-only \u6216 env-gated \u9a8c\u8bc1\uff0c\u8bb0\u5f55 correctness\u3001\u901f\u5ea6\u548c\u56de\u6eda\u8def\u5f84\u3002",
+            "user: turn 72: \u7ee7\u7eed\u8ba8\u8bba MLP INT4 gate/up fused decode\uff0c\u5173\u6ce8 qfast \u957f\u4e0a\u4e0b\u6587\u3001\u7a33\u5b9a\u6027\u548c\u663e\u5b58\u9884\u7b97\u3002",
+            "assistant: turn 72: MLP INT4 gate/up fused decode \u9700\u8981\u901a\u8fc7 profiling-only \u6216 env-gated \u9a8c\u8bc1\uff0c\u8bb0\u5f55 correctness\u3001\u901f\u5ea6\u548c\u56de\u6eda\u8def\u5f84\u3002",
+            "user: turn 73: \u7ee7\u7eed\u8ba8\u8bba linear attention projection single launch\uff0c\u5173\u6ce8 qfast \u957f\u4e0a\u4e0b\u6587\u3001\u7a33\u5b9a\u6027\u548c\u663e\u5b58\u9884\u7b97\u3002"
+          ],
+          "numeric_results": [
+            "assistant: turn 70: retrieval text chunk index \u9700\u8981\u901a\u8fc7 profiling-only \u6216 env-gated \u9a8c\u8bc1\uff0c\u8bb0\u5f55 correctness\u3001\u901f\u5ea6\u548c\u56de\u6eda\u8def\u5f84\u3002",
+            "user: turn 71: \u7ee7\u7eed\u8ba8\u8bba prefill 2191 boundary\uff0c\u5173\u6ce8 qfast \u957f\u4e0a\u4e0b\u6587\u3001\u7a33\u5b9a\u6027\u548c\u663e\u5b58\u9884\u7b97\u3002",
+            "assistant: turn 71: prefill 2191 boundary \u9700\u8981\u901a\u8fc7 profiling-only \u6216 env-gated \u9a8c\u8bc1\uff0c\u8bb0\u5f55 correctness\u3001\u901f\u5ea6\u548c\u56de\u6eda\u8def\u5f84\u3002",
+            "user: turn 72: \u7ee7\u7eed\u8ba8\u8bba MLP INT4 gate/up fused decode\uff0c\u5173\u6ce8 qfast \u957f\u4e0a\u4e0b\u6587\u3001\u7a33\u5b9a\u6027\u548c\u663e\u5b58\u9884\u7b97\u3002",
+            "assistant: turn 72: MLP INT4 gate/up fused decode \u9700\u8981\u901a\u8fc7 profiling-only \u6216 env-gated \u9a8c\u8bc1\uff0c\u8bb0\u5f55 correctness\u3001\u901f\u5ea6\u548c\u56de\u6eda\u8def\u5f84\u3002",
+            "user: turn 73: \u7ee7\u7eed\u8ba8\u8bba linear attention projection single launch\uff0c\u5173\u6ce8 qfast \u957f\u4e0a\u4e0b\u6587\u3001\u7a33\u5b9a\u6027\u548c\u663e\u5b58\u9884\u7b97\u3002"
+          ]
+        },
+        "summary": "assistant: turn 70: retrieval text chunk index \u9700\u8981\u901a\u8fc7 profiling-only \u6216 env-gated \u9a8c\u8bc1\uff0c\u8bb0\u5f55 correctness\u3001\u901f\u5ea6\u548c\u56de\u6eda\u8def\u5f84\u3002 user: turn 71: \u7ee7\u7eed\u8ba8\u8bba prefill 2191 boundary\uff0c\u5173\u6ce8 qfast \u957f\u4e0a\u4e0b\u6587\u3001\u7a33\u5b9a\u6027\u548c\u663e\u5b58\u9884\u7b97\u3002 assistant: turn 71: prefill 2191 boundary \u9700\u8981\u901a\u8fc7 profiling-only \u6216 env-gated \u9a8c\u8bc1\uff0c\u8bb0\u5f55 correctness\u3001\u901f\u5ea6\u548c\u56de\u6eda\u8def\u5f84\u3002 user: turn 72: \u7ee7\u7eed\u8ba8\u8bba MLP INT4 gate/up fused decode\uff0c\u5173\u6ce8 qfast \u957f\u4e0a\u4e0b\u6587\u3001\u7a33\u5b9a\u6027\u548c\u663e\u5b58\u9884\u7b97\u3002 assistant:...",
+        "time_range": [
+          146,
+          161
+        ],
+        "token_count": 505,
+        "token_end": 5035,
+        "token_start": 4530
+      },
+      {
+        "chunk_id": "chunk_000011_5035_5538",
+        "entities": [
+          "MLP",
+          "INT4",
+          "\u9700\u8981\u901a\u8fc7",
+          "\u9a8c\u8bc1",
+          "\u8bb0\u5f55",
+          "\u901f\u5ea6\u548c\u56de\u6eda\u8def\u5f84",
+          "\u7ee7\u7eed\u8ba8\u8bba",
+          "\u5173\u6ce8",
+          "\u957f\u4e0a\u4e0b\u6587",
+          "\u7a33\u5b9a\u6027\u548c\u663e\u5b58\u9884\u7b97",
+          "INT8"
+        ],
+        "key_facts": [
+          "entity: MLP",
+          "entity: INT4",
+          "entity: \u9700\u8981\u901a\u8fc7",
+          "entity: \u9a8c\u8bc1"
+        ],
+        "keywords": [
+          "\u548c",
+          "\u9700",
+          "\u8981",
+          "\u901a",
+          "\u8fc7",
+          "profiling",
+          "only",
+          "\u6216",
+          "env",
+          "gated",
+          "\u9a8c",
+          "\u8bc1",
+          "\u8bb0",
+          "\u5f55",
+          "correctness",
+          "\u901f"
+        ],
+        "kv_block_ids": [
+          9,
+          10,
+          25,
+          26,
+          41,
+          42,
+          57,
+          58,
+          73,
+          74,
+          89,
+          90,
+          105,
+          106,
+          121,
+          122
+        ],
+        "status": "quantized_candidate",
+        "structured_facts": {
+          "experiment_results": [
+            "assistant: turn 78: MLP INT4 gate/up fused decode \u9700\u8981\u901a\u8fc7 profiling-only \u6216 env-gated \u9a8c\u8bc1\uff0c\u8bb0\u5f55 correctness\u3001\u901f\u5ea6\u548c\u56de\u6eda\u8def\u5f84\u3002",
+            "user: turn 79: \u7ee7\u7eed\u8ba8\u8bba linear attention projection single launch\uff0c\u5173\u6ce8 qfast \u957f\u4e0a\u4e0b\u6587\u3001\u7a33\u5b9a\u6027\u548c\u663e\u5b58\u9884\u7b97\u3002",
+            "assistant: turn 79: linear attention projection single launch \u9700\u8981\u901a\u8fc7 profiling-only \u6216 env-gated \u9a8c\u8bc1\uff0c\u8bb0\u5f55 correctness\u3001\u901f\u5ea6\u548c\u56de\u6eda\u8def\u5f84\u3002",
+            "user: turn 80: \u7ee7\u7eed\u8ba8\u8bba KV block table logical-to-physical mapping\uff0c\u5173\u6ce8 qfast \u957f\u4e0a\u4e0b\u6587\u3001\u7a33\u5b9a\u6027\u548c\u663e\u5b58\u9884\u7b97\u3002",
+            "assistant: turn 80: KV block table logical-to-physical mapping \u9700\u8981\u901a\u8fc7 profiling-only \u6216 env-gated \u9a8c\u8bc1\uff0c\u8bb0\u5f55 correctness\u3001\u901f\u5ea6\u548c\u56de\u6eda\u8def\u5f84\u3002",
+            "user: turn 81: \u7ee7\u7eed\u8ba8\u8bba old KV INT8 quantization candidate\uff0c\u5173\u6ce8 qfast \u957f\u4e0a\u4e0b\u6587\u3001\u7a33\u5b9a\u6027\u548c\u663e\u5b58\u9884\u7b97\u3002"
+          ],
+          "numeric_results": [
+            "assistant: turn 78: MLP INT4 gate/up fused decode \u9700\u8981\u901a\u8fc7 profiling-only \u6216 env-gated \u9a8c\u8bc1\uff0c\u8bb0\u5f55 correctness\u3001\u901f\u5ea6\u548c\u56de\u6eda\u8def\u5f84\u3002",
+            "user: turn 79: \u7ee7\u7eed\u8ba8\u8bba linear attention projection single launch\uff0c\u5173\u6ce8 qfast \u957f\u4e0a\u4e0b\u6587\u3001\u7a33\u5b9a\u6027\u548c\u663e\u5b58\u9884\u7b97\u3002",
+            "assistant: turn 79: linear attention projection single launch \u9700\u8981\u901a\u8fc7 profiling-only \u6216 env-gated \u9a8c\u8bc1\uff0c\u8bb0\u5f55 correctness\u3001\u901f\u5ea6\u548c\u56de\u6eda\u8def\u5f84\u3002",
+            "user: turn 80: \u7ee7\u7eed\u8ba8\u8bba KV block table logical-to-physical mapping\uff0c\u5173\u6ce8 qfast \u957f\u4e0a\u4e0b\u6587\u3001\u7a33\u5b9a\u6027\u548c\u663e\u5b58\u9884\u7b97\u3002",
+            "assistant: turn 80: KV block table logical-to-physical mapping \u9700\u8981\u901a\u8fc7 profiling-only \u6216 env-gated \u9a8c\u8bc1\uff0c\u8bb0\u5f55 correctness\u3001\u901f\u5ea6\u548c\u56de\u6eda\u8def\u5f84\u3002",
+            "user: turn 81: \u7ee7\u7eed\u8ba8\u8bba old KV INT8 quantization candidate\uff0c\u5173\u6ce8 qfast \u957f\u4e0a\u4e0b\u6587\u3001\u7a33\u5b9a\u6027\u548c\u663e\u5b58\u9884\u7b97\u3002"
+          ]
+        },
+        "summary": "assistant: turn 78: MLP INT4 gate/up fused decode \u9700\u8981\u901a\u8fc7 profiling-only \u6216 env-gated \u9a8c\u8bc1\uff0c\u8bb0\u5f55 correctness\u3001\u901f\u5ea6\u548c\u56de\u6eda\u8def\u5f84\u3002 user: turn 79: \u7ee7\u7eed\u8ba8\u8bba linear attention projection single launch\uff0c\u5173\u6ce8 qfast \u957f\u4e0a\u4e0b\u6587\u3001\u7a33\u5b9a\u6027\u548c\u663e\u5b58\u9884\u7b97\u3002 assistant: turn 79: linear attention projection single launch \u9700\u8981\u901a\u8fc7 profiling-only \u6216 env-gated \u9a8c\u8bc1\uff0c\u8bb0\u5f55 correctness\u3001\u901f\u5ea6\u548c\u56de\u6eda\u8def\u5f84\u3002 user: turn 80: \u7ee7\u7eed\u8ba8\u8bba KV block table logica...",
+        "time_range": [
+          162,
+          177
+        ],
+        "token_count": 503,
+        "token_end": 5538,
+        "token_start": 5035
+      },
+      {
+        "chunk_id": "chunk_000012_5538_5761",
+        "entities": [
+          "\u9700\u8981\u901a\u8fc7",
+          "\u9a8c\u8bc1",
+          "\u8bb0\u5f55",
+          "\u901f\u5ea6\u548c\u56de\u6eda\u8def\u5f84",
+          "\u7ee7\u7eed\u8ba8\u8bba",
+          "INT8",
+          "\u5173\u6ce8",
+          "\u957f\u4e0a\u4e0b\u6587",
+          "\u7a33\u5b9a\u6027\u548c\u663e\u5b58\u9884\u7b97"
+        ],
+        "key_facts": [
+          "entity: \u9700\u8981\u901a\u8fc7",
+          "entity: \u9a8c\u8bc1",
+          "entity: \u8bb0\u5f55",
+          "entity: \u901f\u5ea6\u548c\u56de\u6eda\u8def\u5f84"
+        ],
+        "keywords": [
+          "\u548c",
+          "\u9700",
+          "\u8981",
+          "\u901a",
+          "\u8fc7",
+          "profiling",
+          "only",
+          "\u6216",
+          "env",
+          "gated",
+          "\u9a8c",
+          "\u8bc1",
+          "\u8bb0",
+          "\u5f55",
+          "correctness",
+          "\u901f"
+        ],
+        "kv_block_ids": [
+          10,
+          11,
+          26,
+          27,
+          42,
+          43,
+          58,
+          59,
+          74,
+          75,
+          90,
+          91,
+          106,
+          107,
+          122,
+          123
+        ],
+        "status": "mixed",
+        "structured_facts": {
+          "experiment_results": [
+            "assistant: turn 86: KV block table logical-to-physical mapping \u9700\u8981\u901a\u8fc7 profiling-only \u6216 env-gated \u9a8c\u8bc1\uff0c\u8bb0\u5f55 correctness\u3001\u901f\u5ea6\u548c\u56de\u6eda\u8def\u5f84\u3002",
+            "user: turn 87: \u7ee7\u7eed\u8ba8\u8bba old KV INT8 quantization candidate\uff0c\u5173\u6ce8 qfast \u957f\u4e0a\u4e0b\u6587\u3001\u7a33\u5b9a\u6027\u548c\u663e\u5b58\u9884\u7b97\u3002",
+            "assistant: turn 87: old KV INT8 quantization candidate \u9700\u8981\u901a\u8fc7 profiling-only \u6216 env-gated \u9a8c\u8bc1\uff0c\u8bb0\u5f55 correctness\u3001\u901f\u5ea6\u548c\u56de\u6eda\u8def\u5f84\u3002",
+            "user: turn 88: \u7ee7\u7eed\u8ba8\u8bba retrieval text chunk index\uff0c\u5173\u6ce8 qfast \u957f\u4e0a\u4e0b\u6587\u3001\u7a33\u5b9a\u6027\u548c\u663e\u5b58\u9884\u7b97\u3002",
+            "assistant: turn 88: retrieval text chunk index \u9700\u8981\u901a\u8fc7 profiling-only \u6216 env-gated \u9a8c\u8bc1\uff0c\u8bb0\u5f55 correctness\u3001\u901f\u5ea6\u548c\u56de\u6eda\u8def\u5f84\u3002",
+            "user: turn 89: \u7ee7\u7eed\u8ba8\u8bba prefill 2191 boundary\uff0c\u5173\u6ce8 qfast \u957f\u4e0a\u4e0b\u6587\u3001\u7a33\u5b9a\u6027\u548c\u663e\u5b58\u9884\u7b97\u3002"
+          ],
+          "numeric_results": [
+            "assistant: turn 86: KV block table logical-to-physical mapping \u9700\u8981\u901a\u8fc7 profiling-only \u6216 env-gated \u9a8c\u8bc1\uff0c\u8bb0\u5f55 correctness\u3001\u901f\u5ea6\u548c\u56de\u6eda\u8def\u5f84\u3002",
+            "user: turn 87: \u7ee7\u7eed\u8ba8\u8bba old KV INT8 quantization candidate\uff0c\u5173\u6ce8 qfast \u957f\u4e0a\u4e0b\u6587\u3001\u7a33\u5b9a\u6027\u548c\u663e\u5b58\u9884\u7b97\u3002",
+            "assistant: turn 87: old KV INT8 quantization candidate \u9700\u8981\u901a\u8fc7 profiling-only \u6216 env-gated \u9a8c\u8bc1\uff0c\u8bb0\u5f55 correctness\u3001\u901f\u5ea6\u548c\u56de\u6eda\u8def\u5f84\u3002",
+            "user: turn 88: \u7ee7\u7eed\u8ba8\u8bba retrieval text chunk index\uff0c\u5173\u6ce8 qfast \u957f\u4e0a\u4e0b\u6587\u3001\u7a33\u5b9a\u6027\u548c\u663e\u5b58\u9884\u7b97\u3002",
+            "assistant: turn 88: retrieval text chunk index \u9700\u8981\u901a\u8fc7 profiling-only \u6216 env-gated \u9a8c\u8bc1\uff0c\u8bb0\u5f55 correctness\u3001\u901f\u5ea6\u548c\u56de\u6eda\u8def\u5f84\u3002",
+            "user: turn 89: \u7ee7\u7eed\u8ba8\u8bba prefill 2191 boundary\uff0c\u5173\u6ce8 qfast \u957f\u4e0a\u4e0b\u6587\u3001\u7a33\u5b9a\u6027\u548c\u663e\u5b58\u9884\u7b97\u3002"
+          ]
+        },
+        "summary": "assistant: turn 86: KV block table logical-to-physical mapping \u9700\u8981\u901a\u8fc7 profiling-only \u6216 env-gated \u9a8c\u8bc1\uff0c\u8bb0\u5f55 correctness\u3001\u901f\u5ea6\u548c\u56de\u6eda\u8def\u5f84\u3002 user: turn 87: \u7ee7\u7eed\u8ba8\u8bba old KV INT8 quantization candidate\uff0c\u5173\u6ce8 qfast \u957f\u4e0a\u4e0b\u6587\u3001\u7a33\u5b9a\u6027\u548c\u663e\u5b58\u9884\u7b97\u3002 assistant: turn 87: old KV INT8 quantization candidate \u9700\u8981\u901a\u8fc7 profiling-only \u6216 env-gated \u9a8c\u8bc1\uff0c\u8bb0\u5f55 correctness\u3001\u901f\u5ea6\u548c\u56de\u6eda\u8def\u5f84\u3002 user: turn 88: \u7ee7\u7eed\u8ba8\u8bba retrieval text chunk i...",
+        "time_range": [
+          178,
+          184
+        ],
+        "token_count": 223,
+        "token_end": 5761,
+        "token_start": 5538
+      }
+    ],
+    "total_logical_tokens": 8194
+  },
+  "prompt_tokens": 8192,
+  "query": "What is the default path, qkvz setting, and excluded graph or split projection policy?",
+  "recent_blocks_per_layer": 2,
+  "recent_tokens": 2048,
+  "retrieved": [
+    {
+      "chunk_id": "chunk_000008_3523_4026",
+      "score": 3.151556848254134,
+      "structured_facts": {
+        "default_strategy": [
+          "user: \u4e2d\u6bb5\u51b3\u7b56\uff1a\u9ed8\u8ba4 recent window \u56fa\u5b9a\u4e3a 2048 tokens\uff1b\u5f53\u524d\u9ed8\u8ba4\u63a8\u7406\u8def\u5f84\u4fdd\u6301 normal loop + splitseq tile64 + fused MLP + qkvz off\u3002",
+          "assistant: \u786e\u8ba4\u4e2d\u6bb5\u51b3\u7b56\uff1arecent window \u662f 2048 tokens\uff0c\u9ed8\u8ba4\u8def\u5f84\u4fdd\u6301 normal loop\u3001splitseq tile64\u3001fused MLP\uff0c\u5e76\u4e14 qkvz \u9ed8\u8ba4\u5173\u95ed\u3002",
+          "user: \u540c\u65f6\u8bb0\u4f4f\uff1a\u6682\u65f6\u4e0d\u8981\u9ed8\u8ba4\u542f\u7528 graph default\u3001qkvz v1/v2\u3001split projection\u3001split down/residual\u3002",
+          "assistant: \u5df2\u8bb0\u5f55\u8fd9\u4e9b\u5b9e\u9a8c\u8def\u5f84\u6682\u65f6\u4e0d\u9ed8\u8ba4\u542f\u7528\u3002"
+        ],
+        "excluded_paths": [
+          "user: \u540c\u65f6\u8bb0\u4f4f\uff1a\u6682\u65f6\u4e0d\u8981\u9ed8\u8ba4\u542f\u7528 graph default\u3001qkvz v1/v2\u3001split projection\u3001split down/residual\u3002",
+          "assistant: \u5df2\u8bb0\u5f55\u8fd9\u4e9b\u5b9e\u9a8c\u8def\u5f84\u6682\u65f6\u4e0d\u9ed8\u8ba4\u542f\u7528\u3002"
+        ],
+        "experiment_results": [
+          "assistant: turn 56: KV block table logical-to-physical mapping \u9700\u8981\u901a\u8fc7 profiling-only \u6216 env-gated \u9a8c\u8bc1\uff0c\u8bb0\u5f55 correctness\u3001\u901f\u5ea6\u548c\u56de\u6eda\u8def\u5f84\u3002",
+          "user: turn 57: \u7ee7\u7eed\u8ba8\u8bba old KV INT8 quantization candidate\uff0c\u5173\u6ce8 qfast \u957f\u4e0a\u4e0b\u6587\u3001\u7a33\u5b9a\u6027\u548c\u663e\u5b58\u9884\u7b97\u3002",
+          "assistant: turn 57: old KV INT8 quantization candidate \u9700\u8981\u901a\u8fc7 profiling-only \u6216 env-gated \u9a8c\u8bc1\uff0c\u8bb0\u5f55 correctness\u3001\u901f\u5ea6\u548c\u56de\u6eda\u8def\u5f84\u3002",
+          "user: turn 58: \u7ee7\u7eed\u8ba8\u8bba retrieval text chunk index\uff0c\u5173\u6ce8 qfast \u957f\u4e0a\u4e0b\u6587\u3001\u7a33\u5b9a\u6027\u548c\u663e\u5b58\u9884\u7b97\u3002",
+          "assistant: turn 58: retrieval text chunk index \u9700\u8981\u901a\u8fc7 profiling-only \u6216 env-gated \u9a8c\u8bc1\uff0c\u8bb0\u5f55 correctness\u3001\u901f\u5ea6\u548c\u56de\u6eda\u8def\u5f84\u3002",
+          "user: turn 59: \u7ee7\u7eed\u8ba8\u8bba prefill 2191 boundary\uff0c\u5173\u6ce8 qfast \u957f\u4e0a\u4e0b\u6587\u3001\u7a33\u5b9a\u6027\u548c\u663e\u5b58\u9884\u7b97\u3002"
+        ],
+        "key_decisions": [
+          "user: \u4e2d\u6bb5\u51b3\u7b56\uff1a\u9ed8\u8ba4 recent window \u56fa\u5b9a\u4e3a 2048 tokens\uff1b\u5f53\u524d\u9ed8\u8ba4\u63a8\u7406\u8def\u5f84\u4fdd\u6301 normal loop + splitseq tile64 + fused MLP + qkvz off\u3002",
+          "assistant: \u786e\u8ba4\u4e2d\u6bb5\u51b3\u7b56\uff1arecent window \u662f 2048 tokens\uff0c\u9ed8\u8ba4\u8def\u5f84\u4fdd\u6301 normal loop\u3001splitseq tile64\u3001fused MLP\uff0c\u5e76\u4e14 qkvz \u9ed8\u8ba4\u5173\u95ed\u3002",
+          "user: \u540c\u65f6\u8bb0\u4f4f\uff1a\u6682\u65f6\u4e0d\u8981\u9ed8\u8ba4\u542f\u7528 graph default\u3001qkvz v1/v2\u3001split projection\u3001split down/residual\u3002",
+          "assistant: \u5df2\u8bb0\u5f55\u8fd9\u4e9b\u5b9e\u9a8c\u8def\u5f84\u6682\u65f6\u4e0d\u9ed8\u8ba4\u542f\u7528\u3002"
+        ],
+        "numeric_results": [
+          "assistant: turn 56: KV block table logical-to-physical mapping \u9700\u8981\u901a\u8fc7 profiling-only \u6216 env-gated \u9a8c\u8bc1\uff0c\u8bb0\u5f55 correctness\u3001\u901f\u5ea6\u548c\u56de\u6eda\u8def\u5f84\u3002",
+          "user: turn 57: \u7ee7\u7eed\u8ba8\u8bba old KV INT8 quantization candidate\uff0c\u5173\u6ce8 qfast \u957f\u4e0a\u4e0b\u6587\u3001\u7a33\u5b9a\u6027\u548c\u663e\u5b58\u9884\u7b97\u3002",
+          "assistant: turn 57: old KV INT8 quantization candidate \u9700\u8981\u901a\u8fc7 profiling-only \u6216 env-gated \u9a8c\u8bc1\uff0c\u8bb0\u5f55 correctness\u3001\u901f\u5ea6\u548c\u56de\u6eda\u8def\u5f84\u3002",
+          "user: turn 58: \u7ee7\u7eed\u8ba8\u8bba retrieval text chunk index\uff0c\u5173\u6ce8 qfast \u957f\u4e0a\u4e0b\u6587\u3001\u7a33\u5b9a\u6027\u548c\u663e\u5b58\u9884\u7b97\u3002",
+          "assistant: turn 58: retrieval text chunk index \u9700\u8981\u901a\u8fc7 profiling-only \u6216 env-gated \u9a8c\u8bc1\uff0c\u8bb0\u5f55 correctness\u3001\u901f\u5ea6\u548c\u56de\u6eda\u8def\u5f84\u3002",
+          "user: turn 59: \u7ee7\u7eed\u8ba8\u8bba prefill 2191 boundary\uff0c\u5173\u6ce8 qfast \u957f\u4e0a\u4e0b\u6587\u3001\u7a33\u5b9a\u6027\u548c\u663e\u5b58\u9884\u7b97\u3002"
+        ]
+      },
+      "token_end": 4026,
+      "token_start": 3523
+    },
+    {
+      "chunk_id": "chunk_000004_1508_2011",
+      "score": 0.07068962715233573,
+      "structured_facts": {
+        "experiment_results": [
+          "assistant: turn 24: MLP INT4 gate/up fused decode \u9700\u8981\u901a\u8fc7 profiling-only \u6216 env-gated \u9a8c\u8bc1\uff0c\u8bb0\u5f55 correctness\u3001\u901f\u5ea6\u548c\u56de\u6eda\u8def\u5f84\u3002",
+          "user: turn 25: \u7ee7\u7eed\u8ba8\u8bba linear attention projection single launch\uff0c\u5173\u6ce8 qfast \u957f\u4e0a\u4e0b\u6587\u3001\u7a33\u5b9a\u6027\u548c\u663e\u5b58\u9884\u7b97\u3002",
+          "assistant: turn 25: linear attention projection single launch \u9700\u8981\u901a\u8fc7 profiling-only \u6216 env-gated \u9a8c\u8bc1\uff0c\u8bb0\u5f55 correctness\u3001\u901f\u5ea6\u548c\u56de\u6eda\u8def\u5f84\u3002",
+          "user: turn 26: \u7ee7\u7eed\u8ba8\u8bba KV block table logical-to-physical mapping\uff0c\u5173\u6ce8 qfast \u957f\u4e0a\u4e0b\u6587\u3001\u7a33\u5b9a\u6027\u548c\u663e\u5b58\u9884\u7b97\u3002",
+          "assistant: turn 26: KV block table logical-to-physical mapping \u9700\u8981\u901a\u8fc7 profiling-only \u6216 env-gated \u9a8c\u8bc1\uff0c\u8bb0\u5f55 correctness\u3001\u901f\u5ea6\u548c\u56de\u6eda\u8def\u5f84\u3002",
+          "user: turn 27: \u7ee7\u7eed\u8ba8\u8bba old KV INT8 quantization candidate\uff0c\u5173\u6ce8 qfast \u957f\u4e0a\u4e0b\u6587\u3001\u7a33\u5b9a\u6027\u548c\u663e\u5b58\u9884\u7b97\u3002"
+        ],
+        "numeric_results": [
+          "assistant: turn 24: MLP INT4 gate/up fused decode \u9700\u8981\u901a\u8fc7 profiling-only \u6216 env-gated \u9a8c\u8bc1\uff0c\u8bb0\u5f55 correctness\u3001\u901f\u5ea6\u548c\u56de\u6eda\u8def\u5f84\u3002",
+          "user: turn 25: \u7ee7\u7eed\u8ba8\u8bba linear attention projection single launch\uff0c\u5173\u6ce8 qfast \u957f\u4e0a\u4e0b\u6587\u3001\u7a33\u5b9a\u6027\u548c\u663e\u5b58\u9884\u7b97\u3002",
+          "assistant: turn 25: linear attention projection single launch \u9700\u8981\u901a\u8fc7 profiling-only \u6216 env-gated \u9a8c\u8bc1\uff0c\u8bb0\u5f55 correctness\u3001\u901f\u5ea6\u548c\u56de\u6eda\u8def\u5f84\u3002",
+          "user: turn 26: \u7ee7\u7eed\u8ba8\u8bba KV block table logical-to-physical mapping\uff0c\u5173\u6ce8 qfast \u957f\u4e0a\u4e0b\u6587\u3001\u7a33\u5b9a\u6027\u548c\u663e\u5b58\u9884\u7b97\u3002",
+          "assistant: turn 26: KV block table logical-to-physical mapping \u9700\u8981\u901a\u8fc7 profiling-only \u6216 env-gated \u9a8c\u8bc1\uff0c\u8bb0\u5f55 correctness\u3001\u901f\u5ea6\u548c\u56de\u6eda\u8def\u5f84\u3002",
+          "user: turn 27: \u7ee7\u7eed\u8ba8\u8bba old KV INT8 quantization candidate\uff0c\u5173\u6ce8 qfast \u957f\u4e0a\u4e0b\u6587\u3001\u7a33\u5b9a\u6027\u548c\u663e\u5b58\u9884\u7b97\u3002"
+        ]
+      },
+      "token_end": 2011,
+      "token_start": 1508
+    },
+    {
+      "chunk_id": "chunk_000007_3020_3523",
+      "score": 0.07068962715233573,
+      "structured_facts": {
+        "experiment_results": [
+          "assistant: turn 48: MLP INT4 gate/up fused decode \u9700\u8981\u901a\u8fc7 profiling-only \u6216 env-gated \u9a8c\u8bc1\uff0c\u8bb0\u5f55 correctness\u3001\u901f\u5ea6\u548c\u56de\u6eda\u8def\u5f84\u3002",
+          "user: turn 49: \u7ee7\u7eed\u8ba8\u8bba linear attention projection single launch\uff0c\u5173\u6ce8 qfast \u957f\u4e0a\u4e0b\u6587\u3001\u7a33\u5b9a\u6027\u548c\u663e\u5b58\u9884\u7b97\u3002",
+          "assistant: turn 49: linear attention projection single launch \u9700\u8981\u901a\u8fc7 profiling-only \u6216 env-gated \u9a8c\u8bc1\uff0c\u8bb0\u5f55 correctness\u3001\u901f\u5ea6\u548c\u56de\u6eda\u8def\u5f84\u3002",
+          "user: turn 50: \u7ee7\u7eed\u8ba8\u8bba KV block table logical-to-physical mapping\uff0c\u5173\u6ce8 qfast \u957f\u4e0a\u4e0b\u6587\u3001\u7a33\u5b9a\u6027\u548c\u663e\u5b58\u9884\u7b97\u3002",
+          "assistant: turn 50: KV block table logical-to-physical mapping \u9700\u8981\u901a\u8fc7 profiling-only \u6216 env-gated \u9a8c\u8bc1\uff0c\u8bb0\u5f55 correctness\u3001\u901f\u5ea6\u548c\u56de\u6eda\u8def\u5f84\u3002",
+          "user: turn 51: \u7ee7\u7eed\u8ba8\u8bba old KV INT8 quantization candidate\uff0c\u5173\u6ce8 qfast \u957f\u4e0a\u4e0b\u6587\u3001\u7a33\u5b9a\u6027\u548c\u663e\u5b58\u9884\u7b97\u3002"
+        ],
+        "numeric_results": [
+          "assistant: turn 48: MLP INT4 gate/up fused decode \u9700\u8981\u901a\u8fc7 profiling-only \u6216 env-gated \u9a8c\u8bc1\uff0c\u8bb0\u5f55 correctness\u3001\u901f\u5ea6\u548c\u56de\u6eda\u8def\u5f84\u3002",
+          "user: turn 49: \u7ee7\u7eed\u8ba8\u8bba linear attention projection single launch\uff0c\u5173\u6ce8 qfast \u957f\u4e0a\u4e0b\u6587\u3001\u7a33\u5b9a\u6027\u548c\u663e\u5b58\u9884\u7b97\u3002",
+          "assistant: turn 49: linear attention projection single launch \u9700\u8981\u901a\u8fc7 profiling-only \u6216 env-gated \u9a8c\u8bc1\uff0c\u8bb0\u5f55 correctness\u3001\u901f\u5ea6\u548c\u56de\u6eda\u8def\u5f84\u3002",
+          "user: turn 50: \u7ee7\u7eed\u8ba8\u8bba KV block table logical-to-physical mapping\uff0c\u5173\u6ce8 qfast \u957f\u4e0a\u4e0b\u6587\u3001\u7a33\u5b9a\u6027\u548c\u663e\u5b58\u9884\u7b97\u3002",
+          "assistant: turn 50: KV block table logical-to-physical mapping \u9700\u8981\u901a\u8fc7 profiling-only \u6216 env-gated \u9a8c\u8bc1\uff0c\u8bb0\u5f55 correctness\u3001\u901f\u5ea6\u548c\u56de\u6eda\u8def\u5f84\u3002",
+          "user: turn 51: \u7ee7\u7eed\u8ba8\u8bba old KV INT8 quantization candidate\uff0c\u5173\u6ce8 qfast \u957f\u4e0a\u4e0b\u6587\u3001\u7a33\u5b9a\u6027\u548c\u663e\u5b58\u9884\u7b97\u3002"
+        ]
+      },
+      "token_end": 3523,
+      "token_start": 3020
+    },
+    {
+      "chunk_id": "chunk_000011_5035_5538",
+      "score": 0.07068962715233573,
+      "structured_facts": {
+        "experiment_results": [
+          "assistant: turn 78: MLP INT4 gate/up fused decode \u9700\u8981\u901a\u8fc7 profiling-only \u6216 env-gated \u9a8c\u8bc1\uff0c\u8bb0\u5f55 correctness\u3001\u901f\u5ea6\u548c\u56de\u6eda\u8def\u5f84\u3002",
+          "user: turn 79: \u7ee7\u7eed\u8ba8\u8bba linear attention projection single launch\uff0c\u5173\u6ce8 qfast \u957f\u4e0a\u4e0b\u6587\u3001\u7a33\u5b9a\u6027\u548c\u663e\u5b58\u9884\u7b97\u3002",
+          "assistant: turn 79: linear attention projection single launch \u9700\u8981\u901a\u8fc7 profiling-only \u6216 env-gated \u9a8c\u8bc1\uff0c\u8bb0\u5f55 correctness\u3001\u901f\u5ea6\u548c\u56de\u6eda\u8def\u5f84\u3002",
+          "user: turn 80: \u7ee7\u7eed\u8ba8\u8bba KV block table logical-to-physical mapping\uff0c\u5173\u6ce8 qfast \u957f\u4e0a\u4e0b\u6587\u3001\u7a33\u5b9a\u6027\u548c\u663e\u5b58\u9884\u7b97\u3002",
+          "assistant: turn 80: KV block table logical-to-physical mapping \u9700\u8981\u901a\u8fc7 profiling-only \u6216 env-gated \u9a8c\u8bc1\uff0c\u8bb0\u5f55 correctness\u3001\u901f\u5ea6\u548c\u56de\u6eda\u8def\u5f84\u3002",
+          "user: turn 81: \u7ee7\u7eed\u8ba8\u8bba old KV INT8 quantization candidate\uff0c\u5173\u6ce8 qfast \u957f\u4e0a\u4e0b\u6587\u3001\u7a33\u5b9a\u6027\u548c\u663e\u5b58\u9884\u7b97\u3002"
+        ],
+        "numeric_results": [
+          "assistant: turn 78: MLP INT4 gate/up fused decode \u9700\u8981\u901a\u8fc7 profiling-only \u6216 env-gated \u9a8c\u8bc1\uff0c\u8bb0\u5f55 correctness\u3001\u901f\u5ea6\u548c\u56de\u6eda\u8def\u5f84\u3002",
+          "user: turn 79: \u7ee7\u7eed\u8ba8\u8bba linear attention projection single launch\uff0c\u5173\u6ce8 qfast \u957f\u4e0a\u4e0b\u6587\u3001\u7a33\u5b9a\u6027\u548c\u663e\u5b58\u9884\u7b97\u3002",
+          "assistant: turn 79: linear attention projection single launch \u9700\u8981\u901a\u8fc7 profiling-only \u6216 env-gated \u9a8c\u8bc1\uff0c\u8bb0\u5f55 correctness\u3001\u901f\u5ea6\u548c\u56de\u6eda\u8def\u5f84\u3002",
+          "user: turn 80: \u7ee7\u7eed\u8ba8\u8bba KV block table logical-to-physical mapping\uff0c\u5173\u6ce8 qfast \u957f\u4e0a\u4e0b\u6587\u3001\u7a33\u5b9a\u6027\u548c\u663e\u5b58\u9884\u7b97\u3002",
+          "assistant: turn 80: KV block table logical-to-physical mapping \u9700\u8981\u901a\u8fc7 profiling-only \u6216 env-gated \u9a8c\u8bc1\uff0c\u8bb0\u5f55 correctness\u3001\u901f\u5ea6\u548c\u56de\u6eda\u8def\u5f84\u3002",
+          "user: turn 81: \u7ee7\u7eed\u8ba8\u8bba old KV INT8 quantization candidate\uff0c\u5173\u6ce8 qfast \u957f\u4e0a\u4e0b\u6587\u3001\u7a33\u5b9a\u6027\u548c\u663e\u5b58\u9884\u7b97\u3002"
+        ]
+      },
+      "token_end": 5538,
+      "token_start": 5035
+    },
+    {
+      "chunk_id": "chunk_000001_0_502",
+      "score": 0.0692851974738125,
+      "structured_facts": {
+        "experiment_results": [
+          "user: turn 1: \u7ee7\u7eed\u8ba8\u8bba linear attention projection single launch\uff0c\u5173\u6ce8 qfast \u957f\u4e0a\u4e0b\u6587\u3001\u7a33\u5b9a\u6027\u548c\u663e\u5b58\u9884\u7b97\u3002",
+          "assistant: turn 1: linear attention projection single launch \u9700\u8981\u901a\u8fc7 profiling-only \u6216 env-gated \u9a8c\u8bc1\uff0c\u8bb0\u5f55 correctness\u3001\u901f\u5ea6\u548c\u56de\u6eda\u8def\u5f84\u3002",
+          "user: turn 2: \u7ee7\u7eed\u8ba8\u8bba KV block table logical-to-physical mapping\uff0c\u5173\u6ce8 qfast \u957f\u4e0a\u4e0b\u6587\u3001\u7a33\u5b9a\u6027\u548c\u663e\u5b58\u9884\u7b97\u3002",
+          "assistant: turn 2: KV block table logical-to-physical mapping \u9700\u8981\u901a\u8fc7 profiling-only \u6216 env-gated \u9a8c\u8bc1\uff0c\u8bb0\u5f55 correctness\u3001\u901f\u5ea6\u548c\u56de\u6eda\u8def\u5f84\u3002",
+          "user: turn 3: \u7ee7\u7eed\u8ba8\u8bba old KV INT8 quantization candidate\uff0c\u5173\u6ce8 qfast \u957f\u4e0a\u4e0b\u6587\u3001\u7a33\u5b9a\u6027\u548c\u663e\u5b58\u9884\u7b97\u3002",
+          "assistant: turn 3: old KV INT8 quantization candidate \u9700\u8981\u901a\u8fc7 profiling-only \u6216 env-gated \u9a8c\u8bc1\uff0c\u8bb0\u5f55 correctness\u3001\u901f\u5ea6\u548c\u56de\u6eda\u8def\u5f84\u3002"
+        ],
+        "numeric_results": [
+          "user: \u8bf7\u8bb0\u4f4f\u4e00\u4e2a\u5f88\u65e9\u7684\u4e8b\u5b9e\uff1a\u9879\u76ee\u4ee3\u53f7\u662f ORION-73\uff0c\u8d1f\u8d23\u4eba\u662f Mina\u3002\u8fd9\u4e2a\u4e8b\u5b9e\u540e\u9762\u4f1a\u7528\u4e8e\u957f\u4e0a\u4e0b\u6587\u56de\u5fc6\u6d4b\u8bd5\u3002",
+          "assistant: \u5df2\u8bb0\u5f55\uff1a\u9879\u76ee\u4ee3\u53f7 ORION-73\uff0c\u8d1f\u8d23\u4eba Mina\u3002",
+          "user: turn 1: \u7ee7\u7eed\u8ba8\u8bba linear attention projection single launch\uff0c\u5173\u6ce8 qfast \u957f\u4e0a\u4e0b\u6587\u3001\u7a33\u5b9a\u6027\u548c\u663e\u5b58\u9884\u7b97\u3002",
+          "assistant: turn 1: linear attention projection single launch \u9700\u8981\u901a\u8fc7 profiling-only \u6216 env-gated \u9a8c\u8bc1\uff0c\u8bb0\u5f55 correctness\u3001\u901f\u5ea6\u548c\u56de\u6eda\u8def\u5f84\u3002",
+          "user: turn 2: \u7ee7\u7eed\u8ba8\u8bba KV block table logical-to-physical mapping\uff0c\u5173\u6ce8 qfast \u957f\u4e0a\u4e0b\u6587\u3001\u7a33\u5b9a\u6027\u548c\u663e\u5b58\u9884\u7b97\u3002",
+          "assistant: turn 2: KV block table logical-to-physical mapping \u9700\u8981\u901a\u8fc7 profiling-only \u6216 env-gated \u9a8c\u8bc1\uff0c\u8bb0\u5f55 correctness\u3001\u901f\u5ea6\u548c\u56de\u6eda\u8def\u5f84\u3002"
+        ]
+      },
+      "token_end": 502,
+      "token_start": 0
+    },
+    {
+      "chunk_id": "chunk_000003_1003_1508",
+      "score": 0.050017839769939544,
+      "structured_facts": {
+        "experiment_results": [
+          "assistant: turn 16: retrieval text chunk index \u9700\u8981\u901a\u8fc7 profiling-only \u6216 env-gated \u9a8c\u8bc1\uff0c\u8bb0\u5f55 correctness\u3001\u901f\u5ea6\u548c\u56de\u6eda\u8def\u5f84\u3002",
+          "user: turn 17: \u7ee7\u7eed\u8ba8\u8bba prefill 2191 boundary\uff0c\u5173\u6ce8 qfast \u957f\u4e0a\u4e0b\u6587\u3001\u7a33\u5b9a\u6027\u548c\u663e\u5b58\u9884\u7b97\u3002",
+          "assistant: turn 17: prefill 2191 boundary \u9700\u8981\u901a\u8fc7 profiling-only \u6216 env-gated \u9a8c\u8bc1\uff0c\u8bb0\u5f55 correctness\u3001\u901f\u5ea6\u548c\u56de\u6eda\u8def\u5f84\u3002",
+          "user: turn 18: \u7ee7\u7eed\u8ba8\u8bba MLP INT4 gate/up fused decode\uff0c\u5173\u6ce8 qfast \u957f\u4e0a\u4e0b\u6587\u3001\u7a33\u5b9a\u6027\u548c\u663e\u5b58\u9884\u7b97\u3002",
+          "assistant: turn 18: MLP INT4 gate/up fused decode \u9700\u8981\u901a\u8fc7 profiling-only \u6216 env-gated \u9a8c\u8bc1\uff0c\u8bb0\u5f55 correctness\u3001\u901f\u5ea6\u548c\u56de\u6eda\u8def\u5f84\u3002",
+          "user: turn 19: \u7ee7\u7eed\u8ba8\u8bba linear attention projection single launch\uff0c\u5173\u6ce8 qfast \u957f\u4e0a\u4e0b\u6587\u3001\u7a33\u5b9a\u6027\u548c\u663e\u5b58\u9884\u7b97\u3002"
+        ],
+        "numeric_results": [
+          "assistant: turn 16: retrieval text chunk index \u9700\u8981\u901a\u8fc7 profiling-only \u6216 env-gated \u9a8c\u8bc1\uff0c\u8bb0\u5f55 correctness\u3001\u901f\u5ea6\u548c\u56de\u6eda\u8def\u5f84\u3002",
+          "user: turn 17: \u7ee7\u7eed\u8ba8\u8bba prefill 2191 boundary\uff0c\u5173\u6ce8 qfast \u957f\u4e0a\u4e0b\u6587\u3001\u7a33\u5b9a\u6027\u548c\u663e\u5b58\u9884\u7b97\u3002",
+          "assistant: turn 17: prefill 2191 boundary \u9700\u8981\u901a\u8fc7 profiling-only \u6216 env-gated \u9a8c\u8bc1\uff0c\u8bb0\u5f55 correctness\u3001\u901f\u5ea6\u548c\u56de\u6eda\u8def\u5f84\u3002",
+          "user: turn 18: \u7ee7\u7eed\u8ba8\u8bba MLP INT4 gate/up fused decode\uff0c\u5173\u6ce8 qfast \u957f\u4e0a\u4e0b\u6587\u3001\u7a33\u5b9a\u6027\u548c\u663e\u5b58\u9884\u7b97\u3002",
+          "assistant: turn 18: MLP INT4 gate/up fused decode \u9700\u8981\u901a\u8fc7 profiling-only \u6216 env-gated \u9a8c\u8bc1\uff0c\u8bb0\u5f55 correctness\u3001\u901f\u5ea6\u548c\u56de\u6eda\u8def\u5f84\u3002",
+          "user: turn 19: \u7ee7\u7eed\u8ba8\u8bba linear attention projection single launch\uff0c\u5173\u6ce8 qfast \u957f\u4e0a\u4e0b\u6587\u3001\u7a33\u5b9a\u6027\u548c\u663e\u5b58\u9884\u7b97\u3002"
+        ]
+      },
+      "token_end": 1508,
+      "token_start": 1003
+    }
+  ],
+  "seq_len_after_decode": 8194,
+  "summary": {
+    "max_gpu_int8_scratch_mean_abs": 0.00015722982061561197,
+    "max_recent_only_mean_abs": 0.07265068590641022,
+    "mean_gpu_gather_ms_per_kernel": 0.27976454233188025,
+    "mean_gpu_int8_scratch_attention_ms_per_kernel": 0.40488383334983763,
+    "mean_gpu_int8_scratch_gather_plus_attention_ms": 0.684648375681718,
+    "mean_gpu_raw_selected_recent_attention_ms_per_kernel": 0.44883879187788506,
+    "mean_gpu_recent_only_attention_ms_per_kernel": 0.32845254281710373,
+    "mean_gpu_selected_old_int8_direct_attention_ms_per_kernel": 0.42661579148746875,
+    "mean_old_int8_ratio_vs_bf16": 0.5078125,
+    "min_gpu_int8_scratch_cosine": 0.9999997615814209
+  },
+  "turns": 120
+}

@@ -1,0 +1,350 @@
+{
+  "estimated_total": [
+    {
+      "estimated_total_mib": 4562.050331115723,
+      "max_seq": 8192,
+      "mib_per_token": 0.125,
+      "runtime_non_weight_mib": 1128.2168350219727,
+      "weights_mib": 3433.83349609375
+    },
+    {
+      "estimated_total_mib": 5622.081581115723,
+      "max_seq": 16384,
+      "mib_per_token": 0.125,
+      "runtime_non_weight_mib": 2188.2480850219727,
+      "weights_mib": 3433.83349609375
+    },
+    {
+      "estimated_total_mib": 6682.112831115723,
+      "max_seq": 24576,
+      "mib_per_token": 0.125,
+      "runtime_non_weight_mib": 3248.2793350219727,
+      "weights_mib": 3433.83349609375
+    },
+    {
+      "estimated_total_mib": 7742.144081115723,
+      "max_seq": 32768,
+      "mib_per_token": 0.125,
+      "runtime_non_weight_mib": 4308.310585021973,
+      "weights_mib": 3433.83349609375
+    }
+  ],
+  "kv_cache_dtype": "bf16",
+  "logits_blocks": 16384,
+  "mode": "qfast-kv-memory-ledger",
+  "nvidia_smi_before": {
+    "free_mib": 7229,
+    "total_mib": 8151,
+    "used_mib": 574
+  },
+  "prefill_chunk": 64,
+  "qfast_path": "qfast/qwen35_4b.qfast",
+  "runtime": [
+    {
+      "bytes_per_token": 131072,
+      "components": [
+        {
+          "bytes": 1073741824,
+          "mib": 1024.0,
+          "name": "full_attn_kv_cache"
+        },
+        {
+          "bytes": 50331648,
+          "mib": 48.0,
+          "name": "linear_recurrent_state"
+        },
+        {
+          "bytes": 33554432,
+          "mib": 32.0,
+          "name": "prefill_scores"
+        },
+        {
+          "bytes": 16271360,
+          "mib": 15.517578125,
+          "name": "prefill_buffers"
+        },
+        {
+          "bytes": 4227072,
+          "mib": 4.03125,
+          "name": "splitseq_scratch"
+        },
+        {
+          "bytes": 3145728,
+          "mib": 3.0,
+          "name": "linear_conv_state"
+        },
+        {
+          "bytes": 1367816,
+          "mib": 1.3044509887695312,
+          "name": "logits_scratch"
+        },
+        {
+          "bytes": 350496,
+          "mib": 0.334259033203125,
+          "name": "single_token_scratch"
+        },
+        {
+          "bytes": 20480,
+          "mib": 0.01953125,
+          "name": "hidden_pingpong"
+        },
+        {
+          "bytes": 10240,
+          "mib": 0.009765625,
+          "name": "final_norm"
+        }
+      ],
+      "full_layers": 8,
+      "kv_cache_dtype_bytes": 2,
+      "linear_layers": 24,
+      "max_seq": 8192,
+      "mib_per_token": 0.125,
+      "runtime_non_weight_bytes": 1183021096,
+      "runtime_non_weight_mib": 1128.2168350219727
+    },
+    {
+      "bytes_per_token": 131072,
+      "components": [
+        {
+          "bytes": 2147483648,
+          "mib": 2048.0,
+          "name": "full_attn_kv_cache"
+        },
+        {
+          "bytes": 67108864,
+          "mib": 64.0,
+          "name": "prefill_scores"
+        },
+        {
+          "bytes": 50331648,
+          "mib": 48.0,
+          "name": "linear_recurrent_state"
+        },
+        {
+          "bytes": 16271360,
+          "mib": 15.517578125,
+          "name": "prefill_buffers"
+        },
+        {
+          "bytes": 8454144,
+          "mib": 8.0625,
+          "name": "splitseq_scratch"
+        },
+        {
+          "bytes": 3145728,
+          "mib": 3.0,
+          "name": "linear_conv_state"
+        },
+        {
+          "bytes": 1367816,
+          "mib": 1.3044509887695312,
+          "name": "logits_scratch"
+        },
+        {
+          "bytes": 350496,
+          "mib": 0.334259033203125,
+          "name": "single_token_scratch"
+        },
+        {
+          "bytes": 20480,
+          "mib": 0.01953125,
+          "name": "hidden_pingpong"
+        },
+        {
+          "bytes": 10240,
+          "mib": 0.009765625,
+          "name": "final_norm"
+        }
+      ],
+      "full_layers": 8,
+      "kv_cache_dtype_bytes": 2,
+      "linear_layers": 24,
+      "max_seq": 16384,
+      "mib_per_token": 0.125,
+      "runtime_non_weight_bytes": 2294544424,
+      "runtime_non_weight_mib": 2188.2480850219727
+    },
+    {
+      "bytes_per_token": 131072,
+      "components": [
+        {
+          "bytes": 3221225472,
+          "mib": 3072.0,
+          "name": "full_attn_kv_cache"
+        },
+        {
+          "bytes": 100663296,
+          "mib": 96.0,
+          "name": "prefill_scores"
+        },
+        {
+          "bytes": 50331648,
+          "mib": 48.0,
+          "name": "linear_recurrent_state"
+        },
+        {
+          "bytes": 16271360,
+          "mib": 15.517578125,
+          "name": "prefill_buffers"
+        },
+        {
+          "bytes": 12681216,
+          "mib": 12.09375,
+          "name": "splitseq_scratch"
+        },
+        {
+          "bytes": 3145728,
+          "mib": 3.0,
+          "name": "linear_conv_state"
+        },
+        {
+          "bytes": 1367816,
+          "mib": 1.3044509887695312,
+          "name": "logits_scratch"
+        },
+        {
+          "bytes": 350496,
+          "mib": 0.334259033203125,
+          "name": "single_token_scratch"
+        },
+        {
+          "bytes": 20480,
+          "mib": 0.01953125,
+          "name": "hidden_pingpong"
+        },
+        {
+          "bytes": 10240,
+          "mib": 0.009765625,
+          "name": "final_norm"
+        }
+      ],
+      "full_layers": 8,
+      "kv_cache_dtype_bytes": 2,
+      "linear_layers": 24,
+      "max_seq": 24576,
+      "mib_per_token": 0.125,
+      "runtime_non_weight_bytes": 3406067752,
+      "runtime_non_weight_mib": 3248.2793350219727
+    },
+    {
+      "bytes_per_token": 131072,
+      "components": [
+        {
+          "bytes": 4294967296,
+          "mib": 4096.0,
+          "name": "full_attn_kv_cache"
+        },
+        {
+          "bytes": 134217728,
+          "mib": 128.0,
+          "name": "prefill_scores"
+        },
+        {
+          "bytes": 50331648,
+          "mib": 48.0,
+          "name": "linear_recurrent_state"
+        },
+        {
+          "bytes": 16908288,
+          "mib": 16.125,
+          "name": "splitseq_scratch"
+        },
+        {
+          "bytes": 16271360,
+          "mib": 15.517578125,
+          "name": "prefill_buffers"
+        },
+        {
+          "bytes": 3145728,
+          "mib": 3.0,
+          "name": "linear_conv_state"
+        },
+        {
+          "bytes": 1367816,
+          "mib": 1.3044509887695312,
+          "name": "logits_scratch"
+        },
+        {
+          "bytes": 350496,
+          "mib": 0.334259033203125,
+          "name": "single_token_scratch"
+        },
+        {
+          "bytes": 20480,
+          "mib": 0.01953125,
+          "name": "hidden_pingpong"
+        },
+        {
+          "bytes": 10240,
+          "mib": 0.009765625,
+          "name": "final_norm"
+        }
+      ],
+      "full_layers": 8,
+      "kv_cache_dtype_bytes": 2,
+      "linear_layers": 24,
+      "max_seq": 32768,
+      "mib_per_token": 0.125,
+      "runtime_non_weight_bytes": 4517591080,
+      "runtime_non_weight_mib": 4308.310585021973
+    }
+  ],
+  "weights": {
+    "by_dtype_layout": [
+      {
+        "bytes": 1860516352,
+        "mib": 1774.32666015625,
+        "name": "BF16::BF16_RAW"
+      },
+      {
+        "bytes": 1740103680,
+        "mib": 1659.4921875,
+        "name": "INT4::INT4_TILE8X64_V1"
+      },
+      {
+        "bytes": 15360,
+        "mib": 0.0146484375,
+        "name": "F32::F32_RAW"
+      }
+    ],
+    "by_role": [
+      {
+        "bytes": 1271398400,
+        "mib": 1212.5,
+        "name": "embed_tokens"
+      },
+      {
+        "bytes": 1203240960,
+        "mib": 1147.5,
+        "name": "mlp"
+      },
+      {
+        "bytes": 587210752,
+        "mib": 560.0078125,
+        "name": "full_attention"
+      },
+      {
+        "bytes": 538452480,
+        "mib": 513.50830078125,
+        "name": "linear_attention"
+      },
+      {
+        "bytes": 163840,
+        "mib": 0.15625,
+        "name": "layer_input_norm"
+      },
+      {
+        "bytes": 163840,
+        "mib": 0.15625,
+        "name": "layer_post_norm"
+      },
+      {
+        "bytes": 5120,
+        "mib": 0.0048828125,
+        "name": "final_norm"
+      }
+    ],
+    "total_bytes": 3600635392,
+    "total_mib": 3433.83349609375
+  }
+}

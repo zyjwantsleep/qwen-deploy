@@ -1,0 +1,848 @@
+{
+  "mode": "long-context-generation-ab",
+  "turns": 180,
+  "recent_tokens": 2048,
+  "chunk_tokens": 512,
+  "top_k": 6,
+  "max_prompt_tokens": 6144,
+  "modes": [
+    "recent_only",
+    "retrieved_text",
+    "selected_scratch",
+    "retrieved_plus_selected_scratch"
+  ],
+  "questions": [
+    "old_fact"
+  ],
+  "rows": [
+    {
+      "name": "old_fact",
+      "kind": "very_old_fact",
+      "mode": "recent_only",
+      "question": "最开始我埋下的项目代号是什么？负责人是谁？只回答这两个事实。",
+      "expected_terms": [
+        "orion-73",
+        "mina"
+      ],
+      "prompt_tokens": 2279,
+      "generation_cap_remaining_tokens": 32,
+      "generated_tokens": 32,
+      "ended_by_eos": false,
+      "prefill_seconds": 32.88746366900159,
+      "decode_seconds": 0.8610188180027762,
+      "decode_ms_per_token": 26.906838062586758,
+      "prompt_evidence": {
+        "hits": {
+          "orion-73": false,
+          "mina": false
+        },
+        "hit_count": 0,
+        "total": 2
+      },
+      "answer_quality": {
+        "hits": {
+          "orion-73": false,
+          "mina": false
+        },
+        "hit_count": 0,
+        "total": 2
+      },
+      "answer_raw": "<think>\n\n</think>\n\n根据提供的上下文，**没有提及**任何具体的“项目代号”或“负责人”信息。上下文仅包含一系列关于技术实现细节",
+      "answer": "<think>\n\n</think>\n\n根据提供的上下文，**没有提及**任何具体的“项目代号”或“负责人”信息。上下文仅包含一系列关于技术实现细节",
+      "plan": {
+        "prompt_tokens_est": 2279,
+        "recent_tokens_est": 2031,
+        "retrieved_tokens_est": 0,
+        "selected_scratch_tokens_est": 0,
+        "archived_chunk_count": 20,
+        "retrieved": [
+          {
+            "chunk_id": "chunk_000001_0_502",
+            "score": 13.07337940175774,
+            "token_start": 0,
+            "token_end": 502,
+            "structured_facts": {
+              "experiment_results": [
+                "user: turn 1: 继续讨论 linear attention projection single launch，关注 qfast 长上下文、稳定性和显存预算。",
+                "assistant: turn 1: linear attention projection single launch 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。",
+                "user: turn 2: 继续讨论 KV block table logical-to-physical mapping，关注 qfast 长上下文、稳定性和显存预算。",
+                "assistant: turn 2: KV block table logical-to-physical mapping 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。",
+                "user: turn 3: 继续讨论 old KV INT8 quantization candidate，关注 qfast 长上下文、稳定性和显存预算。",
+                "assistant: turn 3: old KV INT8 quantization candidate 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。"
+              ],
+              "numeric_results": [
+                "user: 请记住一个很早的事实：项目代号是 ORION-73，负责人是 Mina。这个事实后面会用于长上下文回忆测试。",
+                "assistant: 已记录：项目代号 ORION-73，负责人 Mina。",
+                "user: turn 1: 继续讨论 linear attention projection single launch，关注 qfast 长上下文、稳定性和显存预算。",
+                "assistant: turn 1: linear attention projection single launch 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。",
+                "user: turn 2: 继续讨论 KV block table logical-to-physical mapping，关注 qfast 长上下文、稳定性和显存预算。",
+                "assistant: turn 2: KV block table logical-to-physical mapping 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。"
+              ]
+            }
+          },
+          {
+            "chunk_id": "chunk_000012_5539_6042",
+            "score": 2.217275115062376,
+            "token_start": 5539,
+            "token_end": 6042,
+            "structured_facts": {
+              "key_decisions": [
+                "user: 中段决策：默认 recent window 固定为 2048 tokens；当前默认推理路径保持 normal loop + splitseq tile64 + fused MLP + qkvz off。",
+                "assistant: 确认中段决策：recent window 是 2048 tokens，默认路径保持 normal loop、splitseq tile64、fused MLP，并且 qkvz 默认关闭。",
+                "user: 同时记住：暂时不要默认启用 graph default、qkvz v1/v2、split projection、split down/residual。",
+                "assistant: 已记录这些实验路径暂时不默认启用。"
+              ],
+              "default_strategy": [
+                "user: 中段决策：默认 recent window 固定为 2048 tokens；当前默认推理路径保持 normal loop + splitseq tile64 + fused MLP + qkvz off。",
+                "assistant: 确认中段决策：recent window 是 2048 tokens，默认路径保持 normal loop、splitseq tile64、fused MLP，并且 qkvz 默认关闭。",
+                "user: 同时记住：暂时不要默认启用 graph default、qkvz v1/v2、split projection、split down/residual。",
+                "assistant: 已记录这些实验路径暂时不默认启用。"
+              ],
+              "excluded_paths": [
+                "user: 同时记住：暂时不要默认启用 graph default、qkvz v1/v2、split projection、split down/residual。",
+                "assistant: 已记录这些实验路径暂时不默认启用。"
+              ],
+              "experiment_results": [
+                "assistant: turn 88: retrieval text chunk index 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。",
+                "user: turn 89: 继续讨论 prefill 2191 boundary，关注 qfast 长上下文、稳定性和显存预算。",
+                "assistant: turn 89: prefill 2191 boundary 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。",
+                "user: turn 90: 继续讨论 MLP INT4 gate/up fused decode，关注 qfast 长上下文、稳定性和显存预算。",
+                "assistant: turn 90: MLP INT4 gate/up fused decode 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。",
+                "user: turn 91: 继续讨论 linear attention projection single launch，关注 qfast 长上下文、稳定性和显存预算。"
+              ],
+              "numeric_results": [
+                "assistant: turn 88: retrieval text chunk index 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。",
+                "user: turn 89: 继续讨论 prefill 2191 boundary，关注 qfast 长上下文、稳定性和显存预算。",
+                "assistant: turn 89: prefill 2191 boundary 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。",
+                "user: 中段决策：默认 recent window 固定为 2048 tokens；当前默认推理路径保持 normal loop + splitseq tile64 + fused MLP + qkvz off。",
+                "assistant: 确认中段决策：recent window 是 2048 tokens，默认路径保持 normal loop、splitseq tile64、fused MLP，并且 qkvz 默认关闭。",
+                "user: turn 90: 继续讨论 MLP INT4 gate/up fused decode，关注 qfast 长上下文、稳定性和显存预算。"
+              ]
+            }
+          },
+          {
+            "chunk_id": "chunk_000003_1003_1508",
+            "score": 0.03536494850155209,
+            "token_start": 1003,
+            "token_end": 1508,
+            "structured_facts": {
+              "experiment_results": [
+                "assistant: turn 16: retrieval text chunk index 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。",
+                "user: turn 17: 继续讨论 prefill 2191 boundary，关注 qfast 长上下文、稳定性和显存预算。",
+                "assistant: turn 17: prefill 2191 boundary 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。",
+                "user: turn 18: 继续讨论 MLP INT4 gate/up fused decode，关注 qfast 长上下文、稳定性和显存预算。",
+                "assistant: turn 18: MLP INT4 gate/up fused decode 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。",
+                "user: turn 19: 继续讨论 linear attention projection single launch，关注 qfast 长上下文、稳定性和显存预算。"
+              ],
+              "numeric_results": [
+                "assistant: turn 16: retrieval text chunk index 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。",
+                "user: turn 17: 继续讨论 prefill 2191 boundary，关注 qfast 长上下文、稳定性和显存预算。",
+                "assistant: turn 17: prefill 2191 boundary 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。",
+                "user: turn 18: 继续讨论 MLP INT4 gate/up fused decode，关注 qfast 长上下文、稳定性和显存预算。",
+                "assistant: turn 18: MLP INT4 gate/up fused decode 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。",
+                "user: turn 19: 继续讨论 linear attention projection single launch，关注 qfast 长上下文、稳定性和显存预算。"
+              ]
+            }
+          },
+          {
+            "chunk_id": "chunk_000006_2515_3020",
+            "score": 0.03536494850155209,
+            "token_start": 2515,
+            "token_end": 3020,
+            "structured_facts": {
+              "experiment_results": [
+                "assistant: turn 40: retrieval text chunk index 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。",
+                "user: turn 41: 继续讨论 prefill 2191 boundary，关注 qfast 长上下文、稳定性和显存预算。",
+                "assistant: turn 41: prefill 2191 boundary 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。",
+                "user: turn 42: 继续讨论 MLP INT4 gate/up fused decode，关注 qfast 长上下文、稳定性和显存预算。",
+                "assistant: turn 42: MLP INT4 gate/up fused decode 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。",
+                "user: turn 43: 继续讨论 linear attention projection single launch，关注 qfast 长上下文、稳定性和显存预算。"
+              ],
+              "numeric_results": [
+                "assistant: turn 40: retrieval text chunk index 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。",
+                "user: turn 41: 继续讨论 prefill 2191 boundary，关注 qfast 长上下文、稳定性和显存预算。",
+                "assistant: turn 41: prefill 2191 boundary 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。",
+                "user: turn 42: 继续讨论 MLP INT4 gate/up fused decode，关注 qfast 长上下文、稳定性和显存预算。",
+                "assistant: turn 42: MLP INT4 gate/up fused decode 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。",
+                "user: turn 43: 继续讨论 linear attention projection single launch，关注 qfast 长上下文、稳定性和显存预算。"
+              ]
+            }
+          },
+          {
+            "chunk_id": "chunk_000009_4027_4532",
+            "score": 0.03536494850155209,
+            "token_start": 4027,
+            "token_end": 4532,
+            "structured_facts": {
+              "experiment_results": [
+                "assistant: turn 64: retrieval text chunk index 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。",
+                "user: turn 65: 继续讨论 prefill 2191 boundary，关注 qfast 长上下文、稳定性和显存预算。",
+                "assistant: turn 65: prefill 2191 boundary 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。",
+                "user: turn 66: 继续讨论 MLP INT4 gate/up fused decode，关注 qfast 长上下文、稳定性和显存预算。",
+                "assistant: turn 66: MLP INT4 gate/up fused decode 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。",
+                "user: turn 67: 继续讨论 linear attention projection single launch，关注 qfast 长上下文、稳定性和显存预算。"
+              ],
+              "numeric_results": [
+                "assistant: turn 64: retrieval text chunk index 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。",
+                "user: turn 65: 继续讨论 prefill 2191 boundary，关注 qfast 长上下文、稳定性和显存预算。",
+                "assistant: turn 65: prefill 2191 boundary 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。",
+                "user: turn 66: 继续讨论 MLP INT4 gate/up fused decode，关注 qfast 长上下文、稳定性和显存预算。",
+                "assistant: turn 66: MLP INT4 gate/up fused decode 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。",
+                "user: turn 67: 继续讨论 linear attention projection single launch，关注 qfast 长上下文、稳定性和显存预算。"
+              ]
+            }
+          },
+          {
+            "chunk_id": "chunk_000013_6042_6552",
+            "score": 0.03536494850155209,
+            "token_start": 6042,
+            "token_end": 6552,
+            "structured_facts": {
+              "experiment_results": [
+                "assistant: turn 94: retrieval text chunk index 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。",
+                "user: turn 95: 继续讨论 prefill 2191 boundary，关注 qfast 长上下文、稳定性和显存预算。",
+                "assistant: turn 95: prefill 2191 boundary 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。",
+                "user: turn 96: 继续讨论 MLP INT4 gate/up fused decode，关注 qfast 长上下文、稳定性和显存预算。",
+                "assistant: turn 96: MLP INT4 gate/up fused decode 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。",
+                "user: turn 97: 继续讨论 linear attention projection single launch，关注 qfast 长上下文、稳定性和显存预算。"
+              ],
+              "numeric_results": [
+                "assistant: turn 94: retrieval text chunk index 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。",
+                "user: turn 95: 继续讨论 prefill 2191 boundary，关注 qfast 长上下文、稳定性和显存预算。",
+                "assistant: turn 95: prefill 2191 boundary 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。",
+                "user: turn 96: 继续讨论 MLP INT4 gate/up fused decode，关注 qfast 长上下文、稳定性和显存预算。",
+                "assistant: turn 96: MLP INT4 gate/up fused decode 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。",
+                "user: turn 97: 继续讨论 linear attention projection single launch，关注 qfast 长上下文、稳定性和显存预算。"
+              ]
+            }
+          }
+        ]
+      },
+      "failed": false,
+      "note": "modes selected_scratch / retrieved_plus_selected_scratch are prompt-proxy upper bounds; the production runtime does not yet inject selected-old KV blocks into attention."
+    },
+    {
+      "name": "old_fact",
+      "kind": "very_old_fact",
+      "mode": "retrieved_text",
+      "question": "最开始我埋下的项目代号是什么？负责人是谁？只回答这两个事实。",
+      "expected_terms": [
+        "orion-73",
+        "mina"
+      ],
+      "prompt_tokens": 6135,
+      "generation_cap_remaining_tokens": 32,
+      "generated_tokens": 18,
+      "ended_by_eos": true,
+      "prefill_seconds": 145.74372932499682,
+      "decode_seconds": 0.5447223689989187,
+      "decode_ms_per_token": 30.26235383327326,
+      "prompt_evidence": {
+        "hits": {
+          "orion-73": true,
+          "mina": true
+        },
+        "hit_count": 2,
+        "total": 2
+      },
+      "answer_quality": {
+        "hits": {
+          "orion-73": true,
+          "mina": true
+        },
+        "hit_count": 2,
+        "total": 2
+      },
+      "answer_raw": "<think>\n\n</think>\n\n项目代号是 ORION-73，负责人是 Mina。",
+      "answer": "<think>\n\n</think>\n\n项目代号是 ORION-73，负责人是 Mina。",
+      "plan": {
+        "prompt_tokens_est": 6135,
+        "recent_tokens_est": 2031,
+        "retrieved_tokens_est": 3251,
+        "selected_scratch_tokens_est": 0,
+        "archived_chunk_count": 20,
+        "retrieved": [
+          {
+            "chunk_id": "chunk_000001_0_502",
+            "score": 13.07337940175774,
+            "token_start": 0,
+            "token_end": 502,
+            "structured_facts": {
+              "experiment_results": [
+                "user: turn 1: 继续讨论 linear attention projection single launch，关注 qfast 长上下文、稳定性和显存预算。",
+                "assistant: turn 1: linear attention projection single launch 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。",
+                "user: turn 2: 继续讨论 KV block table logical-to-physical mapping，关注 qfast 长上下文、稳定性和显存预算。",
+                "assistant: turn 2: KV block table logical-to-physical mapping 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。",
+                "user: turn 3: 继续讨论 old KV INT8 quantization candidate，关注 qfast 长上下文、稳定性和显存预算。",
+                "assistant: turn 3: old KV INT8 quantization candidate 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。"
+              ],
+              "numeric_results": [
+                "user: 请记住一个很早的事实：项目代号是 ORION-73，负责人是 Mina。这个事实后面会用于长上下文回忆测试。",
+                "assistant: 已记录：项目代号 ORION-73，负责人 Mina。",
+                "user: turn 1: 继续讨论 linear attention projection single launch，关注 qfast 长上下文、稳定性和显存预算。",
+                "assistant: turn 1: linear attention projection single launch 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。",
+                "user: turn 2: 继续讨论 KV block table logical-to-physical mapping，关注 qfast 长上下文、稳定性和显存预算。",
+                "assistant: turn 2: KV block table logical-to-physical mapping 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。"
+              ]
+            }
+          },
+          {
+            "chunk_id": "chunk_000012_5539_6042",
+            "score": 2.217275115062376,
+            "token_start": 5539,
+            "token_end": 6042,
+            "structured_facts": {
+              "key_decisions": [
+                "user: 中段决策：默认 recent window 固定为 2048 tokens；当前默认推理路径保持 normal loop + splitseq tile64 + fused MLP + qkvz off。",
+                "assistant: 确认中段决策：recent window 是 2048 tokens，默认路径保持 normal loop、splitseq tile64、fused MLP，并且 qkvz 默认关闭。",
+                "user: 同时记住：暂时不要默认启用 graph default、qkvz v1/v2、split projection、split down/residual。",
+                "assistant: 已记录这些实验路径暂时不默认启用。"
+              ],
+              "default_strategy": [
+                "user: 中段决策：默认 recent window 固定为 2048 tokens；当前默认推理路径保持 normal loop + splitseq tile64 + fused MLP + qkvz off。",
+                "assistant: 确认中段决策：recent window 是 2048 tokens，默认路径保持 normal loop、splitseq tile64、fused MLP，并且 qkvz 默认关闭。",
+                "user: 同时记住：暂时不要默认启用 graph default、qkvz v1/v2、split projection、split down/residual。",
+                "assistant: 已记录这些实验路径暂时不默认启用。"
+              ],
+              "excluded_paths": [
+                "user: 同时记住：暂时不要默认启用 graph default、qkvz v1/v2、split projection、split down/residual。",
+                "assistant: 已记录这些实验路径暂时不默认启用。"
+              ],
+              "experiment_results": [
+                "assistant: turn 88: retrieval text chunk index 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。",
+                "user: turn 89: 继续讨论 prefill 2191 boundary，关注 qfast 长上下文、稳定性和显存预算。",
+                "assistant: turn 89: prefill 2191 boundary 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。",
+                "user: turn 90: 继续讨论 MLP INT4 gate/up fused decode，关注 qfast 长上下文、稳定性和显存预算。",
+                "assistant: turn 90: MLP INT4 gate/up fused decode 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。",
+                "user: turn 91: 继续讨论 linear attention projection single launch，关注 qfast 长上下文、稳定性和显存预算。"
+              ],
+              "numeric_results": [
+                "assistant: turn 88: retrieval text chunk index 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。",
+                "user: turn 89: 继续讨论 prefill 2191 boundary，关注 qfast 长上下文、稳定性和显存预算。",
+                "assistant: turn 89: prefill 2191 boundary 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。",
+                "user: 中段决策：默认 recent window 固定为 2048 tokens；当前默认推理路径保持 normal loop + splitseq tile64 + fused MLP + qkvz off。",
+                "assistant: 确认中段决策：recent window 是 2048 tokens，默认路径保持 normal loop、splitseq tile64、fused MLP，并且 qkvz 默认关闭。",
+                "user: turn 90: 继续讨论 MLP INT4 gate/up fused decode，关注 qfast 长上下文、稳定性和显存预算。"
+              ]
+            }
+          },
+          {
+            "chunk_id": "chunk_000003_1003_1508",
+            "score": 0.03536494850155209,
+            "token_start": 1003,
+            "token_end": 1508,
+            "structured_facts": {
+              "experiment_results": [
+                "assistant: turn 16: retrieval text chunk index 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。",
+                "user: turn 17: 继续讨论 prefill 2191 boundary，关注 qfast 长上下文、稳定性和显存预算。",
+                "assistant: turn 17: prefill 2191 boundary 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。",
+                "user: turn 18: 继续讨论 MLP INT4 gate/up fused decode，关注 qfast 长上下文、稳定性和显存预算。",
+                "assistant: turn 18: MLP INT4 gate/up fused decode 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。",
+                "user: turn 19: 继续讨论 linear attention projection single launch，关注 qfast 长上下文、稳定性和显存预算。"
+              ],
+              "numeric_results": [
+                "assistant: turn 16: retrieval text chunk index 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。",
+                "user: turn 17: 继续讨论 prefill 2191 boundary，关注 qfast 长上下文、稳定性和显存预算。",
+                "assistant: turn 17: prefill 2191 boundary 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。",
+                "user: turn 18: 继续讨论 MLP INT4 gate/up fused decode，关注 qfast 长上下文、稳定性和显存预算。",
+                "assistant: turn 18: MLP INT4 gate/up fused decode 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。",
+                "user: turn 19: 继续讨论 linear attention projection single launch，关注 qfast 长上下文、稳定性和显存预算。"
+              ]
+            }
+          },
+          {
+            "chunk_id": "chunk_000006_2515_3020",
+            "score": 0.03536494850155209,
+            "token_start": 2515,
+            "token_end": 3020,
+            "structured_facts": {
+              "experiment_results": [
+                "assistant: turn 40: retrieval text chunk index 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。",
+                "user: turn 41: 继续讨论 prefill 2191 boundary，关注 qfast 长上下文、稳定性和显存预算。",
+                "assistant: turn 41: prefill 2191 boundary 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。",
+                "user: turn 42: 继续讨论 MLP INT4 gate/up fused decode，关注 qfast 长上下文、稳定性和显存预算。",
+                "assistant: turn 42: MLP INT4 gate/up fused decode 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。",
+                "user: turn 43: 继续讨论 linear attention projection single launch，关注 qfast 长上下文、稳定性和显存预算。"
+              ],
+              "numeric_results": [
+                "assistant: turn 40: retrieval text chunk index 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。",
+                "user: turn 41: 继续讨论 prefill 2191 boundary，关注 qfast 长上下文、稳定性和显存预算。",
+                "assistant: turn 41: prefill 2191 boundary 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。",
+                "user: turn 42: 继续讨论 MLP INT4 gate/up fused decode，关注 qfast 长上下文、稳定性和显存预算。",
+                "assistant: turn 42: MLP INT4 gate/up fused decode 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。",
+                "user: turn 43: 继续讨论 linear attention projection single launch，关注 qfast 长上下文、稳定性和显存预算。"
+              ]
+            }
+          },
+          {
+            "chunk_id": "chunk_000009_4027_4532",
+            "score": 0.03536494850155209,
+            "token_start": 4027,
+            "token_end": 4532,
+            "structured_facts": {
+              "experiment_results": [
+                "assistant: turn 64: retrieval text chunk index 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。",
+                "user: turn 65: 继续讨论 prefill 2191 boundary，关注 qfast 长上下文、稳定性和显存预算。",
+                "assistant: turn 65: prefill 2191 boundary 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。",
+                "user: turn 66: 继续讨论 MLP INT4 gate/up fused decode，关注 qfast 长上下文、稳定性和显存预算。",
+                "assistant: turn 66: MLP INT4 gate/up fused decode 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。",
+                "user: turn 67: 继续讨论 linear attention projection single launch，关注 qfast 长上下文、稳定性和显存预算。"
+              ],
+              "numeric_results": [
+                "assistant: turn 64: retrieval text chunk index 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。",
+                "user: turn 65: 继续讨论 prefill 2191 boundary，关注 qfast 长上下文、稳定性和显存预算。",
+                "assistant: turn 65: prefill 2191 boundary 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。",
+                "user: turn 66: 继续讨论 MLP INT4 gate/up fused decode，关注 qfast 长上下文、稳定性和显存预算。",
+                "assistant: turn 66: MLP INT4 gate/up fused decode 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。",
+                "user: turn 67: 继续讨论 linear attention projection single launch，关注 qfast 长上下文、稳定性和显存预算。"
+              ]
+            }
+          },
+          {
+            "chunk_id": "chunk_000013_6042_6552",
+            "score": 0.03536494850155209,
+            "token_start": 6042,
+            "token_end": 6552,
+            "structured_facts": {
+              "experiment_results": [
+                "assistant: turn 94: retrieval text chunk index 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。",
+                "user: turn 95: 继续讨论 prefill 2191 boundary，关注 qfast 长上下文、稳定性和显存预算。",
+                "assistant: turn 95: prefill 2191 boundary 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。",
+                "user: turn 96: 继续讨论 MLP INT4 gate/up fused decode，关注 qfast 长上下文、稳定性和显存预算。",
+                "assistant: turn 96: MLP INT4 gate/up fused decode 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。",
+                "user: turn 97: 继续讨论 linear attention projection single launch，关注 qfast 长上下文、稳定性和显存预算。"
+              ],
+              "numeric_results": [
+                "assistant: turn 94: retrieval text chunk index 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。",
+                "user: turn 95: 继续讨论 prefill 2191 boundary，关注 qfast 长上下文、稳定性和显存预算。",
+                "assistant: turn 95: prefill 2191 boundary 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。",
+                "user: turn 96: 继续讨论 MLP INT4 gate/up fused decode，关注 qfast 长上下文、稳定性和显存预算。",
+                "assistant: turn 96: MLP INT4 gate/up fused decode 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。",
+                "user: turn 97: 继续讨论 linear attention projection single launch，关注 qfast 长上下文、稳定性和显存预算。"
+              ]
+            }
+          }
+        ]
+      },
+      "failed": false,
+      "note": "modes selected_scratch / retrieved_plus_selected_scratch are prompt-proxy upper bounds; the production runtime does not yet inject selected-old KV blocks into attention."
+    },
+    {
+      "name": "old_fact",
+      "kind": "very_old_fact",
+      "mode": "selected_scratch",
+      "question": "最开始我埋下的项目代号是什么？负责人是谁？只回答这两个事实。",
+      "expected_terms": [
+        "orion-73",
+        "mina"
+      ],
+      "prompt_tokens": 6121,
+      "generation_cap_remaining_tokens": 32,
+      "generated_tokens": 32,
+      "ended_by_eos": false,
+      "prefill_seconds": 155.38919681000698,
+      "decode_seconds": 1.0043328200117685,
+      "decode_ms_per_token": 31.385400625367765,
+      "prompt_evidence": {
+        "hits": {
+          "orion-73": true,
+          "mina": true
+        },
+        "hit_count": 2,
+        "total": 2
+      },
+      "answer_quality": {
+        "hits": {
+          "orion-73": true,
+          "mina": false
+        },
+        "hit_count": 1,
+        "total": 2
+      },
+      "answer_raw": "<think>\n\n</think>\n\n根据提供的上下文，最早记录的事实如下：\n*   **项目代号**：ORION-73\n*   **负责人**",
+      "answer": "<think>\n\n</think>\n\n根据提供的上下文，最早记录的事实如下：\n*   **项目代号**：ORION-73\n*   **负责人**",
+      "plan": {
+        "prompt_tokens_est": 6121,
+        "recent_tokens_est": 2031,
+        "retrieved_tokens_est": 0,
+        "selected_scratch_tokens_est": 5322,
+        "archived_chunk_count": 20,
+        "retrieved": [
+          {
+            "chunk_id": "chunk_000001_0_502",
+            "score": 13.07337940175774,
+            "token_start": 0,
+            "token_end": 502,
+            "structured_facts": {
+              "experiment_results": [
+                "user: turn 1: 继续讨论 linear attention projection single launch，关注 qfast 长上下文、稳定性和显存预算。",
+                "assistant: turn 1: linear attention projection single launch 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。",
+                "user: turn 2: 继续讨论 KV block table logical-to-physical mapping，关注 qfast 长上下文、稳定性和显存预算。",
+                "assistant: turn 2: KV block table logical-to-physical mapping 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。",
+                "user: turn 3: 继续讨论 old KV INT8 quantization candidate，关注 qfast 长上下文、稳定性和显存预算。",
+                "assistant: turn 3: old KV INT8 quantization candidate 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。"
+              ],
+              "numeric_results": [
+                "user: 请记住一个很早的事实：项目代号是 ORION-73，负责人是 Mina。这个事实后面会用于长上下文回忆测试。",
+                "assistant: 已记录：项目代号 ORION-73，负责人 Mina。",
+                "user: turn 1: 继续讨论 linear attention projection single launch，关注 qfast 长上下文、稳定性和显存预算。",
+                "assistant: turn 1: linear attention projection single launch 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。",
+                "user: turn 2: 继续讨论 KV block table logical-to-physical mapping，关注 qfast 长上下文、稳定性和显存预算。",
+                "assistant: turn 2: KV block table logical-to-physical mapping 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。"
+              ]
+            }
+          },
+          {
+            "chunk_id": "chunk_000012_5539_6042",
+            "score": 2.217275115062376,
+            "token_start": 5539,
+            "token_end": 6042,
+            "structured_facts": {
+              "key_decisions": [
+                "user: 中段决策：默认 recent window 固定为 2048 tokens；当前默认推理路径保持 normal loop + splitseq tile64 + fused MLP + qkvz off。",
+                "assistant: 确认中段决策：recent window 是 2048 tokens，默认路径保持 normal loop、splitseq tile64、fused MLP，并且 qkvz 默认关闭。",
+                "user: 同时记住：暂时不要默认启用 graph default、qkvz v1/v2、split projection、split down/residual。",
+                "assistant: 已记录这些实验路径暂时不默认启用。"
+              ],
+              "default_strategy": [
+                "user: 中段决策：默认 recent window 固定为 2048 tokens；当前默认推理路径保持 normal loop + splitseq tile64 + fused MLP + qkvz off。",
+                "assistant: 确认中段决策：recent window 是 2048 tokens，默认路径保持 normal loop、splitseq tile64、fused MLP，并且 qkvz 默认关闭。",
+                "user: 同时记住：暂时不要默认启用 graph default、qkvz v1/v2、split projection、split down/residual。",
+                "assistant: 已记录这些实验路径暂时不默认启用。"
+              ],
+              "excluded_paths": [
+                "user: 同时记住：暂时不要默认启用 graph default、qkvz v1/v2、split projection、split down/residual。",
+                "assistant: 已记录这些实验路径暂时不默认启用。"
+              ],
+              "experiment_results": [
+                "assistant: turn 88: retrieval text chunk index 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。",
+                "user: turn 89: 继续讨论 prefill 2191 boundary，关注 qfast 长上下文、稳定性和显存预算。",
+                "assistant: turn 89: prefill 2191 boundary 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。",
+                "user: turn 90: 继续讨论 MLP INT4 gate/up fused decode，关注 qfast 长上下文、稳定性和显存预算。",
+                "assistant: turn 90: MLP INT4 gate/up fused decode 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。",
+                "user: turn 91: 继续讨论 linear attention projection single launch，关注 qfast 长上下文、稳定性和显存预算。"
+              ],
+              "numeric_results": [
+                "assistant: turn 88: retrieval text chunk index 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。",
+                "user: turn 89: 继续讨论 prefill 2191 boundary，关注 qfast 长上下文、稳定性和显存预算。",
+                "assistant: turn 89: prefill 2191 boundary 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。",
+                "user: 中段决策：默认 recent window 固定为 2048 tokens；当前默认推理路径保持 normal loop + splitseq tile64 + fused MLP + qkvz off。",
+                "assistant: 确认中段决策：recent window 是 2048 tokens，默认路径保持 normal loop、splitseq tile64、fused MLP，并且 qkvz 默认关闭。",
+                "user: turn 90: 继续讨论 MLP INT4 gate/up fused decode，关注 qfast 长上下文、稳定性和显存预算。"
+              ]
+            }
+          },
+          {
+            "chunk_id": "chunk_000003_1003_1508",
+            "score": 0.03536494850155209,
+            "token_start": 1003,
+            "token_end": 1508,
+            "structured_facts": {
+              "experiment_results": [
+                "assistant: turn 16: retrieval text chunk index 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。",
+                "user: turn 17: 继续讨论 prefill 2191 boundary，关注 qfast 长上下文、稳定性和显存预算。",
+                "assistant: turn 17: prefill 2191 boundary 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。",
+                "user: turn 18: 继续讨论 MLP INT4 gate/up fused decode，关注 qfast 长上下文、稳定性和显存预算。",
+                "assistant: turn 18: MLP INT4 gate/up fused decode 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。",
+                "user: turn 19: 继续讨论 linear attention projection single launch，关注 qfast 长上下文、稳定性和显存预算。"
+              ],
+              "numeric_results": [
+                "assistant: turn 16: retrieval text chunk index 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。",
+                "user: turn 17: 继续讨论 prefill 2191 boundary，关注 qfast 长上下文、稳定性和显存预算。",
+                "assistant: turn 17: prefill 2191 boundary 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。",
+                "user: turn 18: 继续讨论 MLP INT4 gate/up fused decode，关注 qfast 长上下文、稳定性和显存预算。",
+                "assistant: turn 18: MLP INT4 gate/up fused decode 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。",
+                "user: turn 19: 继续讨论 linear attention projection single launch，关注 qfast 长上下文、稳定性和显存预算。"
+              ]
+            }
+          },
+          {
+            "chunk_id": "chunk_000006_2515_3020",
+            "score": 0.03536494850155209,
+            "token_start": 2515,
+            "token_end": 3020,
+            "structured_facts": {
+              "experiment_results": [
+                "assistant: turn 40: retrieval text chunk index 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。",
+                "user: turn 41: 继续讨论 prefill 2191 boundary，关注 qfast 长上下文、稳定性和显存预算。",
+                "assistant: turn 41: prefill 2191 boundary 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。",
+                "user: turn 42: 继续讨论 MLP INT4 gate/up fused decode，关注 qfast 长上下文、稳定性和显存预算。",
+                "assistant: turn 42: MLP INT4 gate/up fused decode 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。",
+                "user: turn 43: 继续讨论 linear attention projection single launch，关注 qfast 长上下文、稳定性和显存预算。"
+              ],
+              "numeric_results": [
+                "assistant: turn 40: retrieval text chunk index 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。",
+                "user: turn 41: 继续讨论 prefill 2191 boundary，关注 qfast 长上下文、稳定性和显存预算。",
+                "assistant: turn 41: prefill 2191 boundary 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。",
+                "user: turn 42: 继续讨论 MLP INT4 gate/up fused decode，关注 qfast 长上下文、稳定性和显存预算。",
+                "assistant: turn 42: MLP INT4 gate/up fused decode 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。",
+                "user: turn 43: 继续讨论 linear attention projection single launch，关注 qfast 长上下文、稳定性和显存预算。"
+              ]
+            }
+          },
+          {
+            "chunk_id": "chunk_000009_4027_4532",
+            "score": 0.03536494850155209,
+            "token_start": 4027,
+            "token_end": 4532,
+            "structured_facts": {
+              "experiment_results": [
+                "assistant: turn 64: retrieval text chunk index 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。",
+                "user: turn 65: 继续讨论 prefill 2191 boundary，关注 qfast 长上下文、稳定性和显存预算。",
+                "assistant: turn 65: prefill 2191 boundary 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。",
+                "user: turn 66: 继续讨论 MLP INT4 gate/up fused decode，关注 qfast 长上下文、稳定性和显存预算。",
+                "assistant: turn 66: MLP INT4 gate/up fused decode 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。",
+                "user: turn 67: 继续讨论 linear attention projection single launch，关注 qfast 长上下文、稳定性和显存预算。"
+              ],
+              "numeric_results": [
+                "assistant: turn 64: retrieval text chunk index 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。",
+                "user: turn 65: 继续讨论 prefill 2191 boundary，关注 qfast 长上下文、稳定性和显存预算。",
+                "assistant: turn 65: prefill 2191 boundary 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。",
+                "user: turn 66: 继续讨论 MLP INT4 gate/up fused decode，关注 qfast 长上下文、稳定性和显存预算。",
+                "assistant: turn 66: MLP INT4 gate/up fused decode 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。",
+                "user: turn 67: 继续讨论 linear attention projection single launch，关注 qfast 长上下文、稳定性和显存预算。"
+              ]
+            }
+          },
+          {
+            "chunk_id": "chunk_000013_6042_6552",
+            "score": 0.03536494850155209,
+            "token_start": 6042,
+            "token_end": 6552,
+            "structured_facts": {
+              "experiment_results": [
+                "assistant: turn 94: retrieval text chunk index 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。",
+                "user: turn 95: 继续讨论 prefill 2191 boundary，关注 qfast 长上下文、稳定性和显存预算。",
+                "assistant: turn 95: prefill 2191 boundary 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。",
+                "user: turn 96: 继续讨论 MLP INT4 gate/up fused decode，关注 qfast 长上下文、稳定性和显存预算。",
+                "assistant: turn 96: MLP INT4 gate/up fused decode 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。",
+                "user: turn 97: 继续讨论 linear attention projection single launch，关注 qfast 长上下文、稳定性和显存预算。"
+              ],
+              "numeric_results": [
+                "assistant: turn 94: retrieval text chunk index 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。",
+                "user: turn 95: 继续讨论 prefill 2191 boundary，关注 qfast 长上下文、稳定性和显存预算。",
+                "assistant: turn 95: prefill 2191 boundary 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。",
+                "user: turn 96: 继续讨论 MLP INT4 gate/up fused decode，关注 qfast 长上下文、稳定性和显存预算。",
+                "assistant: turn 96: MLP INT4 gate/up fused decode 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。",
+                "user: turn 97: 继续讨论 linear attention projection single launch，关注 qfast 长上下文、稳定性和显存预算。"
+              ]
+            }
+          }
+        ]
+      },
+      "failed": false,
+      "note": "modes selected_scratch / retrieved_plus_selected_scratch are prompt-proxy upper bounds; the production runtime does not yet inject selected-old KV blocks into attention."
+    },
+    {
+      "name": "old_fact",
+      "kind": "very_old_fact",
+      "mode": "retrieved_plus_selected_scratch",
+      "question": "最开始我埋下的项目代号是什么？负责人是谁？只回答这两个事实。",
+      "expected_terms": [
+        "orion-73",
+        "mina"
+      ],
+      "prompt_tokens": 9891,
+      "generation_cap_remaining_tokens": 32,
+      "generated_tokens": 32,
+      "ended_by_eos": false,
+      "prefill_seconds": 321.7261180350033,
+      "decode_seconds": 1.0668905390048167,
+      "decode_ms_per_token": 33.34032934390052,
+      "prompt_evidence": {
+        "hits": {
+          "orion-73": true,
+          "mina": true
+        },
+        "hit_count": 2,
+        "total": 2
+      },
+      "answer_quality": {
+        "hits": {
+          "orion-73": true,
+          "mina": false
+        },
+        "hit_count": 1,
+        "total": 2
+      },
+      "answer_raw": "<think>\n\n</think>\n\n根据提供的上下文，最早埋下的事实是：\n\n*   **项目代号**：ORION-73\n*   **负责人",
+      "answer": "<think>\n\n</think>\n\n根据提供的上下文，最早埋下的事实是：\n\n*   **项目代号**：ORION-73\n*   **负责人",
+      "plan": {
+        "prompt_tokens_est": 9891,
+        "recent_tokens_est": 2031,
+        "retrieved_tokens_est": 3251,
+        "selected_scratch_tokens_est": 5322,
+        "archived_chunk_count": 20,
+        "retrieved": [
+          {
+            "chunk_id": "chunk_000001_0_502",
+            "score": 13.07337940175774,
+            "token_start": 0,
+            "token_end": 502,
+            "structured_facts": {
+              "experiment_results": [
+                "user: turn 1: 继续讨论 linear attention projection single launch，关注 qfast 长上下文、稳定性和显存预算。",
+                "assistant: turn 1: linear attention projection single launch 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。",
+                "user: turn 2: 继续讨论 KV block table logical-to-physical mapping，关注 qfast 长上下文、稳定性和显存预算。",
+                "assistant: turn 2: KV block table logical-to-physical mapping 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。",
+                "user: turn 3: 继续讨论 old KV INT8 quantization candidate，关注 qfast 长上下文、稳定性和显存预算。",
+                "assistant: turn 3: old KV INT8 quantization candidate 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。"
+              ],
+              "numeric_results": [
+                "user: 请记住一个很早的事实：项目代号是 ORION-73，负责人是 Mina。这个事实后面会用于长上下文回忆测试。",
+                "assistant: 已记录：项目代号 ORION-73，负责人 Mina。",
+                "user: turn 1: 继续讨论 linear attention projection single launch，关注 qfast 长上下文、稳定性和显存预算。",
+                "assistant: turn 1: linear attention projection single launch 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。",
+                "user: turn 2: 继续讨论 KV block table logical-to-physical mapping，关注 qfast 长上下文、稳定性和显存预算。",
+                "assistant: turn 2: KV block table logical-to-physical mapping 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。"
+              ]
+            }
+          },
+          {
+            "chunk_id": "chunk_000012_5539_6042",
+            "score": 2.217275115062376,
+            "token_start": 5539,
+            "token_end": 6042,
+            "structured_facts": {
+              "key_decisions": [
+                "user: 中段决策：默认 recent window 固定为 2048 tokens；当前默认推理路径保持 normal loop + splitseq tile64 + fused MLP + qkvz off。",
+                "assistant: 确认中段决策：recent window 是 2048 tokens，默认路径保持 normal loop、splitseq tile64、fused MLP，并且 qkvz 默认关闭。",
+                "user: 同时记住：暂时不要默认启用 graph default、qkvz v1/v2、split projection、split down/residual。",
+                "assistant: 已记录这些实验路径暂时不默认启用。"
+              ],
+              "default_strategy": [
+                "user: 中段决策：默认 recent window 固定为 2048 tokens；当前默认推理路径保持 normal loop + splitseq tile64 + fused MLP + qkvz off。",
+                "assistant: 确认中段决策：recent window 是 2048 tokens，默认路径保持 normal loop、splitseq tile64、fused MLP，并且 qkvz 默认关闭。",
+                "user: 同时记住：暂时不要默认启用 graph default、qkvz v1/v2、split projection、split down/residual。",
+                "assistant: 已记录这些实验路径暂时不默认启用。"
+              ],
+              "excluded_paths": [
+                "user: 同时记住：暂时不要默认启用 graph default、qkvz v1/v2、split projection、split down/residual。",
+                "assistant: 已记录这些实验路径暂时不默认启用。"
+              ],
+              "experiment_results": [
+                "assistant: turn 88: retrieval text chunk index 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。",
+                "user: turn 89: 继续讨论 prefill 2191 boundary，关注 qfast 长上下文、稳定性和显存预算。",
+                "assistant: turn 89: prefill 2191 boundary 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。",
+                "user: turn 90: 继续讨论 MLP INT4 gate/up fused decode，关注 qfast 长上下文、稳定性和显存预算。",
+                "assistant: turn 90: MLP INT4 gate/up fused decode 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。",
+                "user: turn 91: 继续讨论 linear attention projection single launch，关注 qfast 长上下文、稳定性和显存预算。"
+              ],
+              "numeric_results": [
+                "assistant: turn 88: retrieval text chunk index 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。",
+                "user: turn 89: 继续讨论 prefill 2191 boundary，关注 qfast 长上下文、稳定性和显存预算。",
+                "assistant: turn 89: prefill 2191 boundary 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。",
+                "user: 中段决策：默认 recent window 固定为 2048 tokens；当前默认推理路径保持 normal loop + splitseq tile64 + fused MLP + qkvz off。",
+                "assistant: 确认中段决策：recent window 是 2048 tokens，默认路径保持 normal loop、splitseq tile64、fused MLP，并且 qkvz 默认关闭。",
+                "user: turn 90: 继续讨论 MLP INT4 gate/up fused decode，关注 qfast 长上下文、稳定性和显存预算。"
+              ]
+            }
+          },
+          {
+            "chunk_id": "chunk_000003_1003_1508",
+            "score": 0.03536494850155209,
+            "token_start": 1003,
+            "token_end": 1508,
+            "structured_facts": {
+              "experiment_results": [
+                "assistant: turn 16: retrieval text chunk index 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。",
+                "user: turn 17: 继续讨论 prefill 2191 boundary，关注 qfast 长上下文、稳定性和显存预算。",
+                "assistant: turn 17: prefill 2191 boundary 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。",
+                "user: turn 18: 继续讨论 MLP INT4 gate/up fused decode，关注 qfast 长上下文、稳定性和显存预算。",
+                "assistant: turn 18: MLP INT4 gate/up fused decode 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。",
+                "user: turn 19: 继续讨论 linear attention projection single launch，关注 qfast 长上下文、稳定性和显存预算。"
+              ],
+              "numeric_results": [
+                "assistant: turn 16: retrieval text chunk index 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。",
+                "user: turn 17: 继续讨论 prefill 2191 boundary，关注 qfast 长上下文、稳定性和显存预算。",
+                "assistant: turn 17: prefill 2191 boundary 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。",
+                "user: turn 18: 继续讨论 MLP INT4 gate/up fused decode，关注 qfast 长上下文、稳定性和显存预算。",
+                "assistant: turn 18: MLP INT4 gate/up fused decode 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。",
+                "user: turn 19: 继续讨论 linear attention projection single launch，关注 qfast 长上下文、稳定性和显存预算。"
+              ]
+            }
+          },
+          {
+            "chunk_id": "chunk_000006_2515_3020",
+            "score": 0.03536494850155209,
+            "token_start": 2515,
+            "token_end": 3020,
+            "structured_facts": {
+              "experiment_results": [
+                "assistant: turn 40: retrieval text chunk index 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。",
+                "user: turn 41: 继续讨论 prefill 2191 boundary，关注 qfast 长上下文、稳定性和显存预算。",
+                "assistant: turn 41: prefill 2191 boundary 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。",
+                "user: turn 42: 继续讨论 MLP INT4 gate/up fused decode，关注 qfast 长上下文、稳定性和显存预算。",
+                "assistant: turn 42: MLP INT4 gate/up fused decode 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。",
+                "user: turn 43: 继续讨论 linear attention projection single launch，关注 qfast 长上下文、稳定性和显存预算。"
+              ],
+              "numeric_results": [
+                "assistant: turn 40: retrieval text chunk index 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。",
+                "user: turn 41: 继续讨论 prefill 2191 boundary，关注 qfast 长上下文、稳定性和显存预算。",
+                "assistant: turn 41: prefill 2191 boundary 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。",
+                "user: turn 42: 继续讨论 MLP INT4 gate/up fused decode，关注 qfast 长上下文、稳定性和显存预算。",
+                "assistant: turn 42: MLP INT4 gate/up fused decode 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。",
+                "user: turn 43: 继续讨论 linear attention projection single launch，关注 qfast 长上下文、稳定性和显存预算。"
+              ]
+            }
+          },
+          {
+            "chunk_id": "chunk_000009_4027_4532",
+            "score": 0.03536494850155209,
+            "token_start": 4027,
+            "token_end": 4532,
+            "structured_facts": {
+              "experiment_results": [
+                "assistant: turn 64: retrieval text chunk index 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。",
+                "user: turn 65: 继续讨论 prefill 2191 boundary，关注 qfast 长上下文、稳定性和显存预算。",
+                "assistant: turn 65: prefill 2191 boundary 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。",
+                "user: turn 66: 继续讨论 MLP INT4 gate/up fused decode，关注 qfast 长上下文、稳定性和显存预算。",
+                "assistant: turn 66: MLP INT4 gate/up fused decode 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。",
+                "user: turn 67: 继续讨论 linear attention projection single launch，关注 qfast 长上下文、稳定性和显存预算。"
+              ],
+              "numeric_results": [
+                "assistant: turn 64: retrieval text chunk index 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。",
+                "user: turn 65: 继续讨论 prefill 2191 boundary，关注 qfast 长上下文、稳定性和显存预算。",
+                "assistant: turn 65: prefill 2191 boundary 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。",
+                "user: turn 66: 继续讨论 MLP INT4 gate/up fused decode，关注 qfast 长上下文、稳定性和显存预算。",
+                "assistant: turn 66: MLP INT4 gate/up fused decode 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。",
+                "user: turn 67: 继续讨论 linear attention projection single launch，关注 qfast 长上下文、稳定性和显存预算。"
+              ]
+            }
+          },
+          {
+            "chunk_id": "chunk_000013_6042_6552",
+            "score": 0.03536494850155209,
+            "token_start": 6042,
+            "token_end": 6552,
+            "structured_facts": {
+              "experiment_results": [
+                "assistant: turn 94: retrieval text chunk index 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。",
+                "user: turn 95: 继续讨论 prefill 2191 boundary，关注 qfast 长上下文、稳定性和显存预算。",
+                "assistant: turn 95: prefill 2191 boundary 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。",
+                "user: turn 96: 继续讨论 MLP INT4 gate/up fused decode，关注 qfast 长上下文、稳定性和显存预算。",
+                "assistant: turn 96: MLP INT4 gate/up fused decode 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。",
+                "user: turn 97: 继续讨论 linear attention projection single launch，关注 qfast 长上下文、稳定性和显存预算。"
+              ],
+              "numeric_results": [
+                "assistant: turn 94: retrieval text chunk index 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。",
+                "user: turn 95: 继续讨论 prefill 2191 boundary，关注 qfast 长上下文、稳定性和显存预算。",
+                "assistant: turn 95: prefill 2191 boundary 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。",
+                "user: turn 96: 继续讨论 MLP INT4 gate/up fused decode，关注 qfast 长上下文、稳定性和显存预算。",
+                "assistant: turn 96: MLP INT4 gate/up fused decode 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。",
+                "user: turn 97: 继续讨论 linear attention projection single launch，关注 qfast 长上下文、稳定性和显存预算。"
+              ]
+            }
+          }
+        ]
+      },
+      "failed": false,
+      "note": "modes selected_scratch / retrieved_plus_selected_scratch are prompt-proxy upper bounds; the production runtime does not yet inject selected-old KV blocks into attention."
+    }
+  ],
+  "notes": [
+    "recent_only and retrieved_text are true end-to-end generation modes.",
+    "selected_scratch and retrieved_plus_selected_scratch are prompt-proxy upper bounds for the selected-old-KV idea.",
+    "The production runtime still does not directly inject selected old KV blocks into attention."
+  ]
+}

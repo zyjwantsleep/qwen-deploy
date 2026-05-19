@@ -1,0 +1,34 @@
+{
+  "head_dim": 256,
+  "heads": 16,
+  "interpretation": {
+    "baseline": "existing qfast_full_attention_store_cache_gated_kernel",
+    "warp1": "one-warp-per-head standalone profile kernel; not wired into full-layer/generate path"
+  },
+  "kv_heads": 4,
+  "mode": "qfast-gated-scan-variants-profile",
+  "rows": [
+    {
+      "baseline_ms_per_call": 0.16844689998833928,
+      "baseline_seconds": 0.0033689379997667857,
+      "max_abs_err": 1.4901161193847656e-07,
+      "mean_abs_err": 1.9201543466351723e-08,
+      "repeat": 20,
+      "seq_len": 512,
+      "warp1_ms_per_call": 0.30095524998614565,
+      "warp1_seconds": 0.006019104999722913,
+      "warp1_speedup": 0.5597074648011413
+    },
+    {
+      "baseline_ms_per_call": 1.2117271497118054,
+      "baseline_seconds": 0.024234542994236108,
+      "max_abs_err": 1.7881393432617188e-07,
+      "mean_abs_err": 2.773595220162406e-08,
+      "repeat": 20,
+      "seq_len": 2048,
+      "warp1_ms_per_call": 2.385621250141412,
+      "warp1_seconds": 0.04771242500282824,
+      "warp1_speedup": 0.5079293914069462
+    }
+  ]
+}

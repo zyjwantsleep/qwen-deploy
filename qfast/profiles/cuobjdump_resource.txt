@@ -1,0 +1,242 @@
+
+Fatbin elf code:
+================
+arch = sm_52
+code version = [1,7]
+host = linux
+compile_size = 64bit
+identifier = qfast/runtime/qfast.cpp qfast/kernels/int4_gemv.cu qfast/kernels/int4_tile8x64_gemv.cu qfast/kernels/rmsnorm.cu qfast/kernels/attention.cu qfast/kernels/logits.cu 
+
+Resource usage:
+ Common:
+  GLOBAL:0
+
+Fatbin elf code:
+================
+arch = sm_52
+code version = [1,7]
+host = linux
+compile_size = 64bit
+identifier = qfast/kernels/int4_gemv.cu
+
+Resource usage:
+ Common:
+  GLOBAL:0
+
+Fatbin ptx code:
+================
+arch = sm_52
+code version = [8,7]
+host = linux
+compile_size = 64bit
+compressed
+identifier = qfast/kernels/int4_gemv.cu
+ptxasOptions =  --generate-line-info 
+
+Fatbin elf code:
+================
+arch = sm_52
+code version = [1,7]
+host = linux
+compile_size = 64bit
+identifier = qfast/kernels/int4_tile8x64_gemv.cu
+
+Resource usage:
+ Common:
+  GLOBAL:0
+ Function qfast_full_attention_store_cache_gated_device_seq_kernel:
+  REG:32 STACK:0 SHARED:0 LOCAL:0 CONSTANT[2]:32 CONSTANT[0]:412 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function qfast_increment_seq_kernel:
+  REG:7 STACK:0 SHARED:0 LOCAL:0 CONSTANT[0]:344 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function qfast_full_attention_v_accumulate_stride_kernel:
+  REG:32 STACK:0 SHARED:0 LOCAL:0 CONSTANT[2]:24 CONSTANT[0]:372 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function qfast_full_attention_softmax_stride_kernel:
+  REG:15 STACK:0 SHARED:0 LOCAL:0 CONSTANT[2]:24 CONSTANT[0]:336 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function qfast_full_attention_profile_v_accumulate_kernel:
+  REG:32 STACK:0 SHARED:0 LOCAL:0 CONSTANT[2]:24 CONSTANT[0]:368 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function qfast_full_attention_profile_softmax_kernel:
+  REG:15 STACK:0 SHARED:0 LOCAL:0 CONSTANT[2]:24 CONSTANT[0]:332 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function qfast_full_attention_qk_scores_chunk_from_qkv_kernel:
+  REG:29 STACK:0 SHARED:0 LOCAL:0 CONSTANT[2]:12 CONSTANT[0]:412 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function qfast_full_attention_norm_store_chunk_kernel:
+  REG:25 STACK:0 SHARED:64 LOCAL:0 CONSTANT[2]:12 CONSTANT[0]:408 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function qfast_full_attention_profile_qk_scores_chunk_kernel:
+  REG:28 STACK:0 SHARED:0 LOCAL:0 CONSTANT[0]:368 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function qfast_full_attention_profile_qk_scores_kernel:
+  REG:26 STACK:0 SHARED:0 LOCAL:0 CONSTANT[0]:360 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function qfast_full_attention_profile_kv_write_kernel:
+  REG:15 STACK:0 SHARED:0 LOCAL:0 CONSTANT[0]:372 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function qfast_full_attention_store_cache_query_kernel:
+  REG:22 STACK:0 SHARED:0 LOCAL:0 CONSTANT[2]:12 CONSTANT[0]:404 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function qfast_full_attention_profile_qk_norm_kernel:
+  REG:21 STACK:0 SHARED:64 LOCAL:0 CONSTANT[2]:12 CONSTANT[0]:380 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function qfast_full_attention_store_cache_gated_kernel:
+  REG:32 STACK:0 SHARED:0 LOCAL:0 CONSTANT[2]:32 CONSTANT[0]:408 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function qfast_full_attention_cache_kernel:
+  REG:32 STACK:0 SHARED:0 LOCAL:0 CONSTANT[2]:32 CONSTANT[0]:376 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function qfast_full_attention_store_cache_kernel:
+  REG:31 STACK:0 SHARED:0 LOCAL:0 CONSTANT[2]:12 CONSTANT[0]:412 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function qfast_select_topk_kernel:
+  REG:16 STACK:0 SHARED:0 LOCAL:0 CONSTANT[0]:360 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function qfast_reduce_values_argmax_kernel:
+  REG:11 STACK:0 SHARED:0 LOCAL:0 CONSTANT[0]:348 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function qfast_reduce_blockmax_kernel:
+  REG:10 STACK:0 SHARED:0 LOCAL:0 CONSTANT[0]:356 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function qfast_bf16_blockmax_kernel:
+  REG:21 STACK:0 SHARED:32 LOCAL:0 CONSTANT[0]:360 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function qfast_store_token_kernel:
+  REG:6 STACK:0 SHARED:0 LOCAL:0 CONSTANT[0]:340 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function qfast_int4_tile8x64_index_row_to_f32_kernel:
+  REG:11 STACK:0 SHARED:0 LOCAL:0 CONSTANT[2]:4 CONSTANT[0]:360 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function qfast_bf16_index_row_to_f32_kernel:
+  REG:8 STACK:0 SHARED:0 LOCAL:0 CONSTANT[0]:352 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function qfast_bf16_row_to_f32_kernel:
+  REG:8 STACK:0 SHARED:0 LOCAL:0 CONSTANT[0]:344 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function qfast_bf16_three_gemv_kernel:
+  REG:19 STACK:0 SHARED:32 LOCAL:0 CONSTANT[0]:392 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function qfast_bf16_gemv_batch_kernel:
+  REG:24 STACK:0 SHARED:32 LOCAL:0 CONSTANT[0]:356 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function qfast_bf16_gemv_kernel:
+  REG:14 STACK:0 SHARED:32 LOCAL:0 CONSTANT[0]:352 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function qfast_linear_delta_state_kernel:
+  REG:40 STACK:0 SHARED:0 LOCAL:0 CONSTANT[2]:76 CONSTANT[0]:404 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function qfast_linear_conv_state_kernel:
+  REG:32 STACK:0 SHARED:0 LOCAL:0 CONSTANT[2]:24 CONSTANT[0]:360 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function qfast_bf16_embedding_batch_kernel:
+  REG:18 STACK:0 SHARED:0 LOCAL:0 CONSTANT[0]:356 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function qfast_add_sum_squares_kernel:
+  REG:27 STACK:0 SHARED:32 LOCAL:0 CONSTANT[0]:356 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function qfast_add_kernel:
+  REG:8 STACK:0 SHARED:0 LOCAL:0 CONSTANT[0]:348 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function qfast_rms_norm_rows_kernel:
+  REG:28 STACK:0 SHARED:0 LOCAL:0 CONSTANT[2]:12 CONSTANT[0]:368 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function qfast_rms_norm_kernel:
+  REG:25 STACK:0 SHARED:0 LOCAL:0 CONSTANT[2]:12 CONSTANT[0]:364 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function qfast_sum_squares_rows_kernel:
+  REG:22 STACK:0 SHARED:32 LOCAL:0 CONSTANT[0]:344 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function qfast_sum_squares_kernel:
+  REG:20 STACK:0 SHARED:32 LOCAL:0 CONSTANT[0]:340 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function qfast_silu_mul_kernel:
+  REG:14 STACK:0 SHARED:0 LOCAL:0 CONSTANT[2]:24 CONSTANT[0]:348 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function qfast_int4_tile8x64_blockmax_kernel:
+  REG:29 STACK:0 SHARED:0 LOCAL:0 CONSTANT[2]:4 CONSTANT[0]:368 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function qfast_int4_tile8x64_row_to_f32_kernel:
+  REG:12 STACK:0 SHARED:0 LOCAL:0 CONSTANT[2]:4 CONSTANT[0]:356 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function qfast_int4_tile8x64_four_gemv_kernel:
+  REG:31 STACK:0 SHARED:0 LOCAL:0 CONSTANT[2]:4 CONSTANT[0]:432 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function qfast_int4_tile8x64_two_gemv_batch8_kernel:
+  REG:72 STACK:0 SHARED:0 LOCAL:0 CONSTANT[2]:4 CONSTANT[0]:388 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function qfast_int4_tile8x64_two_gemv_batch4_kernel:
+  REG:48 STACK:0 SHARED:0 LOCAL:0 CONSTANT[2]:8 CONSTANT[0]:388 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function qfast_int4_tile8x64_two_gemv_batch_kernel:
+  REG:32 STACK:0 SHARED:0 LOCAL:0 CONSTANT[2]:4 CONSTANT[0]:388 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function qfast_int4_tile8x64_two_gemv_kernel:
+  REG:31 STACK:0 SHARED:0 LOCAL:0 CONSTANT[2]:4 CONSTANT[0]:384 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function qfast_int4_tile8x64_dual_gemv_silu_batch8_kernel:
+  REG:72 STACK:0 SHARED:0 LOCAL:0 CONSTANT[2]:32 CONSTANT[0]:372 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function qfast_int4_tile8x64_dual_gemv_silu_batch4_kernel:
+  REG:55 STACK:0 SHARED:0 LOCAL:0 CONSTANT[2]:32 CONSTANT[0]:372 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function qfast_int4_tile8x64_dual_gemv_silu_batch_kernel:
+  REG:37 STACK:0 SHARED:0 LOCAL:0 CONSTANT[2]:32 CONSTANT[0]:372 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function qfast_int4_tile8x64_dual_gemv_silu_kernel:
+  REG:31 STACK:0 SHARED:0 LOCAL:0 CONSTANT[2]:32 CONSTANT[0]:368 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function qfast_int4_tile8x64_dual_gemv_batch_kernel:
+  REG:35 STACK:0 SHARED:0 LOCAL:0 CONSTANT[2]:8 CONSTANT[0]:380 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function qfast_int4_tile8x64_dual_gemv_kernel:
+  REG:31 STACK:0 SHARED:0 LOCAL:0 CONSTANT[2]:8 CONSTANT[0]:376 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function qfast_int4_tile8x64_tilemax_kernel:
+  REG:29 STACK:0 SHARED:64 LOCAL:0 CONSTANT[2]:4 CONSTANT[0]:368 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function qfast_int4_tile8x64_gemv_batch8_kernel:
+  REG:64 STACK:0 SHARED:0 LOCAL:0 CONSTANT[2]:4 CONSTANT[0]:364 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function qfast_int4_tile8x64_gemv_batch4_kernel:
+  REG:47 STACK:0 SHARED:0 LOCAL:0 CONSTANT[2]:8 CONSTANT[0]:364 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function qfast_int4_tile8x64_gemv_batch_kernel:
+  REG:31 STACK:0 SHARED:0 LOCAL:0 CONSTANT[2]:4 CONSTANT[0]:364 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function qfast_int4_tile8x64_gemv_residual_kernel:
+  REG:28 STACK:0 SHARED:0 LOCAL:0 CONSTANT[2]:4 CONSTANT[0]:368 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function qfast_int4_tile8x64_gemv_splitk_reduce_kernel:
+  REG:31 STACK:0 SHARED:0 LOCAL:0 CONSTANT[2]:4 CONSTANT[0]:344 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function qfast_int4_tile8x64_gemv_splitk_partial_kernel:
+  REG:29 STACK:0 SHARED:0 LOCAL:0 CONSTANT[2]:4 CONSTANT[0]:364 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function qfast_int4_tile8x64_gemv_multirow_kernel:
+  REG:30 STACK:0 SHARED:64 LOCAL:0 CONSTANT[2]:4 CONSTANT[0]:368 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function qfast_int4_tile8x64_gemv_multiwarp_kernel:
+  REG:30 STACK:0 SHARED:32 LOCAL:0 CONSTANT[2]:4 CONSTANT[0]:360 TEXTURE:0 SURFACE:0 SAMPLER:0
+ Function qfast_int4_tile8x64_gemv_kernel:
+  REG:28 STACK:0 SHARED:0 LOCAL:0 CONSTANT[2]:4 CONSTANT[0]:360 TEXTURE:0 SURFACE:0 SAMPLER:0
+
+Fatbin ptx code:
+================
+arch = sm_52
+code version = [8,7]
+host = linux
+compile_size = 64bit
+compressed
+identifier = qfast/kernels/int4_tile8x64_gemv.cu
+ptxasOptions =  --generate-line-info 
+
+Fatbin elf code:
+================
+arch = sm_52
+code version = [1,7]
+host = linux
+compile_size = 64bit
+identifier = qfast/kernels/rmsnorm.cu
+
+Resource usage:
+ Common:
+  GLOBAL:0
+
+Fatbin ptx code:
+================
+arch = sm_52
+code version = [8,7]
+host = linux
+compile_size = 64bit
+compressed
+identifier = qfast/kernels/rmsnorm.cu
+ptxasOptions =  --generate-line-info 
+
+Fatbin elf code:
+================
+arch = sm_52
+code version = [1,7]
+host = linux
+compile_size = 64bit
+identifier = qfast/kernels/attention.cu
+
+Resource usage:
+ Common:
+  GLOBAL:0
+
+Fatbin ptx code:
+================
+arch = sm_52
+code version = [8,7]
+host = linux
+compile_size = 64bit
+compressed
+identifier = qfast/kernels/attention.cu
+ptxasOptions =  --generate-line-info 
+
+Fatbin elf code:
+================
+arch = sm_52
+code version = [1,7]
+host = linux
+compile_size = 64bit
+identifier = qfast/kernels/logits.cu
+
+Resource usage:
+ Common:
+  GLOBAL:0
+
+Fatbin ptx code:
+================
+arch = sm_52
+code version = [8,7]
+host = linux
+compile_size = 64bit
+compressed
+identifier = qfast/kernels/logits.cu
+ptxasOptions =  --generate-line-info 

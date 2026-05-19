@@ -1,0 +1,66 @@
+{
+  "cases": [
+    {
+      "cache_dtype": "bf16",
+      "kv_cache_dtype_code": 0,
+      "rows": [
+        {
+          "check_against_mode": 8,
+          "max_abs_err": 0.0,
+          "mean_abs_err": 0.0,
+          "mode": 8,
+          "ms_per_call": 0.7173204375249043,
+          "name": "standalone_fused_baseline",
+          "repeat": 80,
+          "seconds": 0.05738563500199234,
+          "vs_fused_baseline": 1.0
+        },
+        {
+          "check_against_mode": 8,
+          "max_abs_err": 4.172325134277344e-07,
+          "mean_abs_err": 4.883807491751213e-08,
+          "mode": 20,
+          "ms_per_call": 0.6776135375275771,
+          "name": "standalone_fused_vec2_bf16",
+          "repeat": 80,
+          "seconds": 0.05420908300220617,
+          "vs_fused_baseline": 0.9446455197424254
+        },
+        {
+          "check_against_mode": 8,
+          "max_abs_err": 3.5762786865234375e-07,
+          "mean_abs_err": 3.543543414252781e-08,
+          "mode": 21,
+          "ms_per_call": 1.114256499977273,
+          "name": "standalone_fused_threads128",
+          "repeat": 80,
+          "seconds": 0.08914051999818184,
+          "vs_fused_baseline": 1.5533594774212576
+        },
+        {
+          "check_against_mode": 8,
+          "max_abs_err": 2.980232238769531e-07,
+          "mean_abs_err": 2.7313479478152658e-08,
+          "mode": 22,
+          "ms_per_call": 1.8195159624610824,
+          "name": "standalone_fused_threads64",
+          "repeat": 80,
+          "seconds": 0.1455612769968866,
+          "vs_fused_baseline": 2.5365455482340296
+        }
+      ],
+      "seq_len": 2048
+    }
+  ],
+  "head_dim": 256,
+  "heads": 16,
+  "kv_heads": 4,
+  "mode": "qfast-full-attention-attribution-profile",
+  "notes": {
+    "bf16_cache": "matches the default runtime KV cache storage more closely than the older standalone FP32-only profile",
+    "default_warp1_decode_path": "disabled unless QFAST_FULL_ATTN_WARP1_MIN_SEQ is set to a positive threshold",
+    "mode_0": "q/k norm plus current-token KV write on the fused baseline path",
+    "mode_7": "split path that adds q/k norm plus current-token KV write before QK scores, softmax, and V reduce"
+  },
+  "repeat": 80
+}

@@ -1,0 +1,42 @@
+{
+  "best_logits_blocks": 8192,
+  "best_logits_ms": 5.097466,
+  "created_unix": 1777971786,
+  "decoder_ms": 35.349259,
+  "decoder_tokens_per_s": 28.289136,
+  "enabled_optimizations": {
+    "c_prefill_bf16": true,
+    "int4_gate_up_dual_gemv": true,
+    "linear_a_b_dual_gemv": true,
+    "logits_gpu_reduce": true
+  },
+  "generate_tokens_per_s": 31.922711,
+  "logits_results": [
+    {
+      "blocks": 1024,
+      "ms": 5.250101
+    },
+    {
+      "blocks": 4096,
+      "ms": 5.646272
+    },
+    {
+      "blocks": 8192,
+      "ms": 5.097466
+    },
+    {
+      "blocks": 16384,
+      "ms": 5.629014
+    },
+    {
+      "blocks": 32768,
+      "ms": 7.661358
+    }
+  ],
+  "mlp_ms": 0.394745,
+  "nvidia_smi": "NVIDIA GeForce RTX 5070 Laptop GPU, 8151 MiB, 582.05",
+  "prefill_tokens_per_s": 37.331608,
+  "python": "/home/zhao/projects/qwen-deploy/.venv312/bin/python",
+  "token_ms": 31.868143,
+  "tokens_per_s": 31.3793
+}

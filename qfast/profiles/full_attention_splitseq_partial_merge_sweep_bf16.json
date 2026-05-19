@@ -1,0 +1,246 @@
+{
+  "cases": [
+    {
+      "cache_dtype": "bf16",
+      "kv_cache_dtype_code": 0,
+      "rows": [
+        {
+          "check_against_mode": 6,
+          "max_abs_err": 0.0,
+          "mean_abs_err": 0.0,
+          "mode": 6,
+          "ms_per_call": 0.3441075833203892,
+          "name": "qk_scan_plus_softmax_plus_v_reduce_baseline",
+          "repeat": 60,
+          "seconds": 0.02064645499922335
+        },
+        {
+          "check_against_mode": 6,
+          "max_abs_err": 0.0,
+          "mean_abs_err": 0.0,
+          "mode": 31,
+          "ms_per_call": 0.07874953334976453,
+          "name": "qk_splitseq_tile32_plus_softmax_v",
+          "repeat": 60,
+          "seconds": 0.004724972000985872
+        },
+        {
+          "check_against_mode": 6,
+          "max_abs_err": 0.0,
+          "mean_abs_err": 0.0,
+          "mode": 32,
+          "ms_per_call": 0.08749585000866016,
+          "name": "qk_splitseq_tile64_plus_softmax_v",
+          "repeat": 60,
+          "seconds": 0.005249751000519609
+        },
+        {
+          "check_against_mode": 6,
+          "max_abs_err": 0.0,
+          "mean_abs_err": 0.0,
+          "mode": 35,
+          "ms_per_call": 0.0457934166964454,
+          "name": "splitseq_tile32_partial_only",
+          "repeat": 60,
+          "seconds": 0.0027476050017867237
+        },
+        {
+          "check_against_mode": 6,
+          "max_abs_err": 0.0,
+          "mean_abs_err": 0.0,
+          "mode": 36,
+          "ms_per_call": 0.05351311665435787,
+          "name": "splitseq_tile64_partial_only",
+          "repeat": 60,
+          "seconds": 0.0032107869992614724
+        },
+        {
+          "check_against_mode": 6,
+          "max_abs_err": 1.816079020500183e-08,
+          "mean_abs_err": 1.9553454411180837e-09,
+          "mode": 39,
+          "ms_per_call": 0.06186353336185372,
+          "name": "splitseq_tile32_partial_merge",
+          "repeat": 60,
+          "seconds": 0.0037118120017112233
+        },
+        {
+          "check_against_mode": 6,
+          "max_abs_err": 2.0954757928848267e-08,
+          "mean_abs_err": 2.149682654106755e-09,
+          "mode": 40,
+          "ms_per_call": 0.05795708336033082,
+          "name": "splitseq_tile64_partial_merge",
+          "repeat": 60,
+          "seconds": 0.0034774250016198494
+        }
+      ],
+      "seq_len": 1024
+    },
+    {
+      "cache_dtype": "bf16",
+      "kv_cache_dtype_code": 0,
+      "rows": [
+        {
+          "check_against_mode": 6,
+          "max_abs_err": 0.0,
+          "mean_abs_err": 0.0,
+          "mode": 6,
+          "ms_per_call": 0.7455981666377435,
+          "name": "qk_scan_plus_softmax_plus_v_reduce_baseline",
+          "repeat": 60,
+          "seconds": 0.04473588999826461
+        },
+        {
+          "check_against_mode": 6,
+          "max_abs_err": 0.0,
+          "mean_abs_err": 0.0,
+          "mode": 31,
+          "ms_per_call": 0.13996449997648597,
+          "name": "qk_splitseq_tile32_plus_softmax_v",
+          "repeat": 60,
+          "seconds": 0.008397869998589158
+        },
+        {
+          "check_against_mode": 6,
+          "max_abs_err": 0.0,
+          "mean_abs_err": 0.0,
+          "mode": 32,
+          "ms_per_call": 0.14353430002908377,
+          "name": "qk_splitseq_tile64_plus_softmax_v",
+          "repeat": 60,
+          "seconds": 0.008612058001745027
+        },
+        {
+          "check_against_mode": 6,
+          "max_abs_err": 0.0,
+          "mean_abs_err": 0.0,
+          "mode": 35,
+          "ms_per_call": 0.09689760002705346,
+          "name": "splitseq_tile32_partial_only",
+          "repeat": 60,
+          "seconds": 0.005813856001623208
+        },
+        {
+          "check_against_mode": 6,
+          "max_abs_err": 0.0,
+          "mean_abs_err": 0.0,
+          "mode": 36,
+          "ms_per_call": 0.09421016669269495,
+          "name": "splitseq_tile64_partial_only",
+          "repeat": 60,
+          "seconds": 0.005652610001561698
+        },
+        {
+          "check_against_mode": 6,
+          "max_abs_err": 1.1920928955078125e-07,
+          "mean_abs_err": 1.23042180888433e-08,
+          "mode": 39,
+          "ms_per_call": 0.10366951664764201,
+          "name": "splitseq_tile32_partial_merge",
+          "repeat": 60,
+          "seconds": 0.006220170998858521
+        },
+        {
+          "check_against_mode": 6,
+          "max_abs_err": 1.1920928955078125e-07,
+          "mean_abs_err": 1.0076702139372173e-08,
+          "mode": 40,
+          "ms_per_call": 0.10073591668818456,
+          "name": "splitseq_tile64_partial_merge",
+          "repeat": 60,
+          "seconds": 0.006044155001291074
+        }
+      ],
+      "seq_len": 2048
+    },
+    {
+      "cache_dtype": "bf16",
+      "kv_cache_dtype_code": 0,
+      "rows": [
+        {
+          "check_against_mode": 6,
+          "max_abs_err": 0.0,
+          "mean_abs_err": 0.0,
+          "mode": 6,
+          "ms_per_call": 2.515922449977855,
+          "name": "qk_scan_plus_softmax_plus_v_reduce_baseline",
+          "repeat": 60,
+          "seconds": 0.1509553469986713
+        },
+        {
+          "check_against_mode": 6,
+          "max_abs_err": 0.0,
+          "mean_abs_err": 0.0,
+          "mode": 31,
+          "ms_per_call": 0.4463266666789423,
+          "name": "qk_splitseq_tile32_plus_softmax_v",
+          "repeat": 60,
+          "seconds": 0.026779600000736536
+        },
+        {
+          "check_against_mode": 6,
+          "max_abs_err": 0.0,
+          "mean_abs_err": 0.0,
+          "mode": 32,
+          "ms_per_call": 0.4461763833508788,
+          "name": "qk_splitseq_tile64_plus_softmax_v",
+          "repeat": 60,
+          "seconds": 0.026770583001052728
+        },
+        {
+          "check_against_mode": 6,
+          "max_abs_err": 0.0,
+          "mean_abs_err": 0.0,
+          "mode": 35,
+          "ms_per_call": 0.2737892833465594,
+          "name": "splitseq_tile32_partial_only",
+          "repeat": 60,
+          "seconds": 0.016427357000793563
+        },
+        {
+          "check_against_mode": 6,
+          "max_abs_err": 0.0,
+          "mean_abs_err": 0.0,
+          "mode": 36,
+          "ms_per_call": 0.2643237500402999,
+          "name": "splitseq_tile64_partial_only",
+          "repeat": 60,
+          "seconds": 0.015859425002417993
+        },
+        {
+          "check_against_mode": 6,
+          "max_abs_err": 1.7881393432617188e-07,
+          "mean_abs_err": 8.430539821802085e-09,
+          "mode": 39,
+          "ms_per_call": 0.2730401833105134,
+          "name": "splitseq_tile32_partial_merge",
+          "repeat": 60,
+          "seconds": 0.016382410998630803
+        },
+        {
+          "check_against_mode": 6,
+          "max_abs_err": 1.1920928955078125e-07,
+          "mean_abs_err": 4.74458605737027e-09,
+          "mode": 40,
+          "ms_per_call": 0.27349273338283336,
+          "name": "splitseq_tile64_partial_merge",
+          "repeat": 60,
+          "seconds": 0.01640956400297
+        }
+      ],
+      "seq_len": 4096
+    }
+  ],
+  "head_dim": 256,
+  "heads": 16,
+  "kv_heads": 4,
+  "mode": "qfast-full-attention-attribution-profile",
+  "notes": {
+    "bf16_cache": "matches the default runtime KV cache storage more closely than the older standalone FP32-only profile",
+    "default_warp1_decode_path": "disabled unless QFAST_FULL_ATTN_WARP1_MIN_SEQ is set to a positive threshold",
+    "mode_0": "q/k norm plus current-token KV write on the fused baseline path",
+    "mode_7": "split path that adds q/k norm plus current-token KV write before QK scores, softmax, and V reduce"
+  },
+  "repeat": 60
+}

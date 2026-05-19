@@ -1,0 +1,65 @@
+{
+  "comparisons": [],
+  "heads": 16,
+  "hidden_size_reference": 2560,
+  "interpretation": {
+    "chunk_launch_shape": "one launch per chunk with grid(head, token); still scans seq inside each block, but removes per-token launch overhead",
+    "kernel_shape": "one block per head, one launch per token; QK scores loop over seq inside each block",
+    "what_to_check": "linear seq scaling indicates historical KV scan; low estimated bandwidth and low GOP/s indicates naive launch/block shape rather than saturating memory or compute"
+  },
+  "mode": "qfast-full-qk-scores-profile",
+  "rows": [
+    {
+      "chunk": 1,
+      "estimated_read_gb_per_s": 39.74611622513887,
+      "head_dim": 256,
+      "kernel": "token_launch",
+      "ms_per_chunk": 0.05317591253515275,
+      "ms_per_token": 0.05317591253515275,
+      "num_heads": 16,
+      "repeat": 80,
+      "score_gop_per_s": 19.873058112569435,
+      "seconds": 0.00425407300281222,
+      "seq_len": 128
+    },
+    {
+      "chunk": 1,
+      "estimated_read_gb_per_s": 39.10257072464772,
+      "head_dim": 256,
+      "kernel": "token_launch",
+      "ms_per_chunk": 0.21494729999176343,
+      "ms_per_token": 0.21494729999176343,
+      "num_heads": 16,
+      "repeat": 80,
+      "score_gop_per_s": 19.55128536232386,
+      "seconds": 0.017195783999341074,
+      "seq_len": 512
+    },
+    {
+      "chunk": 1,
+      "estimated_read_gb_per_s": 53.34493816257962,
+      "head_dim": 256,
+      "kernel": "token_launch",
+      "ms_per_chunk": 0.314811499993084,
+      "ms_per_token": 0.314811499993084,
+      "num_heads": 16,
+      "repeat": 80,
+      "score_gop_per_s": 26.67246908128981,
+      "seconds": 0.02518491999944672,
+      "seq_len": 1024
+    },
+    {
+      "chunk": 1,
+      "estimated_read_gb_per_s": 47.92725427730866,
+      "head_dim": 256,
+      "kernel": "token_launch",
+      "ms_per_chunk": 0.7004535625128483,
+      "ms_per_token": 0.7004535625128483,
+      "num_heads": 16,
+      "repeat": 80,
+      "score_gop_per_s": 23.96362713865433,
+      "seconds": 0.056036285001027863,
+      "seq_len": 2048
+    }
+  ]
+}

@@ -1,0 +1,273 @@
+{
+  "decode_lengths": [
+    128,
+    512
+  ],
+  "max_seq": 648,
+  "mode": "qfast-full-attention-layer-profile",
+  "prompt_actual_tokens": 128,
+  "prompt_target_tokens": 128,
+  "rows": [
+    {
+      "full_attention_layers": [
+        {
+          "full_int4_o_projection_ms": 8.47097597643733,
+          "full_qk_norm_rope_ms": 0.0,
+          "full_qk_scores_ms": 0.0,
+          "full_qkv_projection_ms": 18.404864072799683,
+          "full_softmax_ms": 0.0,
+          "full_v_accumulate_ms": 0.0,
+          "layer": 3,
+          "rope_kv_write_attention_ms": 16.783584028482437,
+          "rope_share": 0.17241445053385915,
+          "total_ms": 97.34441618155688
+        },
+        {
+          "full_int4_o_projection_ms": 8.716992035508156,
+          "full_qk_norm_rope_ms": 0.0,
+          "full_qk_scores_ms": 0.0,
+          "full_qkv_projection_ms": 18.20064002275467,
+          "full_softmax_ms": 0.0,
+          "full_v_accumulate_ms": 0.0,
+          "layer": 7,
+          "rope_kv_write_attention_ms": 16.48067196458578,
+          "rope_share": 0.17117691067752103,
+          "total_ms": 96.27859212644398
+        },
+        {
+          "full_int4_o_projection_ms": 8.581183984875679,
+          "full_qk_norm_rope_ms": 0.0,
+          "full_qk_scores_ms": 0.0,
+          "full_qkv_projection_ms": 18.40982399880886,
+          "full_softmax_ms": 0.0,
+          "full_v_accumulate_ms": 0.0,
+          "layer": 11,
+          "rope_kv_write_attention_ms": 16.465376026928425,
+          "rope_share": 0.17104146104763707,
+          "total_ms": 96.26540796644986
+        },
+        {
+          "full_int4_o_projection_ms": 8.644927982240915,
+          "full_qk_norm_rope_ms": 0.0,
+          "full_qk_scores_ms": 0.0,
+          "full_qkv_projection_ms": 18.054431900382042,
+          "full_softmax_ms": 0.0,
+          "full_v_accumulate_ms": 0.0,
+          "layer": 15,
+          "rope_kv_write_attention_ms": 16.85359989106655,
+          "rope_share": 0.17370851065563034,
+          "total_ms": 97.02230378612876
+        },
+        {
+          "full_int4_o_projection_ms": 8.576319988816977,
+          "full_qk_norm_rope_ms": 0.0,
+          "full_qk_scores_ms": 0.0,
+          "full_qkv_projection_ms": 18.14150406420231,
+          "full_softmax_ms": 0.0,
+          "full_v_accumulate_ms": 0.0,
+          "layer": 19,
+          "rope_kv_write_attention_ms": 16.625247940421104,
+          "rope_share": 0.17101152512055243,
+          "total_ms": 97.21711989119649
+        },
+        {
+          "full_int4_o_projection_ms": 8.826912008225918,
+          "full_qk_norm_rope_ms": 0.0,
+          "full_qk_scores_ms": 0.0,
+          "full_qkv_projection_ms": 18.18911997973919,
+          "full_softmax_ms": 0.0,
+          "full_v_accumulate_ms": 0.0,
+          "layer": 23,
+          "rope_kv_write_attention_ms": 16.457183979451656,
+          "rope_share": 0.17057210238430334,
+          "total_ms": 96.48227200936526
+        },
+        {
+          "full_int4_o_projection_ms": 8.51030396670103,
+          "full_qk_norm_rope_ms": 0.0,
+          "full_qk_scores_ms": 0.0,
+          "full_qkv_projection_ms": 18.202784076333046,
+          "full_softmax_ms": 0.0,
+          "full_v_accumulate_ms": 0.0,
+          "layer": 27,
+          "rope_kv_write_attention_ms": 16.743392057716846,
+          "rope_share": 0.17408491095564047,
+          "total_ms": 96.17945613898337
+        },
+        {
+          "full_int4_o_projection_ms": 8.570655968040228,
+          "full_qk_norm_rope_ms": 0.0,
+          "full_qk_scores_ms": 0.0,
+          "full_qkv_projection_ms": 18.20057600736618,
+          "full_softmax_ms": 0.0,
+          "full_v_accumulate_ms": 0.0,
+          "layer": 31,
+          "rope_kv_write_attention_ms": 16.799456037580967,
+          "rope_share": 0.17427926576813538,
+          "total_ms": 96.39388807117939
+        }
+      ],
+      "full_attention_windows": [
+        {
+          "full_int4_o_projection_ms_per_token": 0.5382677493034862,
+          "full_qkv_projection_ms_per_token": 1.1390917509561405,
+          "measured_ms_per_token": 6.040495751338312,
+          "rope_kv_write_attention_ms_per_token": 1.0406914994237013,
+          "rope_share": 0.17228577624495955,
+          "token_end_exclusive": 128,
+          "token_start": 0,
+          "window_index": 0
+        }
+      ],
+      "prompt_prepare_mode": "bf16_chunk_prefill",
+      "wall_ms_per_token": 41.49632721095031,
+      "wall_seconds": 5.31152988300164
+    },
+    {
+      "full_attention_layers": [
+        {
+          "full_int4_o_projection_ms": 34.30588807165623,
+          "full_qk_norm_rope_ms": 0.0,
+          "full_qk_scores_ms": 0.0,
+          "full_qkv_projection_ms": 73.38003216683865,
+          "full_softmax_ms": 0.0,
+          "full_v_accumulate_ms": 0.0,
+          "layer": 3,
+          "rope_kv_write_attention_ms": 122.16182402521372,
+          "rope_share": 0.2763898801135225,
+          "total_ms": 441.9909440064803
+        },
+        {
+          "full_int4_o_projection_ms": 34.600031938403845,
+          "full_qk_norm_rope_ms": 0.0,
+          "full_qk_scores_ms": 0.0,
+          "full_qkv_projection_ms": 73.18895988166332,
+          "full_softmax_ms": 0.0,
+          "full_v_accumulate_ms": 0.0,
+          "layer": 7,
+          "rope_kv_write_attention_ms": 122.5261121019721,
+          "rope_share": 0.2757341960208127,
+          "total_ms": 444.36313620209694
+        },
+        {
+          "full_int4_o_projection_ms": 34.64803199842572,
+          "full_qk_norm_rope_ms": 0.0,
+          "full_qk_scores_ms": 0.0,
+          "full_qkv_projection_ms": 73.35414415597916,
+          "full_softmax_ms": 0.0,
+          "full_v_accumulate_ms": 0.0,
+          "layer": 11,
+          "rope_kv_write_attention_ms": 121.90227173268795,
+          "rope_share": 0.27543689800492793,
+          "total_ms": 442.57785581983626
+        },
+        {
+          "full_int4_o_projection_ms": 34.484639924019575,
+          "full_qk_norm_rope_ms": 0.0,
+          "full_qk_scores_ms": 0.0,
+          "full_qkv_projection_ms": 73.06588786840439,
+          "full_softmax_ms": 0.0,
+          "full_v_accumulate_ms": 0.0,
+          "layer": 15,
+          "rope_kv_write_attention_ms": 122.27190376073122,
+          "rope_share": 0.27553861287286197,
+          "total_ms": 443.7559675788507
+        },
+        {
+          "full_int4_o_projection_ms": 34.75836783647537,
+          "full_qk_norm_rope_ms": 0.0,
+          "full_qk_scores_ms": 0.0,
+          "full_qkv_projection_ms": 73.00531208515167,
+          "full_softmax_ms": 0.0,
+          "full_v_accumulate_ms": 0.0,
+          "layer": 19,
+          "rope_kv_write_attention_ms": 122.42934396117926,
+          "rope_share": 0.27666165832059925,
+          "total_ms": 442.5237118303776
+        },
+        {
+          "full_int4_o_projection_ms": 34.40240005403757,
+          "full_qk_norm_rope_ms": 0.0,
+          "full_qk_scores_ms": 0.0,
+          "full_qkv_projection_ms": 73.4710400402546,
+          "full_softmax_ms": 0.0,
+          "full_v_accumulate_ms": 0.0,
+          "layer": 23,
+          "rope_kv_write_attention_ms": 122.3645118996501,
+          "rope_share": 0.27679226816132907,
+          "total_ms": 442.08067195117474
+        },
+        {
+          "full_int4_o_projection_ms": 34.34169598296285,
+          "full_qk_norm_rope_ms": 0.0,
+          "full_qk_scores_ms": 0.0,
+          "full_qkv_projection_ms": 72.90383997559547,
+          "full_softmax_ms": 0.0,
+          "full_v_accumulate_ms": 0.0,
+          "layer": 27,
+          "rope_kv_write_attention_ms": 121.77516782283783,
+          "rope_share": 0.27587193284884054,
+          "total_ms": 441.4191997181624
+        },
+        {
+          "full_int4_o_projection_ms": 34.658847972750664,
+          "full_qk_norm_rope_ms": 0.0,
+          "full_qk_scores_ms": 0.0,
+          "full_qkv_projection_ms": 74.3978241533041,
+          "full_softmax_ms": 0.0,
+          "full_v_accumulate_ms": 0.0,
+          "layer": 31,
+          "rope_kv_write_attention_ms": 122.71199987083673,
+          "rope_share": 0.2759740736596054,
+          "total_ms": 444.6504638772458
+        }
+      ],
+      "full_attention_windows": [
+        {
+          "full_int4_o_projection_ms_per_token": 0.5452265006315429,
+          "full_qkv_projection_ms_per_token": 1.1551467505050823,
+          "measured_ms_per_token": 6.066963251927518,
+          "rope_kv_write_attention_ms_per_token": 1.0416869993787259,
+          "rope_share": 0.17169825431986493,
+          "token_end_exclusive": 128,
+          "token_start": 0,
+          "window_index": 0
+        },
+        {
+          "full_int4_o_projection_ms_per_token": 0.5396654994692653,
+          "full_qkv_projection_ms_per_token": 1.148282500798814,
+          "measured_ms_per_token": 6.63560524793138,
+          "rope_kv_write_attention_ms_per_token": 1.6194462478160858,
+          "rope_share": 0.24405403686738913,
+          "token_end_exclusive": 256,
+          "token_start": 128,
+          "window_index": 1
+        },
+        {
+          "full_int4_o_projection_ms_per_token": 0.5345764984958805,
+          "full_qkv_projection_ms_per_token": 1.1386902499943972,
+          "measured_ms_per_token": 7.20274999695539,
+          "rope_kv_write_attention_ms_per_token": 2.19981474976521,
+          "rope_share": 0.30541317561973885,
+          "token_end_exclusive": 384,
+          "token_start": 256,
+          "window_index": 2
+        },
+        {
+          "full_int4_o_projection_ms_per_token": 0.5383432496746536,
+          "full_qkv_projection_ms_per_token": 1.141998001257889,
+          "measured_ms_per_token": 7.777196745249967,
+          "rope_kv_write_attention_ms_per_token": 2.780795246595517,
+          "rope_share": 0.35755752846215794,
+          "token_end_exclusive": 512,
+          "token_start": 384,
+          "window_index": 3
+        }
+      ],
+      "prompt_prepare_mode": "bf16_chunk_prefill",
+      "wall_ms_per_token": 42.706430351557856,
+      "wall_seconds": 21.865692339997622
+    }
+  ],
+  "window": 128
+}

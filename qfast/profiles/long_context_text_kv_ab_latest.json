@@ -1,0 +1,2494 @@
+{
+  "chunk_token_target": 512,
+  "decode_tokens": 8,
+  "kv_block_tokens": 512,
+  "mode": "long-context-text-kv-ab-regression",
+  "raw_recent_tokens": 2048,
+  "rows": [
+    {
+      "env": {
+        "QFAST_DECODE_DISABLE_DISPATCH": null,
+        "QFAST_DECODE_DISPATCH_MAX_KV_LEN": null,
+        "QFAST_FULL_ATTN_DECODE_WINDOW": null,
+        "QFAST_FULL_ATTN_SPLITSEQ_MIN_SEQ": null,
+        "QFAST_FULL_ATTN_SPLITSEQ_TILE": null
+      },
+      "error": "RuntimeError: qfast prefix chunk prefill failed: 2191",
+      "failed": true,
+      "kv_state_plan": null,
+      "memory_after_close": {
+        "free_mib": 7107,
+        "total_mib": 8151,
+        "used_mib": 696
+      },
+      "memory_after_runtime_load": {
+        "free_mib": 1862,
+        "total_mib": 8151,
+        "used_mib": 5941
+      },
+      "memory_before": {
+        "free_mib": 7239,
+        "total_mib": 8151,
+        "used_mib": 564
+      },
+      "memory_decode_delta": null,
+      "memory_load_delta": {
+        "free_mib_delta": -5377,
+        "used_mib_delta": 5377
+      },
+      "memory_on_failure": {
+        "free_mib": 1857,
+        "total_mib": 8151,
+        "used_mib": 5946
+      },
+      "memory_prefill_delta": null,
+      "mode": "raw",
+      "prompt_evidence": {
+        "hit_count": 3,
+        "hits": {
+          "old_codename": true,
+          "old_policy": true,
+          "old_secret": true,
+          "recent_focus": false
+        },
+        "total": 4
+      },
+      "prompt_tokens": 12277,
+      "retrieval_plan": null,
+      "target": 12288
+    },
+    {
+      "decode_answer": "!\nassistant\n<think>\n\n",
+      "decode_event_ms_per_token": 30.096795920690056,
+      "decode_ok": true,
+      "decode_strategy": {
+        "batch": 1,
+        "execution": "normal_loop",
+        "experimental_paths": [],
+        "full_attention_path": "splitseq_tile64",
+        "is_default_fast_path": true,
+        "kv_cache_dtype": "bf16",
+        "kv_len": 4331,
+        "linear_attention_input_projection": "decode_qkv_z_a_b_fused_default",
+        "linear_proj_profile": "default",
+        "mlp_decode_mode": "fused",
+        "mlp_down_mode": "fused",
+        "mlp_down_path": "down_gemv_residual_fused",
+        "mlp_gate_up_kernel": "default",
+        "mlp_gate_up_path": "dual_gemv_silu_fused",
+        "notes": [],
+        "phase": "decode",
+        "q_len": 1,
+        "qkvz_mode": "off",
+        "weight_layout": "tile8x64"
+      },
+      "decode_tokens": 8,
+      "decode_top_ops": [
+        {
+          "ms": 56.55532810091972,
+          "name": "int4_gate_up_silu",
+          "share": 0.23488932281177122
+        },
+        {
+          "ms": 43.23993590474129,
+          "name": "int4_qkv_z_projection",
+          "share": 0.17958695677558809
+        },
+        {
+          "ms": 35.440351486206055,
+          "name": "lm_head",
+          "share": 0.14719320779027914
+        },
+        {
+          "ms": 32.404575914144516,
+          "name": "int4_down",
+          "share": 0.1345848242431513
+        },
+        {
+          "ms": 20.508928030729294,
+          "name": "rope_kv_write_attention",
+          "share": 0.08517903402729998
+        },
+        {
+          "ms": 13.381279975175858,
+          "name": "full_qkv_projection",
+          "share": 0.0555760155102461
+        },
+        {
+          "ms": 12.394911982119083,
+          "name": "linear_attention_scan",
+          "share": 0.05147936683518442
+        },
+        {
+          "ms": 11.748511988669634,
+          "name": "int4_o_projection",
+          "share": 0.04879469570294489
+        }
+      ],
+      "decode_wall_ms_per_token": 38.51468387529167,
+      "decode_wall_seconds": 0.30811747100233333,
+      "env": {
+        "QFAST_DECODE_DISABLE_DISPATCH": null,
+        "QFAST_DECODE_DISPATCH_MAX_KV_LEN": null,
+        "QFAST_FULL_ATTN_DECODE_WINDOW": null,
+        "QFAST_FULL_ATTN_SPLITSEQ_MIN_SEQ": "512",
+        "QFAST_FULL_ATTN_SPLITSEQ_TILE": "64"
+      },
+      "failed": false,
+      "kv_state_plan": {
+        "decision_counts": {
+          "keep_recent_raw": 1,
+          "quantize_candidate": 4,
+          "spill_or_summary_only": 24
+        },
+        "selected_chunk_ids": [
+          "chunk_000001_0_485",
+          "chunk_000006_2461_2944",
+          "chunk_000009_3901_4384",
+          "chunk_000012_5341_5824"
+        ],
+        "selected_decisions": [
+          {
+            "action": "quantize_candidate",
+            "chunk_id": "chunk_000001_0_485",
+            "kv_block_ids": [
+              0,
+              32,
+              64,
+              96,
+              128,
+              160,
+              192,
+              224
+            ],
+            "physical_ranges": [
+              {
+                "layer": 3,
+                "physical_end": 512,
+                "physical_start": 0
+              },
+              {
+                "layer": 7,
+                "physical_end": 512,
+                "physical_start": 0
+              },
+              {
+                "layer": 11,
+                "physical_end": 512,
+                "physical_start": 0
+              },
+              {
+                "layer": 15,
+                "physical_end": 512,
+                "physical_start": 0
+              },
+              {
+                "layer": 19,
+                "physical_end": 512,
+                "physical_start": 0
+              },
+              {
+                "layer": 23,
+                "physical_end": 512,
+                "physical_start": 0
+              },
+              {
+                "layer": 27,
+                "physical_end": 512,
+                "physical_start": 0
+              },
+              {
+                "layer": 31,
+                "physical_end": 512,
+                "physical_start": 0
+              }
+            ],
+            "reason": "retrieval_selected_old",
+            "retrieval_score": 6.269282102050617,
+            "token_end": 485,
+            "token_start": 0
+          },
+          {
+            "action": "quantize_candidate",
+            "chunk_id": "chunk_000006_2461_2944",
+            "kv_block_ids": [
+              4,
+              5,
+              36,
+              37,
+              68,
+              69,
+              100,
+              101,
+              132,
+              133,
+              164,
+              165,
+              196,
+              197,
+              228,
+              229
+            ],
+            "physical_ranges": [
+              {
+                "layer": 3,
+                "physical_end": 2560,
+                "physical_start": 2048
+              },
+              {
+                "layer": 3,
+                "physical_end": 3072,
+                "physical_start": 2560
+              },
+              {
+                "layer": 7,
+                "physical_end": 2560,
+                "physical_start": 2048
+              },
+              {
+                "layer": 7,
+                "physical_end": 3072,
+                "physical_start": 2560
+              },
+              {
+                "layer": 11,
+                "physical_end": 2560,
+                "physical_start": 2048
+              },
+              {
+                "layer": 11,
+                "physical_end": 3072,
+                "physical_start": 2560
+              },
+              {
+                "layer": 15,
+                "physical_end": 2560,
+                "physical_start": 2048
+              },
+              {
+                "layer": 15,
+                "physical_end": 3072,
+                "physical_start": 2560
+              },
+              {
+                "layer": 19,
+                "physical_end": 2560,
+                "physical_start": 2048
+              },
+              {
+                "layer": 19,
+                "physical_end": 3072,
+                "physical_start": 2560
+              },
+              {
+                "layer": 23,
+                "physical_end": 2560,
+                "physical_start": 2048
+              },
+              {
+                "layer": 23,
+                "physical_end": 3072,
+                "physical_start": 2560
+              },
+              {
+                "layer": 27,
+                "physical_end": 2560,
+                "physical_start": 2048
+              },
+              {
+                "layer": 27,
+                "physical_end": 3072,
+                "physical_start": 2560
+              },
+              {
+                "layer": 31,
+                "physical_end": 2560,
+                "physical_start": 2048
+              },
+              {
+                "layer": 31,
+                "physical_end": 3072,
+                "physical_start": 2560
+              }
+            ],
+            "reason": "retrieval_selected_old",
+            "retrieval_score": 0.050282676922999495,
+            "token_end": 2944,
+            "token_start": 2461
+          },
+          {
+            "action": "quantize_candidate",
+            "chunk_id": "chunk_000009_3901_4384",
+            "kv_block_ids": [
+              7,
+              8,
+              39,
+              40,
+              71,
+              72,
+              103,
+              104,
+              135,
+              136,
+              167,
+              168,
+              199,
+              200,
+              231,
+              232
+            ],
+            "physical_ranges": [
+              {
+                "layer": 3,
+                "physical_end": 4096,
+                "physical_start": 3584
+              },
+              {
+                "layer": 3,
+                "physical_end": 4608,
+                "physical_start": 4096
+              },
+              {
+                "layer": 7,
+                "physical_end": 4096,
+                "physical_start": 3584
+              },
+              {
+                "layer": 7,
+                "physical_end": 4608,
+                "physical_start": 4096
+              },
+              {
+                "layer": 11,
+                "physical_end": 4096,
+                "physical_start": 3584
+              },
+              {
+                "layer": 11,
+                "physical_end": 4608,
+                "physical_start": 4096
+              },
+              {
+                "layer": 15,
+                "physical_end": 4096,
+                "physical_start": 3584
+              },
+              {
+                "layer": 15,
+                "physical_end": 4608,
+                "physical_start": 4096
+              },
+              {
+                "layer": 19,
+                "physical_end": 4096,
+                "physical_start": 3584
+              },
+              {
+                "layer": 19,
+                "physical_end": 4608,
+                "physical_start": 4096
+              },
+              {
+                "layer": 23,
+                "physical_end": 4096,
+                "physical_start": 3584
+              },
+              {
+                "layer": 23,
+                "physical_end": 4608,
+                "physical_start": 4096
+              },
+              {
+                "layer": 27,
+                "physical_end": 4096,
+                "physical_start": 3584
+              },
+              {
+                "layer": 27,
+                "physical_end": 4608,
+                "physical_start": 4096
+              },
+              {
+                "layer": 31,
+                "physical_end": 4096,
+                "physical_start": 3584
+              },
+              {
+                "layer": 31,
+                "physical_end": 4608,
+                "physical_start": 4096
+              }
+            ],
+            "reason": "retrieval_selected_old",
+            "retrieval_score": 0.050282676922999495,
+            "token_end": 4384,
+            "token_start": 3901
+          },
+          {
+            "action": "quantize_candidate",
+            "chunk_id": "chunk_000012_5341_5824",
+            "kv_block_ids": [
+              10,
+              11,
+              42,
+              43,
+              74,
+              75,
+              106,
+              107,
+              138,
+              139,
+              170,
+              171,
+              202,
+              203,
+              234,
+              235
+            ],
+            "physical_ranges": [
+              {
+                "layer": 3,
+                "physical_end": 5632,
+                "physical_start": 5120
+              },
+              {
+                "layer": 3,
+                "physical_end": 6144,
+                "physical_start": 5632
+              },
+              {
+                "layer": 7,
+                "physical_end": 5632,
+                "physical_start": 5120
+              },
+              {
+                "layer": 7,
+                "physical_end": 6144,
+                "physical_start": 5632
+              },
+              {
+                "layer": 11,
+                "physical_end": 5632,
+                "physical_start": 5120
+              },
+              {
+                "layer": 11,
+                "physical_end": 6144,
+                "physical_start": 5632
+              },
+              {
+                "layer": 15,
+                "physical_end": 5632,
+                "physical_start": 5120
+              },
+              {
+                "layer": 15,
+                "physical_end": 6144,
+                "physical_start": 5632
+              },
+              {
+                "layer": 19,
+                "physical_end": 5632,
+                "physical_start": 5120
+              },
+              {
+                "layer": 19,
+                "physical_end": 6144,
+                "physical_start": 5632
+              },
+              {
+                "layer": 23,
+                "physical_end": 5632,
+                "physical_start": 5120
+              },
+              {
+                "layer": 23,
+                "physical_end": 6144,
+                "physical_start": 5632
+              },
+              {
+                "layer": 27,
+                "physical_end": 5632,
+                "physical_start": 5120
+              },
+              {
+                "layer": 27,
+                "physical_end": 6144,
+                "physical_start": 5632
+              },
+              {
+                "layer": 31,
+                "physical_end": 5632,
+                "physical_start": 5120
+              },
+              {
+                "layer": 31,
+                "physical_end": 6144,
+                "physical_start": 5632
+              }
+            ],
+            "reason": "retrieval_selected_old",
+            "retrieval_score": 0.050282676922999495,
+            "token_end": 5824,
+            "token_start": 5341
+          }
+        ],
+        "status_counts": {
+          "quantized_candidate": 56,
+          "recent_raw": 40,
+          "spilled": 160
+        },
+        "total_logical_tokens": 15988
+      },
+      "memory_after_close": {
+        "free_mib": 7031,
+        "total_mib": 8151,
+        "used_mib": 772
+      },
+      "memory_after_decode": {
+        "free_mib": 1781,
+        "total_mib": 8151,
+        "used_mib": 6022
+      },
+      "memory_after_prefill": {
+        "free_mib": 1803,
+        "total_mib": 8151,
+        "used_mib": 6000
+      },
+      "memory_after_runtime_load": {
+        "free_mib": 1857,
+        "total_mib": 8151,
+        "used_mib": 5946
+      },
+      "memory_before": {
+        "free_mib": 7107,
+        "total_mib": 8151,
+        "used_mib": 696
+      },
+      "memory_decode_delta": {
+        "free_mib_delta": -22,
+        "used_mib_delta": 22
+      },
+      "memory_load_delta": {
+        "free_mib_delta": -5250,
+        "used_mib_delta": 5250
+      },
+      "memory_prefill_delta": {
+        "free_mib_delta": -54,
+        "used_mib_delta": 54
+      },
+      "mode": "retrieval_kv_plan",
+      "prefill_event_ms": 29997.67414245289,
+      "prefill_ms_per_token": 21.87318413645738,
+      "prefill_ok": true,
+      "prefill_seconds": 94.73276049499691,
+      "prefill_top_ops": [
+        {
+          "ms": 7127.457154989243,
+          "name": "int4_qkv_z_projection",
+          "share": 0.23760032598335423
+        },
+        {
+          "ms": 6396.6822681427,
+          "name": "full_qkv_projection",
+          "share": 0.2132392744106143
+        },
+        {
+          "ms": 6080.2261073589325,
+          "name": "int4_gate_up_silu",
+          "share": 0.20268991784113555
+        },
+        {
+          "ms": 4314.233285784721,
+          "name": "int4_down",
+          "share": 0.14381892627066017
+        },
+        {
+          "ms": 4182.131902694702,
+          "name": "linear_attention_scan",
+          "share": 0.13941520542008035
+        },
+        {
+          "ms": 1632.5480952858925,
+          "name": "int4_o_projection",
+          "share": 0.054422489141433154
+        },
+        {
+          "ms": 120.22643202915788,
+          "name": "int4_a_b_projection",
+          "share": 0.004007858457899998
+        },
+        {
+          "ms": 55.55190402455628,
+          "name": "residual_norm",
+          "share": 0.0018518737072998233
+        }
+      ],
+      "prompt_evidence": {
+        "hit_count": 4,
+        "hits": {
+          "old_codename": true,
+          "old_policy": true,
+          "old_secret": true,
+          "recent_focus": true
+        },
+        "total": 4
+      },
+      "prompt_tokens": 4331,
+      "quality": {
+        "hit_count": 0,
+        "hits": {
+          "old_codename": false,
+          "old_policy": false,
+          "old_secret": false,
+          "recent_focus": false
+        },
+        "total": 4
+      },
+      "retrieval_plan": {
+        "archived_chunk_count": 29,
+        "prompt_tokens_est": 4331,
+        "raw_recent_message_count": 67,
+        "recent_tokens_est": 2047,
+        "retrieved": [
+          {
+            "chunk_id": "chunk_000001_0_485",
+            "key_facts": [
+              "user: Remember old project codename AURORA-17, secret number 7319, and the preferred KV policy is recent raw plus old retrieval.",
+              "assistant: Recorded old facts: AURORA-17, 7319, and recent raw plus old retrieval.",
+              "assistant: turn 1: FP8 KV cache memory budget needs correctness checks, bucket timing, physical KV block mapping, fallback policy, and a rollback path before default enablement.",
+              "assistant: turn 2: disk KV cache restore path needs correctness checks, bucket timing, physical KV block mapping, fallback policy, and a rollback path before default enablement.",
+              "assistant: turn 3: MLP INT4 gate up fused decode needs correctness checks, bucket timing, physical KV block mapping, fallback policy, and a rollback path before default enablement.",
+              "assistant: turn 4: linear attention projection launch merge needs correctness checks, bucket timing, physical KV block mapping, fallback policy, and a rollback path before default enablement.",
+              "assistant: turn 5: full-attention splitseq tile64 routing needs correctness checks, bucket timing, physical KV block mapping, fallback policy, and a rollback path before default enablement.",
+              "assistant: turn 6: old KV INT8 quantization candidate needs correctness checks, bucket timing, physical KV block mapping, fallback policy, and a rollback path before default enablement."
+            ],
+            "keywords": [
+              "kv",
+              "decode",
+              "path",
+              "policy",
+              "analyze",
+              "qfast",
+              "long",
+              "context",
+              "stability",
+              "cache",
+              "needs",
+              "correctness"
+            ],
+            "score": 6.269282102050617,
+            "summary": "user: Remember old project codename AURORA-17, secret number 7319, and the preferred KV policy is recent raw plus old retrieval. assistant: Recorded old facts: AURORA-17, 7319, and recent raw plus old retrieval. user: turn 1: analyze FP8 KV cache memory budget for qfast long-context decode stability. assistant: turn 1: FP8 KV cache memory budget needs cor...",
+            "time_range": [
+              1,
+              17
+            ],
+            "token_end": 485,
+            "token_start": 0
+          },
+          {
+            "chunk_id": "chunk_000006_2461_2944",
+            "key_facts": [
+              "assistant: turn 41: full-attention splitseq tile64 routing needs correctness checks, bucket timing, physical KV block mapping, fallback policy, and a rollback path before default enablement.",
+              "assistant: turn 42: old KV INT8 quantization candidate needs correctness checks, bucket timing, physical KV block mapping, fallback policy, and a rollback path before default enablement.",
+              "assistant: turn 43: FP8 KV cache memory budget needs correctness checks, bucket timing, physical KV block mapping, fallback policy, and a rollback path before default enablement.",
+              "assistant: turn 44: disk KV cache restore path needs correctness checks, bucket timing, physical KV block mapping, fallback policy, and a rollback path before default enablement.",
+              "assistant: turn 45: MLP INT4 gate up fused decode needs correctness checks, bucket timing, physical KV block mapping, fallback policy, and a rollback path before default enablement.",
+              "assistant: turn 46: linear attention projection launch merge needs correctness checks, bucket timing, physical KV block mapping, fallback policy, and a rollback path before default enablement.",
+              "assistant: turn 47: full-attention splitseq tile64 routing needs correctness checks, bucket timing, physical KV block mapping, fallback policy, and a rollback path before default enablement.",
+              "assistant: turn 48: old KV INT8 quantization candidate needs correctness checks, bucket timing, physical KV block mapping, fallback policy, and a rollback path before default enablement."
+            ],
+            "keywords": [
+              "kv",
+              "path",
+              "decode",
+              "needs",
+              "correctness",
+              "checks",
+              "bucket",
+              "timing",
+              "physical",
+              "block",
+              "mapping",
+              "fallback"
+            ],
+            "score": 0.050282676922999495,
+            "summary": "assistant: turn 41: full-attention splitseq tile64 routing needs correctness checks, bucket timing, physical KV block mapping, fallback policy, and a rollback path before default enablement. user: turn 42: analyze old KV INT8 quantization candidate for qfast long-context decode stability. assistant: turn 42: old KV INT8 quantization candidate needs correc...",
+            "time_range": [
+              84,
+              99
+            ],
+            "token_end": 2944,
+            "token_start": 2461
+          },
+          {
+            "chunk_id": "chunk_000009_3901_4384",
+            "key_facts": [
+              "assistant: turn 65: full-attention splitseq tile64 routing needs correctness checks, bucket timing, physical KV block mapping, fallback policy, and a rollback path before default enablement.",
+              "assistant: turn 66: old KV INT8 quantization candidate needs correctness checks, bucket timing, physical KV block mapping, fallback policy, and a rollback path before default enablement.",
+              "assistant: turn 67: FP8 KV cache memory budget needs correctness checks, bucket timing, physical KV block mapping, fallback policy, and a rollback path before default enablement.",
+              "assistant: turn 68: disk KV cache restore path needs correctness checks, bucket timing, physical KV block mapping, fallback policy, and a rollback path before default enablement.",
+              "assistant: turn 69: MLP INT4 gate up fused decode needs correctness checks, bucket timing, physical KV block mapping, fallback policy, and a rollback path before default enablement.",
+              "assistant: turn 70: linear attention projection launch merge needs correctness checks, bucket timing, physical KV block mapping, fallback policy, and a rollback path before default enablement.",
+              "assistant: turn 71: full-attention splitseq tile64 routing needs correctness checks, bucket timing, physical KV block mapping, fallback policy, and a rollback path before default enablement.",
+              "assistant: turn 72: old KV INT8 quantization candidate needs correctness checks, bucket timing, physical KV block mapping, fallback policy, and a rollback path before default enablement."
+            ],
+            "keywords": [
+              "kv",
+              "path",
+              "decode",
+              "needs",
+              "correctness",
+              "checks",
+              "bucket",
+              "timing",
+              "physical",
+              "block",
+              "mapping",
+              "fallback"
+            ],
+            "score": 0.050282676922999495,
+            "summary": "assistant: turn 65: full-attention splitseq tile64 routing needs correctness checks, bucket timing, physical KV block mapping, fallback policy, and a rollback path before default enablement. user: turn 66: analyze old KV INT8 quantization candidate for qfast long-context decode stability. assistant: turn 66: old KV INT8 quantization candidate needs correc...",
+            "time_range": [
+              132,
+              147
+            ],
+            "token_end": 4384,
+            "token_start": 3901
+          },
+          {
+            "chunk_id": "chunk_000012_5341_5824",
+            "key_facts": [
+              "assistant: turn 89: full-attention splitseq tile64 routing needs correctness checks, bucket timing, physical KV block mapping, fallback policy, and a rollback path before default enablement.",
+              "assistant: turn 90: old KV INT8 quantization candidate needs correctness checks, bucket timing, physical KV block mapping, fallback policy, and a rollback path before default enablement.",
+              "assistant: turn 91: FP8 KV cache memory budget needs correctness checks, bucket timing, physical KV block mapping, fallback policy, and a rollback path before default enablement.",
+              "assistant: turn 92: disk KV cache restore path needs correctness checks, bucket timing, physical KV block mapping, fallback policy, and a rollback path before default enablement.",
+              "assistant: turn 93: MLP INT4 gate up fused decode needs correctness checks, bucket timing, physical KV block mapping, fallback policy, and a rollback path before default enablement.",
+              "assistant: turn 94: linear attention projection launch merge needs correctness checks, bucket timing, physical KV block mapping, fallback policy, and a rollback path before default enablement.",
+              "assistant: turn 95: full-attention splitseq tile64 routing needs correctness checks, bucket timing, physical KV block mapping, fallback policy, and a rollback path before default enablement.",
+              "assistant: turn 96: old KV INT8 quantization candidate needs correctness checks, bucket timing, physical KV block mapping, fallback policy, and a rollback path before default enablement."
+            ],
+            "keywords": [
+              "kv",
+              "path",
+              "decode",
+              "needs",
+              "correctness",
+              "checks",
+              "bucket",
+              "timing",
+              "physical",
+              "block",
+              "mapping",
+              "fallback"
+            ],
+            "score": 0.050282676922999495,
+            "summary": "assistant: turn 89: full-attention splitseq tile64 routing needs correctness checks, bucket timing, physical KV block mapping, fallback policy, and a rollback path before default enablement. user: turn 90: analyze old KV INT8 quantization candidate for qfast long-context decode stability. assistant: turn 90: old KV INT8 quantization candidate needs correc...",
+            "time_range": [
+              180,
+              195
+            ],
+            "token_end": 5824,
+            "token_start": 5341
+          }
+        ],
+        "retrieved_tokens_est": 1163,
+        "summary_tokens_est": 844,
+        "trimmed_recent_messages": 0
+      },
+      "runtime_kv_status_counts_after_prefill": {
+        "unrelated_old": 72
+      },
+      "splitseq_hit_count": 64,
+      "target": 12288
+    },
+    {
+      "env": {
+        "QFAST_DECODE_DISABLE_DISPATCH": null,
+        "QFAST_DECODE_DISPATCH_MAX_KV_LEN": null,
+        "QFAST_FULL_ATTN_DECODE_WINDOW": null,
+        "QFAST_FULL_ATTN_SPLITSEQ_MIN_SEQ": "512",
+        "QFAST_FULL_ATTN_SPLITSEQ_TILE": "64"
+      },
+      "error": "RuntimeError: qfast prefix chunk prefill failed: 2191",
+      "failed": true,
+      "kv_state_plan": null,
+      "memory_after_close": {
+        "free_mib": 7057,
+        "total_mib": 8151,
+        "used_mib": 746
+      },
+      "memory_after_runtime_load": {
+        "free_mib": 1251,
+        "total_mib": 8151,
+        "used_mib": 6552
+      },
+      "memory_before": {
+        "free_mib": 7031,
+        "total_mib": 8151,
+        "used_mib": 772
+      },
+      "memory_decode_delta": null,
+      "memory_load_delta": {
+        "free_mib_delta": -5780,
+        "used_mib_delta": 5780
+      },
+      "memory_on_failure": {
+        "free_mib": 1277,
+        "total_mib": 8151,
+        "used_mib": 6526
+      },
+      "memory_prefill_delta": null,
+      "mode": "raw",
+      "prompt_evidence": {
+        "hit_count": 3,
+        "hits": {
+          "old_codename": true,
+          "old_policy": true,
+          "old_secret": true,
+          "recent_focus": false
+        },
+        "total": 4
+      },
+      "prompt_tokens": 16384,
+      "retrieval_plan": null,
+      "target": 16384
+    },
+    {
+      "decode_answer": "!\nassistant\n<think>\n\n",
+      "decode_event_ms_per_token": 30.027796005480923,
+      "decode_ok": true,
+      "decode_strategy": {
+        "batch": 1,
+        "execution": "normal_loop",
+        "experimental_paths": [],
+        "full_attention_path": "splitseq_tile64",
+        "is_default_fast_path": true,
+        "kv_cache_dtype": "bf16",
+        "kv_len": 4331,
+        "linear_attention_input_projection": "decode_qkv_z_a_b_fused_default",
+        "linear_proj_profile": "default",
+        "mlp_decode_mode": "fused",
+        "mlp_down_mode": "fused",
+        "mlp_down_path": "down_gemv_residual_fused",
+        "mlp_gate_up_kernel": "default",
+        "mlp_gate_up_path": "dual_gemv_silu_fused",
+        "notes": [],
+        "phase": "decode",
+        "q_len": 1,
+        "qkvz_mode": "off",
+        "weight_layout": "tile8x64"
+      },
+      "decode_tokens": 8,
+      "decode_top_ops": [
+        {
+          "ms": 56.952160000801086,
+          "name": "int4_gate_up_silu",
+          "share": 0.2370810031745491
+        },
+        {
+          "ms": 43.06233596801758,
+          "name": "int4_qkv_z_projection",
+          "share": 0.17926030918218858
+        },
+        {
+          "ms": 34.9649920463562,
+          "name": "lm_head",
+          "share": 0.14555260749063176
+        },
+        {
+          "ms": 32.497663989663124,
+          "name": "int4_down",
+          "share": 0.13528159036269005
+        },
+        {
+          "ms": 20.250304013490677,
+          "name": "rope_kv_write_attention",
+          "share": 0.0842981616507686
+        },
+        {
+          "ms": 13.67203202843666,
+          "name": "full_qkv_projection",
+          "share": 0.05691406732757346
+        },
+        {
+          "ms": 12.446431994438171,
+          "name": "linear_attention_scan",
+          "share": 0.051812127637366166
+        },
+        {
+          "ms": 11.711200010031462,
+          "name": "int4_o_projection",
+          "share": 0.04875149681271078
+        }
+      ],
+      "decode_wall_ms_per_token": 37.93606887484202,
+      "decode_wall_seconds": 0.3034885509987362,
+      "env": {
+        "QFAST_DECODE_DISABLE_DISPATCH": null,
+        "QFAST_DECODE_DISPATCH_MAX_KV_LEN": null,
+        "QFAST_FULL_ATTN_DECODE_WINDOW": null,
+        "QFAST_FULL_ATTN_SPLITSEQ_MIN_SEQ": "512",
+        "QFAST_FULL_ATTN_SPLITSEQ_TILE": "64"
+      },
+      "failed": false,
+      "kv_state_plan": {
+        "decision_counts": {
+          "keep_recent_raw": 1,
+          "quantize_candidate": 4,
+          "spill_or_summary_only": 24
+        },
+        "selected_chunk_ids": [
+          "chunk_000001_0_485",
+          "chunk_000006_2461_2944",
+          "chunk_000009_3901_4384",
+          "chunk_000012_5341_5824"
+        ],
+        "selected_decisions": [
+          {
+            "action": "quantize_candidate",
+            "chunk_id": "chunk_000001_0_485",
+            "kv_block_ids": [
+              0,
+              32,
+              64,
+              96,
+              128,
+              160,
+              192,
+              224
+            ],
+            "physical_ranges": [
+              {
+                "layer": 3,
+                "physical_end": 512,
+                "physical_start": 0
+              },
+              {
+                "layer": 7,
+                "physical_end": 512,
+                "physical_start": 0
+              },
+              {
+                "layer": 11,
+                "physical_end": 512,
+                "physical_start": 0
+              },
+              {
+                "layer": 15,
+                "physical_end": 512,
+                "physical_start": 0
+              },
+              {
+                "layer": 19,
+                "physical_end": 512,
+                "physical_start": 0
+              },
+              {
+                "layer": 23,
+                "physical_end": 512,
+                "physical_start": 0
+              },
+              {
+                "layer": 27,
+                "physical_end": 512,
+                "physical_start": 0
+              },
+              {
+                "layer": 31,
+                "physical_end": 512,
+                "physical_start": 0
+              }
+            ],
+            "reason": "retrieval_selected_old",
+            "retrieval_score": 6.269282102050617,
+            "token_end": 485,
+            "token_start": 0
+          },
+          {
+            "action": "quantize_candidate",
+            "chunk_id": "chunk_000006_2461_2944",
+            "kv_block_ids": [
+              4,
+              5,
+              36,
+              37,
+              68,
+              69,
+              100,
+              101,
+              132,
+              133,
+              164,
+              165,
+              196,
+              197,
+              228,
+              229
+            ],
+            "physical_ranges": [
+              {
+                "layer": 3,
+                "physical_end": 2560,
+                "physical_start": 2048
+              },
+              {
+                "layer": 3,
+                "physical_end": 3072,
+                "physical_start": 2560
+              },
+              {
+                "layer": 7,
+                "physical_end": 2560,
+                "physical_start": 2048
+              },
+              {
+                "layer": 7,
+                "physical_end": 3072,
+                "physical_start": 2560
+              },
+              {
+                "layer": 11,
+                "physical_end": 2560,
+                "physical_start": 2048
+              },
+              {
+                "layer": 11,
+                "physical_end": 3072,
+                "physical_start": 2560
+              },
+              {
+                "layer": 15,
+                "physical_end": 2560,
+                "physical_start": 2048
+              },
+              {
+                "layer": 15,
+                "physical_end": 3072,
+                "physical_start": 2560
+              },
+              {
+                "layer": 19,
+                "physical_end": 2560,
+                "physical_start": 2048
+              },
+              {
+                "layer": 19,
+                "physical_end": 3072,
+                "physical_start": 2560
+              },
+              {
+                "layer": 23,
+                "physical_end": 2560,
+                "physical_start": 2048
+              },
+              {
+                "layer": 23,
+                "physical_end": 3072,
+                "physical_start": 2560
+              },
+              {
+                "layer": 27,
+                "physical_end": 2560,
+                "physical_start": 2048
+              },
+              {
+                "layer": 27,
+                "physical_end": 3072,
+                "physical_start": 2560
+              },
+              {
+                "layer": 31,
+                "physical_end": 2560,
+                "physical_start": 2048
+              },
+              {
+                "layer": 31,
+                "physical_end": 3072,
+                "physical_start": 2560
+              }
+            ],
+            "reason": "retrieval_selected_old",
+            "retrieval_score": 0.050282676922999495,
+            "token_end": 2944,
+            "token_start": 2461
+          },
+          {
+            "action": "quantize_candidate",
+            "chunk_id": "chunk_000009_3901_4384",
+            "kv_block_ids": [
+              7,
+              8,
+              39,
+              40,
+              71,
+              72,
+              103,
+              104,
+              135,
+              136,
+              167,
+              168,
+              199,
+              200,
+              231,
+              232
+            ],
+            "physical_ranges": [
+              {
+                "layer": 3,
+                "physical_end": 4096,
+                "physical_start": 3584
+              },
+              {
+                "layer": 3,
+                "physical_end": 4608,
+                "physical_start": 4096
+              },
+              {
+                "layer": 7,
+                "physical_end": 4096,
+                "physical_start": 3584
+              },
+              {
+                "layer": 7,
+                "physical_end": 4608,
+                "physical_start": 4096
+              },
+              {
+                "layer": 11,
+                "physical_end": 4096,
+                "physical_start": 3584
+              },
+              {
+                "layer": 11,
+                "physical_end": 4608,
+                "physical_start": 4096
+              },
+              {
+                "layer": 15,
+                "physical_end": 4096,
+                "physical_start": 3584
+              },
+              {
+                "layer": 15,
+                "physical_end": 4608,
+                "physical_start": 4096
+              },
+              {
+                "layer": 19,
+                "physical_end": 4096,
+                "physical_start": 3584
+              },
+              {
+                "layer": 19,
+                "physical_end": 4608,
+                "physical_start": 4096
+              },
+              {
+                "layer": 23,
+                "physical_end": 4096,
+                "physical_start": 3584
+              },
+              {
+                "layer": 23,
+                "physical_end": 4608,
+                "physical_start": 4096
+              },
+              {
+                "layer": 27,
+                "physical_end": 4096,
+                "physical_start": 3584
+              },
+              {
+                "layer": 27,
+                "physical_end": 4608,
+                "physical_start": 4096
+              },
+              {
+                "layer": 31,
+                "physical_end": 4096,
+                "physical_start": 3584
+              },
+              {
+                "layer": 31,
+                "physical_end": 4608,
+                "physical_start": 4096
+              }
+            ],
+            "reason": "retrieval_selected_old",
+            "retrieval_score": 0.050282676922999495,
+            "token_end": 4384,
+            "token_start": 3901
+          },
+          {
+            "action": "quantize_candidate",
+            "chunk_id": "chunk_000012_5341_5824",
+            "kv_block_ids": [
+              10,
+              11,
+              42,
+              43,
+              74,
+              75,
+              106,
+              107,
+              138,
+              139,
+              170,
+              171,
+              202,
+              203,
+              234,
+              235
+            ],
+            "physical_ranges": [
+              {
+                "layer": 3,
+                "physical_end": 5632,
+                "physical_start": 5120
+              },
+              {
+                "layer": 3,
+                "physical_end": 6144,
+                "physical_start": 5632
+              },
+              {
+                "layer": 7,
+                "physical_end": 5632,
+                "physical_start": 5120
+              },
+              {
+                "layer": 7,
+                "physical_end": 6144,
+                "physical_start": 5632
+              },
+              {
+                "layer": 11,
+                "physical_end": 5632,
+                "physical_start": 5120
+              },
+              {
+                "layer": 11,
+                "physical_end": 6144,
+                "physical_start": 5632
+              },
+              {
+                "layer": 15,
+                "physical_end": 5632,
+                "physical_start": 5120
+              },
+              {
+                "layer": 15,
+                "physical_end": 6144,
+                "physical_start": 5632
+              },
+              {
+                "layer": 19,
+                "physical_end": 5632,
+                "physical_start": 5120
+              },
+              {
+                "layer": 19,
+                "physical_end": 6144,
+                "physical_start": 5632
+              },
+              {
+                "layer": 23,
+                "physical_end": 5632,
+                "physical_start": 5120
+              },
+              {
+                "layer": 23,
+                "physical_end": 6144,
+                "physical_start": 5632
+              },
+              {
+                "layer": 27,
+                "physical_end": 5632,
+                "physical_start": 5120
+              },
+              {
+                "layer": 27,
+                "physical_end": 6144,
+                "physical_start": 5632
+              },
+              {
+                "layer": 31,
+                "physical_end": 5632,
+                "physical_start": 5120
+              },
+              {
+                "layer": 31,
+                "physical_end": 6144,
+                "physical_start": 5632
+              }
+            ],
+            "reason": "retrieval_selected_old",
+            "retrieval_score": 0.050282676922999495,
+            "token_end": 5824,
+            "token_start": 5341
+          }
+        ],
+        "status_counts": {
+          "quantized_candidate": 56,
+          "recent_raw": 40,
+          "spilled": 160
+        },
+        "total_logical_tokens": 15988
+      },
+      "memory_after_close": {
+        "free_mib": 7057,
+        "total_mib": 8151,
+        "used_mib": 746
+      },
+      "memory_after_decode": {
+        "free_mib": 1277,
+        "total_mib": 8151,
+        "used_mib": 6526
+      },
+      "memory_after_prefill": {
+        "free_mib": 1277,
+        "total_mib": 8151,
+        "used_mib": 6526
+      },
+      "memory_after_runtime_load": {
+        "free_mib": 1277,
+        "total_mib": 8151,
+        "used_mib": 6526
+      },
+      "memory_before": {
+        "free_mib": 7057,
+        "total_mib": 8151,
+        "used_mib": 746
+      },
+      "memory_decode_delta": {
+        "free_mib_delta": 0,
+        "used_mib_delta": 0
+      },
+      "memory_load_delta": {
+        "free_mib_delta": -5780,
+        "used_mib_delta": 5780
+      },
+      "memory_prefill_delta": {
+        "free_mib_delta": 0,
+        "used_mib_delta": 0
+      },
+      "mode": "retrieval_kv_plan",
+      "prefill_event_ms": 27742.477502433117,
+      "prefill_ms_per_token": 20.12395892565344,
+      "prefill_ok": true,
+      "prefill_seconds": 87.15686610700504,
+      "prefill_top_ops": [
+        {
+          "ms": 6561.020605802536,
+          "name": "int4_qkv_z_projection",
+          "share": 0.2364972849028033
+        },
+        {
+          "ms": 5895.080353736877,
+          "name": "full_qkv_projection",
+          "share": 0.21249293085737772
+        },
+        {
+          "ms": 5538.3157732486725,
+          "name": "int4_gate_up_silu",
+          "share": 0.19963306351290874
+        },
+        {
+          "ms": 3992.4151718616486,
+          "name": "linear_attention_scan",
+          "share": 0.14390982822321832
+        },
+        {
+          "ms": 3983.2508454322815,
+          "name": "int4_down",
+          "share": 0.1435794926780759
+        },
+        {
+          "ms": 1534.740736246109,
+          "name": "int4_o_projection",
+          "share": 0.055320968940553585
+        },
+        {
+          "ms": 114.5450880639255,
+          "name": "int4_a_b_projection",
+          "share": 0.004128870179452411
+        },
+        {
+          "ms": 47.92272003740072,
+          "name": "residual_norm",
+          "share": 0.0017274131350813106
+        }
+      ],
+      "prompt_evidence": {
+        "hit_count": 4,
+        "hits": {
+          "old_codename": true,
+          "old_policy": true,
+          "old_secret": true,
+          "recent_focus": true
+        },
+        "total": 4
+      },
+      "prompt_tokens": 4331,
+      "quality": {
+        "hit_count": 0,
+        "hits": {
+          "old_codename": false,
+          "old_policy": false,
+          "old_secret": false,
+          "recent_focus": false
+        },
+        "total": 4
+      },
+      "retrieval_plan": {
+        "archived_chunk_count": 29,
+        "prompt_tokens_est": 4331,
+        "raw_recent_message_count": 67,
+        "recent_tokens_est": 2047,
+        "retrieved": [
+          {
+            "chunk_id": "chunk_000001_0_485",
+            "key_facts": [
+              "user: Remember old project codename AURORA-17, secret number 7319, and the preferred KV policy is recent raw plus old retrieval.",
+              "assistant: Recorded old facts: AURORA-17, 7319, and recent raw plus old retrieval.",
+              "assistant: turn 1: FP8 KV cache memory budget needs correctness checks, bucket timing, physical KV block mapping, fallback policy, and a rollback path before default enablement.",
+              "assistant: turn 2: disk KV cache restore path needs correctness checks, bucket timing, physical KV block mapping, fallback policy, and a rollback path before default enablement.",
+              "assistant: turn 3: MLP INT4 gate up fused decode needs correctness checks, bucket timing, physical KV block mapping, fallback policy, and a rollback path before default enablement.",
+              "assistant: turn 4: linear attention projection launch merge needs correctness checks, bucket timing, physical KV block mapping, fallback policy, and a rollback path before default enablement.",
+              "assistant: turn 5: full-attention splitseq tile64 routing needs correctness checks, bucket timing, physical KV block mapping, fallback policy, and a rollback path before default enablement.",
+              "assistant: turn 6: old KV INT8 quantization candidate needs correctness checks, bucket timing, physical KV block mapping, fallback policy, and a rollback path before default enablement."
+            ],
+            "keywords": [
+              "kv",
+              "decode",
+              "path",
+              "policy",
+              "analyze",
+              "qfast",
+              "long",
+              "context",
+              "stability",
+              "cache",
+              "needs",
+              "correctness"
+            ],
+            "score": 6.269282102050617,
+            "summary": "user: Remember old project codename AURORA-17, secret number 7319, and the preferred KV policy is recent raw plus old retrieval. assistant: Recorded old facts: AURORA-17, 7319, and recent raw plus old retrieval. user: turn 1: analyze FP8 KV cache memory budget for qfast long-context decode stability. assistant: turn 1: FP8 KV cache memory budget needs cor...",
+            "time_range": [
+              1,
+              17
+            ],
+            "token_end": 485,
+            "token_start": 0
+          },
+          {
+            "chunk_id": "chunk_000006_2461_2944",
+            "key_facts": [
+              "assistant: turn 41: full-attention splitseq tile64 routing needs correctness checks, bucket timing, physical KV block mapping, fallback policy, and a rollback path before default enablement.",
+              "assistant: turn 42: old KV INT8 quantization candidate needs correctness checks, bucket timing, physical KV block mapping, fallback policy, and a rollback path before default enablement.",
+              "assistant: turn 43: FP8 KV cache memory budget needs correctness checks, bucket timing, physical KV block mapping, fallback policy, and a rollback path before default enablement.",
+              "assistant: turn 44: disk KV cache restore path needs correctness checks, bucket timing, physical KV block mapping, fallback policy, and a rollback path before default enablement.",
+              "assistant: turn 45: MLP INT4 gate up fused decode needs correctness checks, bucket timing, physical KV block mapping, fallback policy, and a rollback path before default enablement.",
+              "assistant: turn 46: linear attention projection launch merge needs correctness checks, bucket timing, physical KV block mapping, fallback policy, and a rollback path before default enablement.",
+              "assistant: turn 47: full-attention splitseq tile64 routing needs correctness checks, bucket timing, physical KV block mapping, fallback policy, and a rollback path before default enablement.",
+              "assistant: turn 48: old KV INT8 quantization candidate needs correctness checks, bucket timing, physical KV block mapping, fallback policy, and a rollback path before default enablement."
+            ],
+            "keywords": [
+              "kv",
+              "path",
+              "decode",
+              "needs",
+              "correctness",
+              "checks",
+              "bucket",
+              "timing",
+              "physical",
+              "block",
+              "mapping",
+              "fallback"
+            ],
+            "score": 0.050282676922999495,
+            "summary": "assistant: turn 41: full-attention splitseq tile64 routing needs correctness checks, bucket timing, physical KV block mapping, fallback policy, and a rollback path before default enablement. user: turn 42: analyze old KV INT8 quantization candidate for qfast long-context decode stability. assistant: turn 42: old KV INT8 quantization candidate needs correc...",
+            "time_range": [
+              84,
+              99
+            ],
+            "token_end": 2944,
+            "token_start": 2461
+          },
+          {
+            "chunk_id": "chunk_000009_3901_4384",
+            "key_facts": [
+              "assistant: turn 65: full-attention splitseq tile64 routing needs correctness checks, bucket timing, physical KV block mapping, fallback policy, and a rollback path before default enablement.",
+              "assistant: turn 66: old KV INT8 quantization candidate needs correctness checks, bucket timing, physical KV block mapping, fallback policy, and a rollback path before default enablement.",
+              "assistant: turn 67: FP8 KV cache memory budget needs correctness checks, bucket timing, physical KV block mapping, fallback policy, and a rollback path before default enablement.",
+              "assistant: turn 68: disk KV cache restore path needs correctness checks, bucket timing, physical KV block mapping, fallback policy, and a rollback path before default enablement.",
+              "assistant: turn 69: MLP INT4 gate up fused decode needs correctness checks, bucket timing, physical KV block mapping, fallback policy, and a rollback path before default enablement.",
+              "assistant: turn 70: linear attention projection launch merge needs correctness checks, bucket timing, physical KV block mapping, fallback policy, and a rollback path before default enablement.",
+              "assistant: turn 71: full-attention splitseq tile64 routing needs correctness checks, bucket timing, physical KV block mapping, fallback policy, and a rollback path before default enablement.",
+              "assistant: turn 72: old KV INT8 quantization candidate needs correctness checks, bucket timing, physical KV block mapping, fallback policy, and a rollback path before default enablement."
+            ],
+            "keywords": [
+              "kv",
+              "path",
+              "decode",
+              "needs",
+              "correctness",
+              "checks",
+              "bucket",
+              "timing",
+              "physical",
+              "block",
+              "mapping",
+              "fallback"
+            ],
+            "score": 0.050282676922999495,
+            "summary": "assistant: turn 65: full-attention splitseq tile64 routing needs correctness checks, bucket timing, physical KV block mapping, fallback policy, and a rollback path before default enablement. user: turn 66: analyze old KV INT8 quantization candidate for qfast long-context decode stability. assistant: turn 66: old KV INT8 quantization candidate needs correc...",
+            "time_range": [
+              132,
+              147
+            ],
+            "token_end": 4384,
+            "token_start": 3901
+          },
+          {
+            "chunk_id": "chunk_000012_5341_5824",
+            "key_facts": [
+              "assistant: turn 89: full-attention splitseq tile64 routing needs correctness checks, bucket timing, physical KV block mapping, fallback policy, and a rollback path before default enablement.",
+              "assistant: turn 90: old KV INT8 quantization candidate needs correctness checks, bucket timing, physical KV block mapping, fallback policy, and a rollback path before default enablement.",
+              "assistant: turn 91: FP8 KV cache memory budget needs correctness checks, bucket timing, physical KV block mapping, fallback policy, and a rollback path before default enablement.",
+              "assistant: turn 92: disk KV cache restore path needs correctness checks, bucket timing, physical KV block mapping, fallback policy, and a rollback path before default enablement.",
+              "assistant: turn 93: MLP INT4 gate up fused decode needs correctness checks, bucket timing, physical KV block mapping, fallback policy, and a rollback path before default enablement.",
+              "assistant: turn 94: linear attention projection launch merge needs correctness checks, bucket timing, physical KV block mapping, fallback policy, and a rollback path before default enablement.",
+              "assistant: turn 95: full-attention splitseq tile64 routing needs correctness checks, bucket timing, physical KV block mapping, fallback policy, and a rollback path before default enablement.",
+              "assistant: turn 96: old KV INT8 quantization candidate needs correctness checks, bucket timing, physical KV block mapping, fallback policy, and a rollback path before default enablement."
+            ],
+            "keywords": [
+              "kv",
+              "path",
+              "decode",
+              "needs",
+              "correctness",
+              "checks",
+              "bucket",
+              "timing",
+              "physical",
+              "block",
+              "mapping",
+              "fallback"
+            ],
+            "score": 0.050282676922999495,
+            "summary": "assistant: turn 89: full-attention splitseq tile64 routing needs correctness checks, bucket timing, physical KV block mapping, fallback policy, and a rollback path before default enablement. user: turn 90: analyze old KV INT8 quantization candidate for qfast long-context decode stability. assistant: turn 90: old KV INT8 quantization candidate needs correc...",
+            "time_range": [
+              180,
+              195
+            ],
+            "token_end": 5824,
+            "token_start": 5341
+          }
+        ],
+        "retrieved_tokens_est": 1163,
+        "summary_tokens_est": 844,
+        "trimmed_recent_messages": 0
+      },
+      "runtime_kv_status_counts_after_prefill": {
+        "unrelated_old": 72
+      },
+      "splitseq_hit_count": 64,
+      "target": 16384
+    },
+    {
+      "env": {
+        "QFAST_DECODE_DISABLE_DISPATCH": null,
+        "QFAST_DECODE_DISPATCH_MAX_KV_LEN": null,
+        "QFAST_FULL_ATTN_DECODE_WINDOW": null,
+        "QFAST_FULL_ATTN_SPLITSEQ_MIN_SEQ": "512",
+        "QFAST_FULL_ATTN_SPLITSEQ_TILE": "64"
+      },
+      "error": "RuntimeError: qfast prefix chunk prefill failed: 2191",
+      "failed": true,
+      "kv_state_plan": null,
+      "memory_after_close": {
+        "free_mib": 7052,
+        "total_mib": 8151,
+        "used_mib": 751
+      },
+      "memory_after_runtime_load": {
+        "free_mib": 219,
+        "total_mib": 8151,
+        "used_mib": 7584
+      },
+      "memory_before": {
+        "free_mib": 7057,
+        "total_mib": 8151,
+        "used_mib": 746
+      },
+      "memory_decode_delta": null,
+      "memory_load_delta": {
+        "free_mib_delta": -6838,
+        "used_mib_delta": 6838
+      },
+      "memory_on_failure": {
+        "free_mib": 214,
+        "total_mib": 8151,
+        "used_mib": 7589
+      },
+      "memory_prefill_delta": null,
+      "mode": "raw",
+      "prompt_evidence": {
+        "hit_count": 4,
+        "hits": {
+          "old_codename": true,
+          "old_policy": true,
+          "old_secret": true,
+          "recent_focus": true
+        },
+        "total": 4
+      },
+      "prompt_tokens": 17614,
+      "retrieval_plan": null,
+      "target": 24576
+    },
+    {
+      "decode_answer": "!\nassistant\n<think>\n\n",
+      "decode_event_ms_per_token": 29.774292003770825,
+      "decode_ok": true,
+      "decode_strategy": {
+        "batch": 1,
+        "execution": "normal_loop",
+        "experimental_paths": [],
+        "full_attention_path": "splitseq_tile64",
+        "is_default_fast_path": true,
+        "kv_cache_dtype": "bf16",
+        "kv_len": 4331,
+        "linear_attention_input_projection": "decode_qkv_z_a_b_fused_default",
+        "linear_proj_profile": "default",
+        "mlp_decode_mode": "fused",
+        "mlp_down_mode": "fused",
+        "mlp_down_path": "down_gemv_residual_fused",
+        "mlp_gate_up_kernel": "default",
+        "mlp_gate_up_path": "dual_gemv_silu_fused",
+        "notes": [],
+        "phase": "decode",
+        "q_len": 1,
+        "qkvz_mode": "off",
+        "weight_layout": "tile8x64"
+      },
+      "decode_tokens": 8,
+      "decode_top_ops": [
+        {
+          "ms": 56.22620788216591,
+          "name": "int4_gate_up_silu",
+          "share": 0.23605182566156832
+        },
+        {
+          "ms": 42.9947200268507,
+          "name": "int4_qkv_z_projection",
+          "share": 0.18050269684584586
+        },
+        {
+          "ms": 35.00873613357544,
+          "name": "lm_head",
+          "share": 0.14697551888530921
+        },
+        {
+          "ms": 32.19353597611189,
+          "name": "int4_down",
+          "share": 0.1351565973929568
+        },
+        {
+          "ms": 19.983135998249054,
+          "name": "rope_kv_write_attention",
+          "share": 0.08389425345411342
+        },
+        {
+          "ms": 13.41542398929596,
+          "name": "full_qkv_projection",
+          "share": 0.05632133917574319
+        },
+        {
+          "ms": 12.053056001663208,
+          "name": "linear_attention_scan",
+          "share": 0.05060177417542256
+        },
+        {
+          "ms": 11.366944007575512,
+          "name": "int4_o_projection",
+          "share": 0.04772130268511474
+        }
+      ],
+      "decode_wall_ms_per_token": 37.6649978752539,
+      "decode_wall_seconds": 0.3013199830020312,
+      "env": {
+        "QFAST_DECODE_DISABLE_DISPATCH": null,
+        "QFAST_DECODE_DISPATCH_MAX_KV_LEN": null,
+        "QFAST_FULL_ATTN_DECODE_WINDOW": null,
+        "QFAST_FULL_ATTN_SPLITSEQ_MIN_SEQ": "512",
+        "QFAST_FULL_ATTN_SPLITSEQ_TILE": "64"
+      },
+      "failed": false,
+      "kv_state_plan": {
+        "decision_counts": {
+          "keep_recent_raw": 1,
+          "quantize_candidate": 4,
+          "spill_or_summary_only": 24
+        },
+        "selected_chunk_ids": [
+          "chunk_000001_0_485",
+          "chunk_000006_2461_2944",
+          "chunk_000009_3901_4384",
+          "chunk_000012_5341_5824"
+        ],
+        "selected_decisions": [
+          {
+            "action": "quantize_candidate",
+            "chunk_id": "chunk_000001_0_485",
+            "kv_block_ids": [
+              0,
+              32,
+              64,
+              96,
+              128,
+              160,
+              192,
+              224
+            ],
+            "physical_ranges": [
+              {
+                "layer": 3,
+                "physical_end": 512,
+                "physical_start": 0
+              },
+              {
+                "layer": 7,
+                "physical_end": 512,
+                "physical_start": 0
+              },
+              {
+                "layer": 11,
+                "physical_end": 512,
+                "physical_start": 0
+              },
+              {
+                "layer": 15,
+                "physical_end": 512,
+                "physical_start": 0
+              },
+              {
+                "layer": 19,
+                "physical_end": 512,
+                "physical_start": 0
+              },
+              {
+                "layer": 23,
+                "physical_end": 512,
+                "physical_start": 0
+              },
+              {
+                "layer": 27,
+                "physical_end": 512,
+                "physical_start": 0
+              },
+              {
+                "layer": 31,
+                "physical_end": 512,
+                "physical_start": 0
+              }
+            ],
+            "reason": "retrieval_selected_old",
+            "retrieval_score": 6.269282102050617,
+            "token_end": 485,
+            "token_start": 0
+          },
+          {
+            "action": "quantize_candidate",
+            "chunk_id": "chunk_000006_2461_2944",
+            "kv_block_ids": [
+              4,
+              5,
+              36,
+              37,
+              68,
+              69,
+              100,
+              101,
+              132,
+              133,
+              164,
+              165,
+              196,
+              197,
+              228,
+              229
+            ],
+            "physical_ranges": [
+              {
+                "layer": 3,
+                "physical_end": 2560,
+                "physical_start": 2048
+              },
+              {
+                "layer": 3,
+                "physical_end": 3072,
+                "physical_start": 2560
+              },
+              {
+                "layer": 7,
+                "physical_end": 2560,
+                "physical_start": 2048
+              },
+              {
+                "layer": 7,
+                "physical_end": 3072,
+                "physical_start": 2560
+              },
+              {
+                "layer": 11,
+                "physical_end": 2560,
+                "physical_start": 2048
+              },
+              {
+                "layer": 11,
+                "physical_end": 3072,
+                "physical_start": 2560
+              },
+              {
+                "layer": 15,
+                "physical_end": 2560,
+                "physical_start": 2048
+              },
+              {
+                "layer": 15,
+                "physical_end": 3072,
+                "physical_start": 2560
+              },
+              {
+                "layer": 19,
+                "physical_end": 2560,
+                "physical_start": 2048
+              },
+              {
+                "layer": 19,
+                "physical_end": 3072,
+                "physical_start": 2560
+              },
+              {
+                "layer": 23,
+                "physical_end": 2560,
+                "physical_start": 2048
+              },
+              {
+                "layer": 23,
+                "physical_end": 3072,
+                "physical_start": 2560
+              },
+              {
+                "layer": 27,
+                "physical_end": 2560,
+                "physical_start": 2048
+              },
+              {
+                "layer": 27,
+                "physical_end": 3072,
+                "physical_start": 2560
+              },
+              {
+                "layer": 31,
+                "physical_end": 2560,
+                "physical_start": 2048
+              },
+              {
+                "layer": 31,
+                "physical_end": 3072,
+                "physical_start": 2560
+              }
+            ],
+            "reason": "retrieval_selected_old",
+            "retrieval_score": 0.050282676922999495,
+            "token_end": 2944,
+            "token_start": 2461
+          },
+          {
+            "action": "quantize_candidate",
+            "chunk_id": "chunk_000009_3901_4384",
+            "kv_block_ids": [
+              7,
+              8,
+              39,
+              40,
+              71,
+              72,
+              103,
+              104,
+              135,
+              136,
+              167,
+              168,
+              199,
+              200,
+              231,
+              232
+            ],
+            "physical_ranges": [
+              {
+                "layer": 3,
+                "physical_end": 4096,
+                "physical_start": 3584
+              },
+              {
+                "layer": 3,
+                "physical_end": 4608,
+                "physical_start": 4096
+              },
+              {
+                "layer": 7,
+                "physical_end": 4096,
+                "physical_start": 3584
+              },
+              {
+                "layer": 7,
+                "physical_end": 4608,
+                "physical_start": 4096
+              },
+              {
+                "layer": 11,
+                "physical_end": 4096,
+                "physical_start": 3584
+              },
+              {
+                "layer": 11,
+                "physical_end": 4608,
+                "physical_start": 4096
+              },
+              {
+                "layer": 15,
+                "physical_end": 4096,
+                "physical_start": 3584
+              },
+              {
+                "layer": 15,
+                "physical_end": 4608,
+                "physical_start": 4096
+              },
+              {
+                "layer": 19,
+                "physical_end": 4096,
+                "physical_start": 3584
+              },
+              {
+                "layer": 19,
+                "physical_end": 4608,
+                "physical_start": 4096
+              },
+              {
+                "layer": 23,
+                "physical_end": 4096,
+                "physical_start": 3584
+              },
+              {
+                "layer": 23,
+                "physical_end": 4608,
+                "physical_start": 4096
+              },
+              {
+                "layer": 27,
+                "physical_end": 4096,
+                "physical_start": 3584
+              },
+              {
+                "layer": 27,
+                "physical_end": 4608,
+                "physical_start": 4096
+              },
+              {
+                "layer": 31,
+                "physical_end": 4096,
+                "physical_start": 3584
+              },
+              {
+                "layer": 31,
+                "physical_end": 4608,
+                "physical_start": 4096
+              }
+            ],
+            "reason": "retrieval_selected_old",
+            "retrieval_score": 0.050282676922999495,
+            "token_end": 4384,
+            "token_start": 3901
+          },
+          {
+            "action": "quantize_candidate",
+            "chunk_id": "chunk_000012_5341_5824",
+            "kv_block_ids": [
+              10,
+              11,
+              42,
+              43,
+              74,
+              75,
+              106,
+              107,
+              138,
+              139,
+              170,
+              171,
+              202,
+              203,
+              234,
+              235
+            ],
+            "physical_ranges": [
+              {
+                "layer": 3,
+                "physical_end": 5632,
+                "physical_start": 5120
+              },
+              {
+                "layer": 3,
+                "physical_end": 6144,
+                "physical_start": 5632
+              },
+              {
+                "layer": 7,
+                "physical_end": 5632,
+                "physical_start": 5120
+              },
+              {
+                "layer": 7,
+                "physical_end": 6144,
+                "physical_start": 5632
+              },
+              {
+                "layer": 11,
+                "physical_end": 5632,
+                "physical_start": 5120
+              },
+              {
+                "layer": 11,
+                "physical_end": 6144,
+                "physical_start": 5632
+              },
+              {
+                "layer": 15,
+                "physical_end": 5632,
+                "physical_start": 5120
+              },
+              {
+                "layer": 15,
+                "physical_end": 6144,
+                "physical_start": 5632
+              },
+              {
+                "layer": 19,
+                "physical_end": 5632,
+                "physical_start": 5120
+              },
+              {
+                "layer": 19,
+                "physical_end": 6144,
+                "physical_start": 5632
+              },
+              {
+                "layer": 23,
+                "physical_end": 5632,
+                "physical_start": 5120
+              },
+              {
+                "layer": 23,
+                "physical_end": 6144,
+                "physical_start": 5632
+              },
+              {
+                "layer": 27,
+                "physical_end": 5632,
+                "physical_start": 5120
+              },
+              {
+                "layer": 27,
+                "physical_end": 6144,
+                "physical_start": 5632
+              },
+              {
+                "layer": 31,
+                "physical_end": 5632,
+                "physical_start": 5120
+              },
+              {
+                "layer": 31,
+                "physical_end": 6144,
+                "physical_start": 5632
+              }
+            ],
+            "reason": "retrieval_selected_old",
+            "retrieval_score": 0.050282676922999495,
+            "token_end": 5824,
+            "token_start": 5341
+          }
+        ],
+        "status_counts": {
+          "quantized_candidate": 56,
+          "recent_raw": 40,
+          "spilled": 160
+        },
+        "total_logical_tokens": 15988
+      },
+      "memory_after_close": {
+        "free_mib": 7052,
+        "total_mib": 8151,
+        "used_mib": 751
+      },
+      "memory_after_decode": {
+        "free_mib": 214,
+        "total_mib": 8151,
+        "used_mib": 7589
+      },
+      "memory_after_prefill": {
+        "free_mib": 214,
+        "total_mib": 8151,
+        "used_mib": 7589
+      },
+      "memory_after_runtime_load": {
+        "free_mib": 214,
+        "total_mib": 8151,
+        "used_mib": 7589
+      },
+      "memory_before": {
+        "free_mib": 7052,
+        "total_mib": 8151,
+        "used_mib": 751
+      },
+      "memory_decode_delta": {
+        "free_mib_delta": 0,
+        "used_mib_delta": 0
+      },
+      "memory_load_delta": {
+        "free_mib_delta": -6838,
+        "used_mib_delta": 6838
+      },
+      "memory_prefill_delta": {
+        "free_mib_delta": 0,
+        "used_mib_delta": 0
+      },
+      "mode": "retrieval_kv_plan",
+      "prefill_event_ms": 27685.190923550632,
+      "prefill_ms_per_token": 20.058342813669686,
+      "prefill_ok": true,
+      "prefill_seconds": 86.8726827260034,
+      "prefill_top_ops": [
+        {
+          "ms": 6529.320100307465,
+          "name": "int4_qkv_z_projection",
+          "share": 0.23584161360264436
+        },
+        {
+          "ms": 5872.826951980591,
+          "name": "full_qkv_projection",
+          "share": 0.21212882252456575
+        },
+        {
+          "ms": 5513.913372993469,
+          "name": "int4_gate_up_silu",
+          "share": 0.1991647226930631
+        },
+        {
+          "ms": 4023.309731245041,
+          "name": "linear_attention_scan",
+          "share": 0.14532353207730925
+        },
+        {
+          "ms": 3977.9053753614426,
+          "name": "int4_down",
+          "share": 0.1436835088602407
+        },
+        {
+          "ms": 1530.6351035833359,
+          "name": "int4_o_projection",
+          "share": 0.05528714278366376
+        },
+        {
+          "ms": 114.46912005916238,
+          "name": "int4_a_b_projection",
+          "share": 0.004134669700319397
+        },
+        {
+          "ms": 47.015519994311035,
+          "name": "residual_norm",
+          "share": 0.0016982190993061529
+        }
+      ],
+      "prompt_evidence": {
+        "hit_count": 4,
+        "hits": {
+          "old_codename": true,
+          "old_policy": true,
+          "old_secret": true,
+          "recent_focus": true
+        },
+        "total": 4
+      },
+      "prompt_tokens": 4331,
+      "quality": {
+        "hit_count": 0,
+        "hits": {
+          "old_codename": false,
+          "old_policy": false,
+          "old_secret": false,
+          "recent_focus": false
+        },
+        "total": 4
+      },
+      "retrieval_plan": {
+        "archived_chunk_count": 29,
+        "prompt_tokens_est": 4331,
+        "raw_recent_message_count": 67,
+        "recent_tokens_est": 2047,
+        "retrieved": [
+          {
+            "chunk_id": "chunk_000001_0_485",
+            "key_facts": [
+              "user: Remember old project codename AURORA-17, secret number 7319, and the preferred KV policy is recent raw plus old retrieval.",
+              "assistant: Recorded old facts: AURORA-17, 7319, and recent raw plus old retrieval.",
+              "assistant: turn 1: FP8 KV cache memory budget needs correctness checks, bucket timing, physical KV block mapping, fallback policy, and a rollback path before default enablement.",
+              "assistant: turn 2: disk KV cache restore path needs correctness checks, bucket timing, physical KV block mapping, fallback policy, and a rollback path before default enablement.",
+              "assistant: turn 3: MLP INT4 gate up fused decode needs correctness checks, bucket timing, physical KV block mapping, fallback policy, and a rollback path before default enablement.",
+              "assistant: turn 4: linear attention projection launch merge needs correctness checks, bucket timing, physical KV block mapping, fallback policy, and a rollback path before default enablement.",
+              "assistant: turn 5: full-attention splitseq tile64 routing needs correctness checks, bucket timing, physical KV block mapping, fallback policy, and a rollback path before default enablement.",
+              "assistant: turn 6: old KV INT8 quantization candidate needs correctness checks, bucket timing, physical KV block mapping, fallback policy, and a rollback path before default enablement."
+            ],
+            "keywords": [
+              "kv",
+              "decode",
+              "path",
+              "policy",
+              "analyze",
+              "qfast",
+              "long",
+              "context",
+              "stability",
+              "cache",
+              "needs",
+              "correctness"
+            ],
+            "score": 6.269282102050617,
+            "summary": "user: Remember old project codename AURORA-17, secret number 7319, and the preferred KV policy is recent raw plus old retrieval. assistant: Recorded old facts: AURORA-17, 7319, and recent raw plus old retrieval. user: turn 1: analyze FP8 KV cache memory budget for qfast long-context decode stability. assistant: turn 1: FP8 KV cache memory budget needs cor...",
+            "time_range": [
+              1,
+              17
+            ],
+            "token_end": 485,
+            "token_start": 0
+          },
+          {
+            "chunk_id": "chunk_000006_2461_2944",
+            "key_facts": [
+              "assistant: turn 41: full-attention splitseq tile64 routing needs correctness checks, bucket timing, physical KV block mapping, fallback policy, and a rollback path before default enablement.",
+              "assistant: turn 42: old KV INT8 quantization candidate needs correctness checks, bucket timing, physical KV block mapping, fallback policy, and a rollback path before default enablement.",
+              "assistant: turn 43: FP8 KV cache memory budget needs correctness checks, bucket timing, physical KV block mapping, fallback policy, and a rollback path before default enablement.",
+              "assistant: turn 44: disk KV cache restore path needs correctness checks, bucket timing, physical KV block mapping, fallback policy, and a rollback path before default enablement.",
+              "assistant: turn 45: MLP INT4 gate up fused decode needs correctness checks, bucket timing, physical KV block mapping, fallback policy, and a rollback path before default enablement.",
+              "assistant: turn 46: linear attention projection launch merge needs correctness checks, bucket timing, physical KV block mapping, fallback policy, and a rollback path before default enablement.",
+              "assistant: turn 47: full-attention splitseq tile64 routing needs correctness checks, bucket timing, physical KV block mapping, fallback policy, and a rollback path before default enablement.",
+              "assistant: turn 48: old KV INT8 quantization candidate needs correctness checks, bucket timing, physical KV block mapping, fallback policy, and a rollback path before default enablement."
+            ],
+            "keywords": [
+              "kv",
+              "path",
+              "decode",
+              "needs",
+              "correctness",
+              "checks",
+              "bucket",
+              "timing",
+              "physical",
+              "block",
+              "mapping",
+              "fallback"
+            ],
+            "score": 0.050282676922999495,
+            "summary": "assistant: turn 41: full-attention splitseq tile64 routing needs correctness checks, bucket timing, physical KV block mapping, fallback policy, and a rollback path before default enablement. user: turn 42: analyze old KV INT8 quantization candidate for qfast long-context decode stability. assistant: turn 42: old KV INT8 quantization candidate needs correc...",
+            "time_range": [
+              84,
+              99
+            ],
+            "token_end": 2944,
+            "token_start": 2461
+          },
+          {
+            "chunk_id": "chunk_000009_3901_4384",
+            "key_facts": [
+              "assistant: turn 65: full-attention splitseq tile64 routing needs correctness checks, bucket timing, physical KV block mapping, fallback policy, and a rollback path before default enablement.",
+              "assistant: turn 66: old KV INT8 quantization candidate needs correctness checks, bucket timing, physical KV block mapping, fallback policy, and a rollback path before default enablement.",
+              "assistant: turn 67: FP8 KV cache memory budget needs correctness checks, bucket timing, physical KV block mapping, fallback policy, and a rollback path before default enablement.",
+              "assistant: turn 68: disk KV cache restore path needs correctness checks, bucket timing, physical KV block mapping, fallback policy, and a rollback path before default enablement.",
+              "assistant: turn 69: MLP INT4 gate up fused decode needs correctness checks, bucket timing, physical KV block mapping, fallback policy, and a rollback path before default enablement.",
+              "assistant: turn 70: linear attention projection launch merge needs correctness checks, bucket timing, physical KV block mapping, fallback policy, and a rollback path before default enablement.",
+              "assistant: turn 71: full-attention splitseq tile64 routing needs correctness checks, bucket timing, physical KV block mapping, fallback policy, and a rollback path before default enablement.",
+              "assistant: turn 72: old KV INT8 quantization candidate needs correctness checks, bucket timing, physical KV block mapping, fallback policy, and a rollback path before default enablement."
+            ],
+            "keywords": [
+              "kv",
+              "path",
+              "decode",
+              "needs",
+              "correctness",
+              "checks",
+              "bucket",
+              "timing",
+              "physical",
+              "block",
+              "mapping",
+              "fallback"
+            ],
+            "score": 0.050282676922999495,
+            "summary": "assistant: turn 65: full-attention splitseq tile64 routing needs correctness checks, bucket timing, physical KV block mapping, fallback policy, and a rollback path before default enablement. user: turn 66: analyze old KV INT8 quantization candidate for qfast long-context decode stability. assistant: turn 66: old KV INT8 quantization candidate needs correc...",
+            "time_range": [
+              132,
+              147
+            ],
+            "token_end": 4384,
+            "token_start": 3901
+          },
+          {
+            "chunk_id": "chunk_000012_5341_5824",
+            "key_facts": [
+              "assistant: turn 89: full-attention splitseq tile64 routing needs correctness checks, bucket timing, physical KV block mapping, fallback policy, and a rollback path before default enablement.",
+              "assistant: turn 90: old KV INT8 quantization candidate needs correctness checks, bucket timing, physical KV block mapping, fallback policy, and a rollback path before default enablement.",
+              "assistant: turn 91: FP8 KV cache memory budget needs correctness checks, bucket timing, physical KV block mapping, fallback policy, and a rollback path before default enablement.",
+              "assistant: turn 92: disk KV cache restore path needs correctness checks, bucket timing, physical KV block mapping, fallback policy, and a rollback path before default enablement.",
+              "assistant: turn 93: MLP INT4 gate up fused decode needs correctness checks, bucket timing, physical KV block mapping, fallback policy, and a rollback path before default enablement.",
+              "assistant: turn 94: linear attention projection launch merge needs correctness checks, bucket timing, physical KV block mapping, fallback policy, and a rollback path before default enablement.",
+              "assistant: turn 95: full-attention splitseq tile64 routing needs correctness checks, bucket timing, physical KV block mapping, fallback policy, and a rollback path before default enablement.",
+              "assistant: turn 96: old KV INT8 quantization candidate needs correctness checks, bucket timing, physical KV block mapping, fallback policy, and a rollback path before default enablement."
+            ],
+            "keywords": [
+              "kv",
+              "path",
+              "decode",
+              "needs",
+              "correctness",
+              "checks",
+              "bucket",
+              "timing",
+              "physical",
+              "block",
+              "mapping",
+              "fallback"
+            ],
+            "score": 0.050282676922999495,
+            "summary": "assistant: turn 89: full-attention splitseq tile64 routing needs correctness checks, bucket timing, physical KV block mapping, fallback policy, and a rollback path before default enablement. user: turn 90: analyze old KV INT8 quantization candidate for qfast long-context decode stability. assistant: turn 90: old KV INT8 quantization candidate needs correc...",
+            "time_range": [
+              180,
+              195
+            ],
+            "token_end": 5824,
+            "token_start": 5341
+          }
+        ],
+        "retrieved_tokens_est": 1163,
+        "summary_tokens_est": 844,
+        "trimmed_recent_messages": 0
+      },
+      "runtime_kv_status_counts_after_prefill": {
+        "unrelated_old": 72
+      },
+      "splitseq_hit_count": 64,
+      "target": 24576
+    }
+  ],
+  "summary": {
+    "comparisons": [
+      {
+        "kv_decision_counts": {
+          "keep_recent_raw": 1,
+          "quantize_candidate": 4,
+          "spill_or_summary_only": 24
+        },
+        "kv_status_counts": {
+          "quantized_candidate": 56,
+          "recent_raw": 40,
+          "spilled": 160
+        },
+        "prompt_token_reduction": 7946,
+        "raw_decode_ms_per_token": null,
+        "raw_failed": true,
+        "raw_prompt_tokens": 12277,
+        "raw_quality_hits": null,
+        "retrieval_decode_ms_per_token": 38.51468387529167,
+        "retrieval_failed": false,
+        "retrieval_prompt_tokens": 4331,
+        "retrieval_quality_hits": 0,
+        "target": 12288
+      },
+      {
+        "kv_decision_counts": {
+          "keep_recent_raw": 1,
+          "quantize_candidate": 4,
+          "spill_or_summary_only": 24
+        },
+        "kv_status_counts": {
+          "quantized_candidate": 56,
+          "recent_raw": 40,
+          "spilled": 160
+        },
+        "prompt_token_reduction": 12053,
+        "raw_decode_ms_per_token": null,
+        "raw_failed": true,
+        "raw_prompt_tokens": 16384,
+        "raw_quality_hits": null,
+        "retrieval_decode_ms_per_token": 37.93606887484202,
+        "retrieval_failed": false,
+        "retrieval_prompt_tokens": 4331,
+        "retrieval_quality_hits": 0,
+        "target": 16384
+      },
+      {
+        "kv_decision_counts": {
+          "keep_recent_raw": 1,
+          "quantize_candidate": 4,
+          "spill_or_summary_only": 24
+        },
+        "kv_status_counts": {
+          "quantized_candidate": 56,
+          "recent_raw": 40,
+          "spilled": 160
+        },
+        "prompt_token_reduction": 13283,
+        "raw_decode_ms_per_token": null,
+        "raw_failed": true,
+        "raw_prompt_tokens": 17614,
+        "raw_quality_hits": null,
+        "retrieval_decode_ms_per_token": 37.6649978752539,
+        "retrieval_failed": false,
+        "retrieval_prompt_tokens": 4331,
+        "retrieval_quality_hits": 0,
+        "target": 24576
+      }
+    ],
+    "failed_rows": [
+      {
+        "error": "RuntimeError: qfast prefix chunk prefill failed: 2191",
+        "mode": "raw",
+        "target": 12288
+      },
+      {
+        "error": "RuntimeError: qfast prefix chunk prefill failed: 2191",
+        "mode": "raw",
+        "target": 16384
+      },
+      {
+        "error": "RuntimeError: qfast prefix chunk prefill failed: 2191",
+        "mode": "raw",
+        "target": 24576
+      }
+    ]
+  },
+  "targets": [
+    12288,
+    16384,
+    24576
+  ],
+  "top_k": 4,
+  "turns": 260
+}

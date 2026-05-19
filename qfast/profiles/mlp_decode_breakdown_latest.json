@@ -1,0 +1,324 @@
+{
+  "layers": [
+    0,
+    1,
+    3,
+    7
+  ],
+  "layers_detail": [
+    {
+      "derived": {
+        "down_share_of_split_sum": 0.33388680660514186,
+        "dual_gate_up_speedup_vs_separate": 1.3231565965143717,
+        "fused_gate_up_silu_speedup_vs_gate_up_plus_activation": 1.2648244576664427,
+        "fused_mlp_speedup_vs_split_components": 0.7408683764300571,
+        "gate_up_silu_share_of_fused_mlp": 0.39017446027220537,
+        "separate_gate_up_sum_ms": 0.20246323001629207,
+        "split_components_sum_ms": 0.33356322503095726
+      },
+      "layer": 0,
+      "rows": [
+        {
+          "component": "gate_proj",
+          "ms": 0.1013095150119625,
+          "repeat": 200,
+          "seconds": 0.0202619030023925
+        },
+        {
+          "component": "up_proj",
+          "ms": 0.10115371500432957,
+          "repeat": 200,
+          "seconds": 0.020230743000865914
+        },
+        {
+          "component": "activation_silu_mul",
+          "ms": 0.019727635008166544,
+          "repeat": 200,
+          "seconds": 0.003945527001633309
+        },
+        {
+          "component": "down_proj",
+          "ms": 0.11137236000649864,
+          "repeat": 200,
+          "seconds": 0.022274472001299728
+        },
+        {
+          "component": "dual_gate_up_no_activation",
+          "ms": 0.15301531999284634,
+          "repeat": 200,
+          "seconds": 0.03060306399856927
+        },
+        {
+          "component": "fused_gate_up_silu",
+          "ms": 0.17566932998306584,
+          "repeat": 200,
+          "seconds": 0.03513386599661317
+        },
+        {
+          "component": "split_mlp_total",
+          "ms": 0.3867505749803968,
+          "repeat": 200,
+          "seconds": 0.07735011499607936
+        },
+        {
+          "component": "fused_mlp_total",
+          "ms": 0.4502327750014956,
+          "repeat": 200,
+          "seconds": 0.09004655500029912
+        }
+      ]
+    },
+    {
+      "derived": {
+        "down_share_of_split_sum": 0.33908789913590803,
+        "dual_gate_up_speedup_vs_separate": 1.3158596306271741,
+        "fused_gate_up_silu_speedup_vs_gate_up_plus_activation": 1.232399819260478,
+        "fused_mlp_speedup_vs_split_components": 0.7296971541415647,
+        "gate_up_silu_share_of_fused_mlp": 0.3913224195599462,
+        "separate_gate_up_sum_ms": 0.2028055299888365,
+        "split_components_sum_ms": 0.32869291495444486
+      },
+      "layer": 1,
+      "rows": [
+        {
+          "component": "gate_proj",
+          "ms": 0.10130239999853075,
+          "repeat": 200,
+          "seconds": 0.02026047999970615
+        },
+        {
+          "component": "up_proj",
+          "ms": 0.10150312999030575,
+          "repeat": 200,
+          "seconds": 0.02030062599806115
+        },
+        {
+          "component": "activation_silu_mul",
+          "ms": 0.014431594972847961,
+          "repeat": 200,
+          "seconds": 0.002886318994569592
+        },
+        {
+          "component": "down_proj",
+          "ms": 0.1114557899927604,
+          "repeat": 200,
+          "seconds": 0.02229115799855208
+        },
+        {
+          "component": "dual_gate_up_no_activation",
+          "ms": 0.1541239850121201,
+          "repeat": 200,
+          "seconds": 0.03082479700242402
+        },
+        {
+          "component": "fused_gate_up_silu",
+          "ms": 0.17627163000724977,
+          "repeat": 200,
+          "seconds": 0.035254326001449954
+        },
+        {
+          "component": "split_mlp_total",
+          "ms": 0.3880065699922852,
+          "repeat": 200,
+          "seconds": 0.07760131399845704
+        },
+        {
+          "component": "fused_mlp_total",
+          "ms": 0.4504511400227784,
+          "repeat": 200,
+          "seconds": 0.09009022800455568
+        }
+      ]
+    },
+    {
+      "derived": {
+        "down_share_of_split_sum": 0.33792462638439713,
+        "dual_gate_up_speedup_vs_separate": 1.3193452310255058,
+        "fused_gate_up_silu_speedup_vs_gate_up_plus_activation": 1.2292688013493964,
+        "fused_mlp_speedup_vs_split_components": 0.7308605706272298,
+        "gate_up_silu_share_of_fused_mlp": 0.3936362696488876,
+        "separate_gate_up_sum_ms": 0.2028926499770023,
+        "split_components_sum_ms": 0.3294819799702964
+      },
+      "layer": 3,
+      "rows": [
+        {
+          "component": "gate_proj",
+          "ms": 0.10122525498445611,
+          "repeat": 200,
+          "seconds": 0.020245050996891223
+        },
+        {
+          "component": "up_proj",
+          "ms": 0.10166739499254618,
+          "repeat": 200,
+          "seconds": 0.020333478998509236
+        },
+        {
+          "component": "activation_silu_mul",
+          "ms": 0.015249255011440255,
+          "repeat": 200,
+          "seconds": 0.003049851002288051
+        },
+        {
+          "component": "down_proj",
+          "ms": 0.11134007498185383,
+          "repeat": 200,
+          "seconds": 0.022268014996370766
+        },
+        {
+          "component": "dual_gate_up_no_activation",
+          "ms": 0.1537828350046766,
+          "repeat": 200,
+          "seconds": 0.03075656700093532
+        },
+        {
+          "component": "fused_gate_up_silu",
+          "ms": 0.17745663499226794,
+          "repeat": 200,
+          "seconds": 0.03549132699845359
+        },
+        {
+          "component": "split_mlp_total",
+          "ms": 0.3891822600053274,
+          "repeat": 200,
+          "seconds": 0.07783645200106548
+        },
+        {
+          "component": "fused_mlp_total",
+          "ms": 0.45081373002176406,
+          "repeat": 200,
+          "seconds": 0.09016274600435281
+        }
+      ]
+    },
+    {
+      "derived": {
+        "down_share_of_split_sum": 0.33993686771890236,
+        "dual_gate_up_speedup_vs_separate": 1.3268177369364378,
+        "fused_gate_up_silu_speedup_vs_gate_up_plus_activation": 1.2355887639223673,
+        "fused_mlp_speedup_vs_split_components": 0.7261744581054651,
+        "gate_up_silu_share_of_fused_mlp": 0.38792922159474896,
+        "separate_gate_up_sum_ms": 0.20356422497570748,
+        "split_components_sum_ms": 0.3305361249294947
+      },
+      "layer": 7,
+      "rows": [
+        {
+          "component": "gate_proj",
+          "ms": 0.10185159499087604,
+          "repeat": 200,
+          "seconds": 0.020370318998175208
+        },
+        {
+          "component": "up_proj",
+          "ms": 0.10171262998483144,
+          "repeat": 200,
+          "seconds": 0.020342525996966287
+        },
+        {
+          "component": "activation_silu_mul",
+          "ms": 0.014610484977310989,
+          "repeat": 200,
+          "seconds": 0.002922096995462198
+        },
+        {
+          "component": "down_proj",
+          "ms": 0.11236141497647623,
+          "repeat": 200,
+          "seconds": 0.022472282995295245
+        },
+        {
+          "component": "dual_gate_up_no_activation",
+          "ms": 0.15342290000262437,
+          "repeat": 200,
+          "seconds": 0.030684580000524875
+        },
+        {
+          "component": "fused_gate_up_silu",
+          "ms": 0.1765755049927975,
+          "repeat": 200,
+          "seconds": 0.0353151009985595
+        },
+        {
+          "component": "split_mlp_total",
+          "ms": 0.3958092850007233,
+          "repeat": 200,
+          "seconds": 0.07916185700014466
+        },
+        {
+          "component": "fused_mlp_total",
+          "ms": 0.45517454000219004,
+          "repeat": 200,
+          "seconds": 0.09103490800043801
+        }
+      ]
+    }
+  ],
+  "mode": "qfast-mlp-decode-breakdown",
+  "notes": [
+    "gate_proj/up_proj/activation/down_proj are separate baseline timings.",
+    "fused_gate_up_silu is the current grouped gate/up decode direction.",
+    "fused_mlp_total uses the existing batch=1 MLP path and is closest to current fused gate/up+silu plus down microbench behavior."
+  ],
+  "pack": "qfast/qwen35_4b.qfast",
+  "repeat": 200,
+  "summary": [
+    {
+      "component": "activation_silu_mul",
+      "layers": 4,
+      "ms_max": 0.019727635008166544,
+      "ms_mean": 0.016004742492441437,
+      "ms_min": 0.014431594972847961
+    },
+    {
+      "component": "down_proj",
+      "layers": 4,
+      "ms_max": 0.11236141497647623,
+      "ms_mean": 0.11163240998939727,
+      "ms_min": 0.11134007498185383
+    },
+    {
+      "component": "dual_gate_up_no_activation",
+      "layers": 4,
+      "ms_max": 0.1541239850121201,
+      "ms_mean": 0.15358626000306685,
+      "ms_min": 0.15301531999284634
+    },
+    {
+      "component": "fused_gate_up_silu",
+      "layers": 4,
+      "ms_max": 0.17745663499226794,
+      "ms_mean": 0.17649327499384526,
+      "ms_min": 0.17566932998306584
+    },
+    {
+      "component": "fused_mlp_total",
+      "layers": 4,
+      "ms_max": 0.45517454000219004,
+      "ms_mean": 0.45166804626205703,
+      "ms_min": 0.4502327750014956
+    },
+    {
+      "component": "gate_proj",
+      "layers": 4,
+      "ms_max": 0.10185159499087604,
+      "ms_mean": 0.10142219124645635,
+      "ms_min": 0.10122525498445611
+    },
+    {
+      "component": "split_mlp_total",
+      "layers": 4,
+      "ms_max": 0.3958092850007233,
+      "ms_mean": 0.3899371724946832,
+      "ms_min": 0.3867505749803968
+    },
+    {
+      "component": "up_proj",
+      "layers": 4,
+      "ms_max": 0.10171262998483144,
+      "ms_mean": 0.10150921749300323,
+      "ms_min": 0.10115371500432957
+    }
+  ]
+}

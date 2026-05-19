@@ -1,0 +1,405 @@
+{
+  "failures": [],
+  "gate_semantics": "Splitseq default gate is based on current full-attention KV length (kv_len), not generated-token count.",
+  "lengths": [
+    2048,
+    4096
+  ],
+  "mode": "qfast-decode-scheduling-profile",
+  "new_tokens": 2,
+  "repeats": 1,
+  "rows": [
+    {
+      "bucket_reference": {
+        "event_measured_ms_per_token": 31.500327974907123,
+        "event_profile_gap_ms_per_token": 13.570766774893855,
+        "event_profile_wall_ms_per_token": 45.07109474980098,
+        "path": "qfast/profiles/decode_buckets_from_regression.json",
+        "top_event_bucket": "mlp_int4",
+        "top_wall_component": "wall_event_gap"
+      },
+      "length_target": 2048,
+      "max_seq": 2306,
+      "new_tokens": 2,
+      "prompt_actual_tokens": 2048,
+      "summaries": {
+        "fast_c_loop": {
+          "event_share_of_non_event_wall": 1.143422780281961,
+          "first_generated_tokens": [
+            13,
+            198
+          ],
+          "generated_token_count": 2,
+          "generated_tokens_mismatch": false,
+          "last_generated_tokens": [
+            13,
+            198
+          ],
+          "mode": "fast_c_loop",
+          "ms_per_token_mean": 27.549152000574395,
+          "non_event_minus_event_ms_per_token": -3.9511759743327275,
+          "repeats": 1,
+          "runs": [
+            {
+              "first_generated_tokens": [
+                13,
+                198
+              ],
+              "generated_token_count": 2,
+              "generated_tokens": [
+                13,
+                198
+              ],
+              "last_generated_tokens": [
+                13,
+                198
+              ],
+              "mode": "fast_c_loop",
+              "ms_per_token": 27.549152000574395,
+              "seconds": 0.05509830400114879,
+              "splitseq_hit_count": 16,
+              "tokens_per_second": 36.29875794286337,
+              "use_graph": false
+            }
+          ],
+          "splitseq_hit_count_values": [
+            16
+          ],
+          "tokens_per_second_mean": 36.29875794286337,
+          "use_graph": false
+        },
+        "graph_first": {
+          "event_share_of_non_event_wall": 0.8379072968144965,
+          "first_generated_tokens": [
+            13,
+            198
+          ],
+          "generated_token_count": 2,
+          "generated_tokens_mismatch": false,
+          "last_generated_tokens": [
+            13,
+            198
+          ],
+          "mode": "graph",
+          "ms_per_token_mean": 37.59404900119989,
+          "non_event_minus_event_ms_per_token": 6.093721026292769,
+          "repeats": 1,
+          "runs": [
+            {
+              "first_generated_tokens": [
+                13,
+                198
+              ],
+              "generated_token_count": 2,
+              "generated_tokens": [
+                13,
+                198
+              ],
+              "last_generated_tokens": [
+                13,
+                198
+              ],
+              "mode": "graph",
+              "ms_per_token": 37.59404900119989,
+              "seconds": 0.07518809800239978,
+              "splitseq_hit_count": 0,
+              "tokens_per_second": 26.599954688788188,
+              "use_graph": true
+            }
+          ],
+          "splitseq_hit_count_values": [
+            0
+          ],
+          "tokens_per_second_mean": 26.599954688788188,
+          "use_graph": true
+        },
+        "graph_replay": {
+          "event_share_of_non_event_wall": 0.9060757811130592,
+          "first_generated_tokens": [
+            13,
+            198
+          ],
+          "generated_token_count": 2,
+          "generated_tokens_mismatch": false,
+          "last_generated_tokens": [
+            13,
+            198
+          ],
+          "mode": "graph",
+          "ms_per_token_mean": 34.76566599783837,
+          "non_event_minus_event_ms_per_token": 3.265338022931246,
+          "repeats": 1,
+          "runs": [
+            {
+              "first_generated_tokens": [
+                13,
+                198
+              ],
+              "generated_token_count": 2,
+              "generated_tokens": [
+                13,
+                198
+              ],
+              "last_generated_tokens": [
+                13,
+                198
+              ],
+              "mode": "graph",
+              "ms_per_token": 34.76566599783837,
+              "seconds": 0.06953133199567674,
+              "splitseq_hit_count": 0,
+              "tokens_per_second": 28.76401102346715,
+              "use_graph": true
+            }
+          ],
+          "splitseq_hit_count_values": [
+            0
+          ],
+          "tokens_per_second_mean": 28.76401102346715,
+          "use_graph": true
+        },
+        "normal_loop": {
+          "event_share_of_non_event_wall": 1.6440333716096962,
+          "first_generated_tokens": [
+            13,
+            198
+          ],
+          "generated_token_count": 2,
+          "generated_tokens_mismatch": false,
+          "last_generated_tokens": [
+            13,
+            198
+          ],
+          "mode": "normal_loop",
+          "ms_per_token_mean": 19.16039450225071,
+          "non_event_minus_event_ms_per_token": -12.339933472656412,
+          "repeats": 1,
+          "runs": [
+            {
+              "first_generated_tokens": [
+                13,
+                198
+              ],
+              "generated_token_count": 2,
+              "generated_tokens": [
+                13,
+                198
+              ],
+              "last_generated_tokens": [
+                13,
+                198
+              ],
+              "mode": "normal_loop",
+              "ms_per_token": 19.16039450225071,
+              "seconds": 0.03832078900450142,
+              "splitseq_hit_count": 16,
+              "tokens_per_second": 52.1909921991707,
+              "use_graph": false
+            }
+          ],
+          "splitseq_hit_count_values": [
+            16
+          ],
+          "tokens_per_second_mean": 52.1909921991707,
+          "use_graph": false
+        }
+      }
+    },
+    {
+      "bucket_reference": {
+        "event_measured_ms_per_token": 32.15252397599397,
+        "event_profile_gap_ms_per_token": 12.857837711679167,
+        "event_profile_wall_ms_per_token": 45.01036168767314,
+        "path": "qfast/profiles/decode_buckets_from_regression.json",
+        "top_event_bucket": "mlp_int4",
+        "top_wall_component": "wall_event_gap"
+      },
+      "length_target": 4096,
+      "max_seq": 4354,
+      "new_tokens": 2,
+      "prompt_actual_tokens": 4096,
+      "summaries": {
+        "fast_c_loop": {
+          "event_share_of_non_event_wall": 1.1205276867765523,
+          "first_generated_tokens": [
+            11493,
+            22512
+          ],
+          "generated_token_count": 2,
+          "generated_tokens_mismatch": false,
+          "last_generated_tokens": [
+            11493,
+            22512
+          ],
+          "mode": "fast_c_loop",
+          "ms_per_token_mean": 28.69409150298452,
+          "non_event_minus_event_ms_per_token": -3.4584324730094522,
+          "repeats": 1,
+          "runs": [
+            {
+              "first_generated_tokens": [
+                11493,
+                22512
+              ],
+              "generated_token_count": 2,
+              "generated_tokens": [
+                11493,
+                22512
+              ],
+              "last_generated_tokens": [
+                11493,
+                22512
+              ],
+              "mode": "fast_c_loop",
+              "ms_per_token": 28.69409150298452,
+              "seconds": 0.05738818300596904,
+              "splitseq_hit_count": 16,
+              "tokens_per_second": 34.85038025671551,
+              "use_graph": false
+            }
+          ],
+          "splitseq_hit_count_values": [
+            16
+          ],
+          "tokens_per_second_mean": 34.85038025671551,
+          "use_graph": false
+        },
+        "graph_first": {
+          "event_share_of_non_event_wall": 0.6933581178175504,
+          "first_generated_tokens": [
+            11493,
+            22512
+          ],
+          "generated_token_count": 2,
+          "generated_tokens_mismatch": false,
+          "last_generated_tokens": [
+            11493,
+            22512
+          ],
+          "mode": "graph",
+          "ms_per_token_mean": 46.372174998396076,
+          "non_event_minus_event_ms_per_token": 14.219651022402104,
+          "repeats": 1,
+          "runs": [
+            {
+              "first_generated_tokens": [
+                11493,
+                22512
+              ],
+              "generated_token_count": 2,
+              "generated_tokens": [
+                11493,
+                22512
+              ],
+              "last_generated_tokens": [
+                11493,
+                22512
+              ],
+              "mode": "graph",
+              "ms_per_token": 46.372174998396076,
+              "seconds": 0.09274434999679215,
+              "splitseq_hit_count": 0,
+              "tokens_per_second": 21.564655960920273,
+              "use_graph": true
+            }
+          ],
+          "splitseq_hit_count_values": [
+            0
+          ],
+          "tokens_per_second_mean": 21.564655960920273,
+          "use_graph": true
+        },
+        "graph_replay": {
+          "event_share_of_non_event_wall": 0.7154179768449096,
+          "first_generated_tokens": [
+            11493,
+            22512
+          ],
+          "generated_token_count": 2,
+          "generated_tokens_mismatch": false,
+          "last_generated_tokens": [
+            11493,
+            22512
+          ],
+          "mode": "graph",
+          "ms_per_token_mean": 44.94229250121862,
+          "non_event_minus_event_ms_per_token": 12.789768525224645,
+          "repeats": 1,
+          "runs": [
+            {
+              "first_generated_tokens": [
+                11493,
+                22512
+              ],
+              "generated_token_count": 2,
+              "generated_tokens": [
+                11493,
+                22512
+              ],
+              "last_generated_tokens": [
+                11493,
+                22512
+              ],
+              "mode": "graph",
+              "ms_per_token": 44.94229250121862,
+              "seconds": 0.08988458500243723,
+              "splitseq_hit_count": 0,
+              "tokens_per_second": 22.250756344325,
+              "use_graph": true
+            }
+          ],
+          "splitseq_hit_count_values": [
+            0
+          ],
+          "tokens_per_second_mean": 22.250756344325,
+          "use_graph": true
+        },
+        "normal_loop": {
+          "event_share_of_non_event_wall": 1.636912861630043,
+          "first_generated_tokens": [
+            11493,
+            22512
+          ],
+          "generated_token_count": 2,
+          "generated_tokens_mismatch": false,
+          "last_generated_tokens": [
+            11493,
+            22512
+          ],
+          "mode": "normal_loop",
+          "ms_per_token_mean": 19.642171999294078,
+          "non_event_minus_event_ms_per_token": -12.510351976699894,
+          "repeats": 1,
+          "runs": [
+            {
+              "first_generated_tokens": [
+                11493,
+                22512
+              ],
+              "generated_token_count": 2,
+              "generated_tokens": [
+                11493,
+                22512
+              ],
+              "last_generated_tokens": [
+                11493,
+                22512
+              ],
+              "mode": "normal_loop",
+              "ms_per_token": 19.642171999294078,
+              "seconds": 0.039284343998588156,
+              "splitseq_hit_count": 16,
+              "tokens_per_second": 50.9108666819504,
+              "use_graph": false
+            }
+          ],
+          "splitseq_hit_count_values": [
+            16
+          ],
+          "tokens_per_second_mean": 50.9108666819504,
+          "use_graph": false
+        }
+      }
+    }
+  ]
+}

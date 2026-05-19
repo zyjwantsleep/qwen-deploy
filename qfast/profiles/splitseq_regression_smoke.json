@@ -1,0 +1,109 @@
+{
+  "correctness": [
+    {
+      "command": [
+        "/home/zhao/projects/qwen-deploy/.venv/bin/python",
+        "qfast/tests/test_qfast_run_token_once.py"
+      ],
+      "name": "token_once",
+      "ok": true,
+      "output": "mode: qfast-run-token-once-test\ntoken_id: 3838\nexpected_id: 314\ngot_id: 314\nexpected_logit: 14.06705093383789\ngot_logit: 14.064942359924316\nlogit_abs_err: 0.0021085739135742188\n",
+      "returncode": 0,
+      "seconds": 55.12288814200292
+    },
+    {
+      "command": [
+        "/home/zhao/projects/qwen-deploy/.venv/bin/python",
+        "qfast/tests/test_qfast_session_chunk_prefill.py"
+      ],
+      "name": "session_chunk_prefill",
+      "ok": true,
+      "output": "mode: qfast-session-chunk-prefill-test\ntokens: 4\nhidden_max_abs_err: 6.67572021484375e-06\nseq_next: 4313\nchunk_next: 4313\n",
+      "returncode": 0,
+      "seconds": 8.268728952003585
+    },
+    {
+      "command": [
+        "/home/zhao/projects/qwen-deploy/.venv/bin/python",
+        "qfast/tests/test_qfast_real_full_layer.py"
+      ],
+      "name": "full_layer_correctness",
+      "ok": true,
+      "output": "mode: qfast-real-full-layer-test\nlayer: 3\nseq_after: 1\nmax_abs_err: 0.0023196041584014893\n",
+      "returncode": 0,
+      "seconds": 1.8008553870022297
+    }
+  ],
+  "decode": [
+    {
+      "decode_measured_ms_per_token": 30.986735983751714,
+      "decode_wall_ms_per_token": 44.38075899815885,
+      "generated_tokens": [
+        0,
+        2629
+      ],
+      "length_target": 128,
+      "mode": "default",
+      "new_tokens": 2,
+      "path": "qfast/profiles/decode_events_regression_len128_default.json",
+      "prompt_actual_tokens": 128,
+      "rope_kv_write_attention_ms_per_token": 0.8172319978475571,
+      "splitseq_hit_count": 0
+    },
+    {
+      "decode_measured_ms_per_token": 32.64772789739072,
+      "decode_wall_ms_per_token": 51.91599199679331,
+      "generated_tokens": [
+        0,
+        2629
+      ],
+      "length_target": 128,
+      "mode": "override_off",
+      "new_tokens": 2,
+      "path": "qfast/profiles/decode_events_regression_len128_override_off.json",
+      "prompt_actual_tokens": 128,
+      "rope_kv_write_attention_ms_per_token": 0.871456004679203,
+      "splitseq_hit_count": 0
+    },
+    {
+      "decode_measured_ms_per_token": 31.582959942519665,
+      "decode_wall_ms_per_token": 47.0644449997053,
+      "generated_tokens": [
+        0,
+        6326
+      ],
+      "length_target": 512,
+      "mode": "default",
+      "new_tokens": 2,
+      "path": "qfast/profiles/decode_events_regression_len512_default.json",
+      "prompt_actual_tokens": 512,
+      "rope_kv_write_attention_ms_per_token": 0.8833120055496693,
+      "splitseq_hit_count": 16
+    },
+    {
+      "decode_measured_ms_per_token": 33.42107216315344,
+      "decode_wall_ms_per_token": 48.77173949716962,
+      "generated_tokens": [
+        0,
+        6326
+      ],
+      "length_target": 512,
+      "mode": "override_off",
+      "new_tokens": 2,
+      "path": "qfast/profiles/decode_events_regression_len512_override_off.json",
+      "prompt_actual_tokens": 512,
+      "rope_kv_write_attention_ms_per_token": 2.5527999997138977,
+      "splitseq_hit_count": 0
+    }
+  ],
+  "default_splitseq_min_seq": 512,
+  "default_splitseq_tile": 64,
+  "failures": [],
+  "gate_semantics": "The default gate is based on current full-attention KV length (kv_len), not generated-token count.",
+  "lengths": [
+    128,
+    512
+  ],
+  "mode": "qfast-splitseq-fixed-regression",
+  "new_tokens": 2
+}

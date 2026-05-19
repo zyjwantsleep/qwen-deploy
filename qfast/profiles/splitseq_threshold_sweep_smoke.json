@@ -1,0 +1,161 @@
+{
+  "failures": [],
+  "gate_semantics": "Thresholds are compared against current full-attention KV length (kv_len), not generated-token count.",
+  "mode": "qfast-splitseq-threshold-sweep",
+  "new_tokens": 2,
+  "prompt_tokens": [
+    128,
+    512
+  ],
+  "rows": [
+    {
+      "command": [
+        "/home/zhao/projects/qwen-deploy/.venv/bin/python",
+        "qfast/tools/profile_decode_events.py",
+        "--model-dir",
+        "models/Qwen3.5-4B",
+        "--qfast-path",
+        "qfast/qwen35_4b.qfast",
+        "--prompt-tokens",
+        "128",
+        "--new-tokens",
+        "2",
+        "--max-seq",
+        "194",
+        "--out",
+        "qfast/profiles/splitseq_threshold_len128_min0_tile64_nt2.json"
+      ],
+      "decode_measured_ms_per_token": 31.08225603075698,
+      "decode_wall_ms_per_token": 45.37133100166102,
+      "generated_tokens": [
+        0,
+        2629
+      ],
+      "new_tokens": 2,
+      "ok": true,
+      "output": "mode: qfast-decode-events-profile\nprofile_path: /home/zhao/projects/qwen-deploy/qfast/profiles/splitseq_threshold_len128_min0_tile64_nt2.json\nprompt_tokens: 128\nprompt_prepare_mode: bf16_chunk_prefill\nnew_tokens: 2\nrecords: 522\ndecode_wall_ms_per_token: 45.371331\ndecode_measured_ms_per_token: 31.082256\nsplitseq_hit_count: 0\nfirst_priority: int4_gemv\nop: int4_gate_up_silu ms: 14.667296 share: 0.235943\nop: int4_qkv_z_projection ms: 11.344384 share: 0.18249\nop: lm_head ms: 9.009344 share: 0.144927\nop: int4_down ms: 8.71584 share: 0.140206\nop: linear_attention_scan ms: 3.71424 share: 0.059749\nop: full_qkv_projection ms: 3.558464 share: 0.057243\nop: int4_o_projection ms: 3.537536 share: 0.056906\nop: residual_norm ms: 2.141472 share: 0.034448\nop: input_norm ms: 1.717248 share: 0.027624\nop: rope_kv_write_attention ms: 1.641536 share: 0.026406\nop: full_int4_o_projection ms: 1.554176 share: 0.025001\nop: sampling_argmax ms: 0.296256 share: 0.004766\nop: decode_final_norm ms: 0.135872 share: 0.002186\nop: token_embedding ms: 0.130848 share: 0.002105\nkernel_launch_estimate_top:\nop: residual_norm launches_per_token: 96.0\nop: input_norm launches_per_token: 64.0\nop: linear_attention_scan launches_per_token: 48.0\nop: int4_gate_up_silu launches_per_token: 32.0\nop: int4_down launches_per_token: 32.0\nop: int4_qkv_z_projection launches_per_token: 24.0\nop: int4_o_projection launches_per_token: 24.0\nop: full_qkv_projection launches_per_token: 24.0\ntoken_window_summary:\nwindow: 0-1 measured_ms_per_token: 31.082256 rope_kv_ms_per_token: 0.820768\n",
+      "profile_path": "qfast/profiles/splitseq_threshold_len128_min0_tile64_nt2.json",
+      "prompt_actual_tokens": 128,
+      "prompt_target_tokens": 128,
+      "returncode": 0,
+      "rope_kv_write_attention_ms_per_token": 0.8207680061459541,
+      "seconds": 17.001197120000143,
+      "splitseq_hit_count": 0,
+      "threshold": 0,
+      "tile": 64
+    },
+    {
+      "command": [
+        "/home/zhao/projects/qwen-deploy/.venv/bin/python",
+        "qfast/tools/profile_decode_events.py",
+        "--model-dir",
+        "models/Qwen3.5-4B",
+        "--qfast-path",
+        "qfast/qwen35_4b.qfast",
+        "--prompt-tokens",
+        "128",
+        "--new-tokens",
+        "2",
+        "--max-seq",
+        "194",
+        "--out",
+        "qfast/profiles/splitseq_threshold_len128_min512_tile64_nt2.json"
+      ],
+      "decode_measured_ms_per_token": 31.937696118839085,
+      "decode_wall_ms_per_token": 47.60953050208627,
+      "generated_tokens": [
+        0,
+        2629
+      ],
+      "new_tokens": 2,
+      "ok": true,
+      "output": "mode: qfast-decode-events-profile\nprofile_path: /home/zhao/projects/qwen-deploy/qfast/profiles/splitseq_threshold_len128_min512_tile64_nt2.json\nprompt_tokens: 128\nprompt_prepare_mode: bf16_chunk_prefill\nnew_tokens: 2\nrecords: 522\ndecode_wall_ms_per_token: 47.609531\ndecode_measured_ms_per_token: 31.937696\nsplitseq_hit_count: 0\nfirst_priority: int4_gemv\nop: int4_gate_up_silu ms: 14.60416 share: 0.228635\nop: int4_qkv_z_projection ms: 11.508384 share: 0.180169\nop: int4_down ms: 9.00848 share: 0.141032\nop: lm_head ms: 8.843744 share: 0.138453\nop: linear_attention_scan ms: 3.898272 share: 0.061029\nop: full_qkv_projection ms: 3.532 share: 0.055295\nop: int4_o_projection ms: 3.514144 share: 0.055016\nop: residual_norm ms: 2.599904 share: 0.040703\nop: input_norm ms: 2.419456 share: 0.037878\nop: rope_kv_write_attention ms: 1.742656 share: 0.027282\nop: full_int4_o_projection ms: 1.615904 share: 0.025298\nop: sampling_argmax ms: 0.298592 share: 0.004675\nop: decode_final_norm ms: 0.170112 share: 0.002663\nop: token_embedding ms: 0.119584 share: 0.001872\nkernel_launch_estimate_top:\nop: residual_norm launches_per_token: 96.0\nop: input_norm launches_per_token: 64.0\nop: linear_attention_scan launches_per_token: 48.0\nop: int4_gate_up_silu launches_per_token: 32.0\nop: int4_down launches_per_token: 32.0\nop: int4_qkv_z_projection launches_per_token: 24.0\nop: int4_o_projection launches_per_token: 24.0\nop: full_qkv_projection launches_per_token: 24.0\ntoken_window_summary:\nwindow: 0-1 measured_ms_per_token: 31.937696 rope_kv_ms_per_token: 0.871328\n",
+      "profile_path": "qfast/profiles/splitseq_threshold_len128_min512_tile64_nt2.json",
+      "prompt_actual_tokens": 128,
+      "prompt_target_tokens": 128,
+      "returncode": 0,
+      "rope_kv_write_attention_ms_per_token": 0.8713279999792576,
+      "seconds": 12.401837386001716,
+      "splitseq_hit_count": 0,
+      "threshold": 512,
+      "tile": 64
+    },
+    {
+      "command": [
+        "/home/zhao/projects/qwen-deploy/.venv/bin/python",
+        "qfast/tools/profile_decode_events.py",
+        "--model-dir",
+        "models/Qwen3.5-4B",
+        "--qfast-path",
+        "qfast/qwen35_4b.qfast",
+        "--prompt-tokens",
+        "512",
+        "--new-tokens",
+        "2",
+        "--max-seq",
+        "578",
+        "--out",
+        "qfast/profiles/splitseq_threshold_len512_min0_tile64_nt2.json"
+      ],
+      "decode_measured_ms_per_token": 32.71251186123118,
+      "decode_wall_ms_per_token": 46.44510849902872,
+      "generated_tokens": [
+        0,
+        6326
+      ],
+      "new_tokens": 2,
+      "ok": true,
+      "output": "mode: qfast-decode-events-profile\nprofile_path: /home/zhao/projects/qwen-deploy/qfast/profiles/splitseq_threshold_len512_min0_tile64_nt2.json\nprompt_tokens: 512\nprompt_prepare_mode: bf16_chunk_prefill\nnew_tokens: 2\nrecords: 522\ndecode_wall_ms_per_token: 46.445108\ndecode_measured_ms_per_token: 32.712512\nsplitseq_hit_count: 0\nfirst_priority: int4_gemv\nop: int4_gate_up_silu ms: 14.761248 share: 0.225621\nop: int4_qkv_z_projection ms: 11.303328 share: 0.172768\nop: lm_head ms: 8.811776 share: 0.134685\nop: int4_down ms: 8.756768 share: 0.133844\nop: rope_kv_write_attention ms: 5.219168 share: 0.079773\nop: int4_o_projection ms: 3.643552 share: 0.05569\nop: full_qkv_projection ms: 3.541024 share: 0.054123\nop: linear_attention_scan ms: 3.513952 share: 0.05371\nop: residual_norm ms: 1.89968 share: 0.029036\nop: input_norm ms: 1.893088 share: 0.028935\nop: full_int4_o_projection ms: 1.485504 share: 0.022705\nop: sampling_argmax ms: 0.314208 share: 0.004803\nop: token_embedding ms: 0.1456 share: 0.002225\nop: decode_final_norm ms: 0.136128 share: 0.002081\nkernel_launch_estimate_top:\nop: residual_norm launches_per_token: 96.0\nop: input_norm launches_per_token: 64.0\nop: linear_attention_scan launches_per_token: 48.0\nop: int4_gate_up_silu launches_per_token: 32.0\nop: int4_down launches_per_token: 32.0\nop: int4_qkv_z_projection launches_per_token: 24.0\nop: int4_o_projection launches_per_token: 24.0\nop: full_qkv_projection launches_per_token: 24.0\ntoken_window_summary:\nwindow: 0-1 measured_ms_per_token: 32.712512 rope_kv_ms_per_token: 2.609584\n",
+      "profile_path": "qfast/profiles/splitseq_threshold_len512_min0_tile64_nt2.json",
+      "prompt_actual_tokens": 512,
+      "prompt_target_tokens": 512,
+      "returncode": 0,
+      "rope_kv_write_attention_ms_per_token": 2.6095839887857437,
+      "seconds": 16.162282560006133,
+      "splitseq_hit_count": 0,
+      "threshold": 0,
+      "tile": 64
+    },
+    {
+      "command": [
+        "/home/zhao/projects/qwen-deploy/.venv/bin/python",
+        "qfast/tools/profile_decode_events.py",
+        "--model-dir",
+        "models/Qwen3.5-4B",
+        "--qfast-path",
+        "qfast/qwen35_4b.qfast",
+        "--prompt-tokens",
+        "512",
+        "--new-tokens",
+        "2",
+        "--max-seq",
+        "578",
+        "--out",
+        "qfast/profiles/splitseq_threshold_len512_min512_tile64_nt2.json"
+      ],
+      "decode_measured_ms_per_token": 31.401136016473174,
+      "decode_wall_ms_per_token": 46.22254900095868,
+      "generated_tokens": [
+        0,
+        6326
+      ],
+      "new_tokens": 2,
+      "ok": true,
+      "output": "mode: qfast-decode-events-profile\nprofile_path: /home/zhao/projects/qwen-deploy/qfast/profiles/splitseq_threshold_len512_min512_tile64_nt2.json\nprompt_tokens: 512\nprompt_prepare_mode: bf16_chunk_prefill\nnew_tokens: 2\nrecords: 522\ndecode_wall_ms_per_token: 46.222549\ndecode_measured_ms_per_token: 31.401136\nsplitseq_hit_count: 16\nfirst_priority: int4_gemv\nop: int4_gate_up_silu ms: 14.801024 share: 0.235677\nop: int4_qkv_z_projection ms: 11.304032 share: 0.179994\nop: int4_down ms: 8.885824 share: 0.141489\nop: lm_head ms: 8.801504 share: 0.140146\nop: linear_attention_scan ms: 3.77824 share: 0.060161\nop: int4_o_projection ms: 3.62 share: 0.057641\nop: full_qkv_projection ms: 3.49024 share: 0.055575\nop: residual_norm ms: 2.629216 share: 0.041865\nop: input_norm ms: 1.709152 share: 0.027215\nop: rope_kv_write_attention ms: 1.631424 share: 0.025977\nop: full_int4_o_projection ms: 1.5056 share: 0.023974\nop: sampling_argmax ms: 0.315328 share: 0.005021\nop: decode_final_norm ms: 0.228512 share: 0.003639\nop: token_embedding ms: 0.102176 share: 0.001627\nkernel_launch_estimate_top:\nop: residual_norm launches_per_token: 96.0\nop: input_norm launches_per_token: 64.0\nop: linear_attention_scan launches_per_token: 48.0\nop: int4_gate_up_silu launches_per_token: 32.0\nop: int4_down launches_per_token: 32.0\nop: int4_qkv_z_projection launches_per_token: 24.0\nop: int4_o_projection launches_per_token: 24.0\nop: full_qkv_projection launches_per_token: 24.0\ntoken_window_summary:\nwindow: 0-1 measured_ms_per_token: 31.401136 rope_kv_ms_per_token: 0.815712\n",
+      "profile_path": "qfast/profiles/splitseq_threshold_len512_min512_tile64_nt2.json",
+      "prompt_actual_tokens": 512,
+      "prompt_target_tokens": 512,
+      "returncode": 0,
+      "rope_kv_write_attention_ms_per_token": 0.8157120011746883,
+      "seconds": 16.095895014004782,
+      "splitseq_hit_count": 16,
+      "threshold": 512,
+      "tile": 64
+    }
+  ],
+  "thresholds": [
+    0,
+    512
+  ],
+  "tile": 64
+}

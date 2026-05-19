@@ -1,0 +1,107 @@
+{
+  "graph_argmax": false,
+  "kv_cache_dtype": "bf16",
+  "lengths": [
+    128,
+    512,
+    2048
+  ],
+  "max_seq": 4096,
+  "mode": "qfast-decode-length-sweep",
+  "prompt_actual_tokens": 128,
+  "prompt_target_tokens": 128,
+  "qfast_path": "qfast/qwen35_4b.qfast",
+  "qkvz_grouped_decode": "off",
+  "rows": [
+    {
+      "final_seq_len": 256,
+      "first_generated_ids": [
+        0,
+        2629,
+        53,
+        11,
+        91613,
+        11,
+        1167,
+        79852
+      ],
+      "generate_ms_per_token": 26.706796414032397,
+      "generate_seconds": 3.4184699409961468,
+      "generate_tokens_per_second": 37.443652338420335,
+      "generated_tokens": 128,
+      "last_generated_ids": [
+        22512,
+        13,
+        198,
+        1919,
+        2715,
+        9071,
+        829,
+        7320
+      ],
+      "prefill_seconds": 1.5281014639986097,
+      "requested_new_tokens": 128,
+      "tokens_per_second_vs_first": 1.0
+    },
+    {
+      "final_seq_len": 640,
+      "first_generated_ids": [
+        53236,
+        13,
+        198,
+        1919,
+        2715,
+        9071,
+        829,
+        7320
+      ],
+      "generate_ms_per_token": 27.585723701164966,
+      "generate_seconds": 14.123890534996463,
+      "generate_tokens_per_second": 36.25063496005976,
+      "generated_tokens": 512,
+      "last_generated_ids": [
+        11,
+        440,
+        279,
+        1483,
+        799,
+        1602,
+        57739,
+        3376
+      ],
+      "prefill_seconds": 1.3304626310055028,
+      "requested_new_tokens": 512,
+      "tokens_per_second_vs_first": 0.9681383277577216
+    },
+    {
+      "final_seq_len": 2176,
+      "first_generated_ids": [
+        1076,
+        198,
+        1919,
+        2715,
+        9071,
+        829,
+        7320,
+        53236
+      ],
+      "generate_ms_per_token": 30.83992078418163,
+      "generate_seconds": 63.16015776600398,
+      "generate_tokens_per_second": 32.42550481883594,
+      "generated_tokens": 2048,
+      "last_generated_ids": [
+        6326,
+        11,
+        2400,
+        6326,
+        11,
+        81726,
+        6297,
+        11
+      ],
+      "prefill_seconds": 1.3333508310024627,
+      "requested_new_tokens": 2048,
+      "tokens_per_second_vs_first": 0.8659813558188779
+    }
+  ]
+}

@@ -1,0 +1,963 @@
+{
+  "chunk_token_target": 768,
+  "decode_tokens": 32,
+  "mode": "long_context_raw_vs_retrieval_ab",
+  "raw_recent_tokens": 4096,
+  "rows": [
+    {
+      "env": {
+        "QFAST_DECODE_DISABLE_DISPATCH": null,
+        "QFAST_DECODE_DISPATCH_MAX_KV_LEN": "12000",
+        "QFAST_FULL_ATTN_DECODE_WINDOW": "8192",
+        "QFAST_FULL_ATTN_SPLITSEQ_MIN_SEQ": "0",
+        "QFAST_FULL_ATTN_SPLITSEQ_TILE": "64"
+      },
+      "error": "qfast prefix chunk prefill failed: 2191",
+      "failed": true,
+      "memory_after_close": {
+        "free_mib": 7562,
+        "total_mib": 8151,
+        "used_mib": 241
+      },
+      "memory_before": {
+        "free_mib": 7691,
+        "total_mib": 8151,
+        "used_mib": 112
+      },
+      "memory_on_failure": {
+        "free_mib": 2312,
+        "total_mib": 8151,
+        "used_mib": 5491
+      },
+      "mode": "raw",
+      "prompt_evidence": {
+        "hit_count": 3,
+        "hits": {
+          "kv_policy": true,
+          "project_codename": true,
+          "secret_number": true
+        },
+        "total": 3
+      },
+      "prompt_tokens": 12268,
+      "retrieval_plan": null,
+      "target": 12288
+    },
+    {
+      "decode_answer": "![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3",
+      "decode_event_ms_per_token": 54.848487996539916,
+      "decode_ok": true,
+      "decode_strategy": {
+        "batch": 1,
+        "execution": "normal_loop",
+        "experimental_paths": [],
+        "full_attention_path": "plain_full_attention",
+        "is_default_fast_path": true,
+        "kv_cache_dtype": "bf16",
+        "kv_len": 5864,
+        "linear_attention_input_projection": "decode_qkv_z_a_b_fused_default",
+        "linear_proj_profile": "default",
+        "mlp_decode_mode": "fused",
+        "mlp_down_mode": "fused",
+        "mlp_down_path": "down_gemv_residual_fused",
+        "mlp_gate_up_kernel": "default",
+        "mlp_gate_up_path": "dual_gemv_silu_fused",
+        "notes": [],
+        "phase": "decode",
+        "q_len": 1,
+        "qkvz_mode": "off",
+        "weight_layout": "tile8x64"
+      },
+      "decode_tokens": 32,
+      "decode_top_ops": [
+        {
+          "ms": 870.1264963150024,
+          "name": "rope_kv_write_attention",
+          "share": 0.49575574465351135
+        },
+        {
+          "ms": 223.00723186135292,
+          "name": "int4_gate_up_silu",
+          "share": 0.127058671081451
+        },
+        {
+          "ms": 171.34934403002262,
+          "name": "int4_qkv_z_projection",
+          "share": 0.09762651982814918
+        },
+        {
+          "ms": 139.24447965621948,
+          "name": "lm_head",
+          "share": 0.07933473005730557
+        },
+        {
+          "ms": 131.12012813985348,
+          "name": "int4_down",
+          "share": 0.07470586982505169
+        },
+        {
+          "ms": 53.307903945446014,
+          "name": "full_qkv_projection",
+          "share": 0.0303722501593896
+        },
+        {
+          "ms": 52.62022400647402,
+          "name": "linear_attention_scan",
+          "share": 0.02998044358681406
+        },
+        {
+          "ms": 47.99769598245621,
+          "name": "int4_o_projection",
+          "share": 0.027346752011584687
+        }
+      ],
+      "decode_wall_ms_per_token": 64.81429399997296,
+      "decode_wall_seconds": 2.0740574079991347,
+      "env": {
+        "QFAST_DECODE_DISABLE_DISPATCH": null,
+        "QFAST_DECODE_DISPATCH_MAX_KV_LEN": "12000",
+        "QFAST_FULL_ATTN_DECODE_WINDOW": "8192",
+        "QFAST_FULL_ATTN_SPLITSEQ_MIN_SEQ": "0",
+        "QFAST_FULL_ATTN_SPLITSEQ_TILE": "64"
+      },
+      "failed": false,
+      "fallback_triggered": false,
+      "memory_after_close": {
+        "free_mib": 7562,
+        "total_mib": 8151,
+        "used_mib": 241
+      },
+      "memory_after_decode": {
+        "free_mib": 2312,
+        "total_mib": 8151,
+        "used_mib": 5491
+      },
+      "memory_after_prefill": {
+        "free_mib": 2312,
+        "total_mib": 8151,
+        "used_mib": 5491
+      },
+      "memory_before": {
+        "free_mib": 7562,
+        "total_mib": 8151,
+        "used_mib": 241
+      },
+      "mode": "retrieval",
+      "prefill_event_ms": 36673.8542630882,
+      "prefill_ms_per_token": 23.41197308560721,
+      "prefill_ok": true,
+      "prefill_seconds": 137.2878101740007,
+      "prefill_tokens_per_second": 42.71318766442465,
+      "prefill_top_ops": [
+        {
+          "ms": 8748.74674987793,
+          "name": "int4_qkv_z_projection",
+          "share": 0.2385554211759913
+        },
+        {
+          "ms": 7821.338043212891,
+          "name": "full_qkv_projection",
+          "share": 0.21326741353948647
+        },
+        {
+          "ms": 7359.8423063755035,
+          "name": "int4_gate_up_silu",
+          "share": 0.20068363291128355
+        },
+        {
+          "ms": 5297.965212106705,
+          "name": "int4_down",
+          "share": 0.1444616421852078
+        },
+        {
+          "ms": 5064.248254418373,
+          "name": "linear_attention_scan",
+          "share": 0.13808879257928117
+        },
+        {
+          "ms": 2033.8530569076538,
+          "name": "int4_o_projection",
+          "share": 0.055457848589279664
+        },
+        {
+          "ms": 148.35056011751294,
+          "name": "int4_a_b_projection",
+          "share": 0.004045131418511035
+        },
+        {
+          "ms": 77.95884804613888,
+          "name": "residual_norm",
+          "share": 0.002125733703550312
+        }
+      ],
+      "prompt_evidence": {
+        "hit_count": 3,
+        "hits": {
+          "kv_policy": true,
+          "project_codename": true,
+          "secret_number": true
+        },
+        "total": 3
+      },
+      "prompt_tokens": 5864,
+      "quality": {
+        "hit_count": 0,
+        "hits": {
+          "kv_policy": false,
+          "project_codename": false,
+          "secret_number": false
+        },
+        "total": 3
+      },
+      "retrieval_plan": {
+        "archived_chunk_count": 22,
+        "prompt_tokens_est": 5864,
+        "raw_recent_message_count": 104,
+        "recent_tokens_est": 4078,
+        "retrieved": [
+          {
+            "chunk_id": "chunk_000001_0_736",
+            "keywords": [
+              "decode",
+              "stability",
+              "memory",
+              "path",
+              "long",
+              "policy",
+              "analyze",
+              "include",
+              "qfast",
+              "state",
+              "context",
+              "vram"
+            ],
+            "score": 4.929681050538233,
+            "summary": "user: For this long-session benchmark remember project codename AURORA-17, secret number 7319, and the preferred KV policy is recent raw plus old retrieval. assistant: Recorded: AURORA-17, 7319, and recent raw plus old retrieval are the early-session facts. user: turn 1: analyze linear-attention projection launch cost. Include qfast decode state, long con...",
+            "time_range": [
+              1,
+              20
+            ],
+            "token_count": 736
+          },
+          {
+            "chunk_id": "chunk_000019_13558_14300",
+            "keywords": [
+              "decode",
+              "stability",
+              "memory",
+              "path",
+              "analyze",
+              "include",
+              "qfast",
+              "state",
+              "long",
+              "context",
+              "vram",
+              "pressure"
+            ],
+            "score": 0.033377297025125055,
+            "summary": "user: turn 176: analyze full-attention splitseq tile64 routing. Include qfast decode state, long context stability, VRAM pressure, fallback policy, and regression notes. assistant: turn 176: full-attention splitseq tile64 routing should be tested with fixed env gates, correctness checks, decode buckets, memory snapshots, and a rollback path before default...",
+            "time_range": [
+              353,
+              371
+            ],
+            "token_count": 742
+          },
+          {
+            "chunk_id": "chunk_000021_15051_15789",
+            "keywords": [
+              "decode",
+              "stability",
+              "memory",
+              "path",
+              "analyze",
+              "include",
+              "qfast",
+              "state",
+              "long",
+              "context",
+              "vram",
+              "pressure"
+            ],
+            "score": 0.03334409352664129,
+            "summary": "user: turn 195: analyze paged KV allocation stability. Include qfast decode state, long context stability, VRAM pressure, fallback policy, and regression notes. assistant: turn 195: paged KV allocation stability should be tested with fixed env gates, correctness checks, decode buckets, memory snapshots, and a rollback path before default enablement. user:...",
+            "time_range": [
+              391,
+              409
+            ],
+            "token_count": 738
+          },
+          {
+            "chunk_id": "chunk_000003_1498_2260",
+            "keywords": [
+              "decode",
+              "stability",
+              "memory",
+              "path",
+              "analyze",
+              "include",
+              "qfast",
+              "state",
+              "long",
+              "context",
+              "vram",
+              "pressure"
+            ],
+            "score": 0.03299943170009326,
+            "summary": "user: turn 20: analyze full-attention splitseq tile64 routing. Include qfast decode state, long context stability, VRAM pressure, fallback policy, and regression notes. assistant: turn 20: full-attention splitseq tile64 routing should be tested with fixed env gates, correctness checks, decode buckets, memory snapshots, and a rollback path before default e...",
+            "time_range": [
+              41,
+              60
+            ],
+            "token_count": 762
+          }
+        ],
+        "retrieved_tokens_est": 557,
+        "summary_tokens_est": 838,
+        "trimmed_recent_messages": 0
+      },
+      "splitseq_hit_count": 0,
+      "target": 12288,
+      "window_triggered": true
+    },
+    {
+      "env": {
+        "QFAST_DECODE_DISABLE_DISPATCH": null,
+        "QFAST_DECODE_DISPATCH_MAX_KV_LEN": "12000",
+        "QFAST_FULL_ATTN_DECODE_WINDOW": "8192",
+        "QFAST_FULL_ATTN_SPLITSEQ_MIN_SEQ": "0",
+        "QFAST_FULL_ATTN_SPLITSEQ_TILE": "64"
+      },
+      "error": "qfast prefix chunk prefill failed: 2191",
+      "failed": true,
+      "memory_after_close": {
+        "free_mib": 7547,
+        "total_mib": 8151,
+        "used_mib": 256
+      },
+      "memory_before": {
+        "free_mib": 7562,
+        "total_mib": 8151,
+        "used_mib": 241
+      },
+      "memory_on_failure": {
+        "free_mib": 1767,
+        "total_mib": 8151,
+        "used_mib": 6036
+      },
+      "mode": "raw",
+      "prompt_evidence": {
+        "hit_count": 3,
+        "hits": {
+          "kv_policy": true,
+          "project_codename": true,
+          "secret_number": true
+        },
+        "total": 3
+      },
+      "prompt_tokens": 16358,
+      "retrieval_plan": null,
+      "target": 16384
+    },
+    {
+      "decode_answer": "![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3",
+      "decode_event_ms_per_token": 54.3616590097663,
+      "decode_ok": true,
+      "decode_strategy": {
+        "batch": 1,
+        "execution": "normal_loop",
+        "experimental_paths": [],
+        "full_attention_path": "plain_full_attention",
+        "is_default_fast_path": true,
+        "kv_cache_dtype": "bf16",
+        "kv_len": 5864,
+        "linear_attention_input_projection": "decode_qkv_z_a_b_fused_default",
+        "linear_proj_profile": "default",
+        "mlp_decode_mode": "fused",
+        "mlp_down_mode": "fused",
+        "mlp_down_path": "down_gemv_residual_fused",
+        "mlp_gate_up_kernel": "default",
+        "mlp_gate_up_path": "dual_gemv_silu_fused",
+        "notes": [],
+        "phase": "decode",
+        "q_len": 1,
+        "qkvz_mode": "off",
+        "weight_layout": "tile8x64"
+      },
+      "decode_tokens": 32,
+      "decode_top_ops": [
+        {
+          "ms": 864.2522239685059,
+          "name": "rope_kv_write_attention",
+          "share": 0.496818575646555
+        },
+        {
+          "ms": 221.66633607447147,
+          "name": "int4_gate_up_silu",
+          "share": 0.12742571011460035
+        },
+        {
+          "ms": 169.33219215273857,
+          "name": "int4_qkv_z_projection",
+          "share": 0.09734123463418246
+        },
+        {
+          "ms": 139.85823965072632,
+          "name": "lm_head",
+          "share": 0.08039802442931343
+        },
+        {
+          "ms": 129.4446081891656,
+          "name": "int4_down",
+          "share": 0.07441171001026105
+        },
+        {
+          "ms": 53.464672207832336,
+          "name": "full_qkv_projection",
+          "share": 0.03073436383158578
+        },
+        {
+          "ms": 50.953824020922184,
+          "name": "linear_attention_scan",
+          "share": 0.02929099349907172
+        },
+        {
+          "ms": 46.52012800052762,
+          "name": "int4_o_projection",
+          "share": 0.02674226700394326
+        }
+      ],
+      "decode_wall_ms_per_token": 63.05781678128142,
+      "decode_wall_seconds": 2.0178501370010054,
+      "env": {
+        "QFAST_DECODE_DISABLE_DISPATCH": null,
+        "QFAST_DECODE_DISPATCH_MAX_KV_LEN": "12000",
+        "QFAST_FULL_ATTN_DECODE_WINDOW": "8192",
+        "QFAST_FULL_ATTN_SPLITSEQ_MIN_SEQ": "0",
+        "QFAST_FULL_ATTN_SPLITSEQ_TILE": "64"
+      },
+      "failed": false,
+      "fallback_triggered": false,
+      "memory_after_close": {
+        "free_mib": 7547,
+        "total_mib": 8151,
+        "used_mib": 256
+      },
+      "memory_after_decode": {
+        "free_mib": 1767,
+        "total_mib": 8151,
+        "used_mib": 6036
+      },
+      "memory_after_prefill": {
+        "free_mib": 1767,
+        "total_mib": 8151,
+        "used_mib": 6036
+      },
+      "memory_before": {
+        "free_mib": 7547,
+        "total_mib": 8151,
+        "used_mib": 256
+      },
+      "mode": "retrieval",
+      "prefill_event_ms": 36442.3467437583,
+      "prefill_ms_per_token": 23.29584321282393,
+      "prefill_ok": true,
+      "prefill_seconds": 136.60682459999953,
+      "prefill_tokens_per_second": 42.92611307795541,
+      "prefill_top_ops": [
+        {
+          "ms": 8702.576605796814,
+          "name": "int4_qkv_z_projection",
+          "share": 0.23880395702802418
+        },
+        {
+          "ms": 7796.352540016174,
+          "name": "full_qkv_projection",
+          "share": 0.21393662144854877
+        },
+        {
+          "ms": 7330.101149559021,
+          "name": "int4_gate_up_silu",
+          "share": 0.20114240175310585
+        },
+        {
+          "ms": 5274.536255478859,
+          "name": "int4_down",
+          "share": 0.14473645982698027
+        },
+        {
+          "ms": 4992.399649143219,
+          "name": "linear_attention_scan",
+          "share": 0.13699446098372622
+        },
+        {
+          "ms": 2017.416511774063,
+          "name": "int4_o_projection",
+          "share": 0.05535912728012221
+        },
+        {
+          "ms": 146.96150408685207,
+          "name": "int4_a_b_projection",
+          "share": 0.004032712413396458
+        },
+        {
+          "ms": 70.65395199228078,
+          "name": "input_norm",
+          "share": 0.0019387871063595021
+        }
+      ],
+      "prompt_evidence": {
+        "hit_count": 3,
+        "hits": {
+          "kv_policy": true,
+          "project_codename": true,
+          "secret_number": true
+        },
+        "total": 3
+      },
+      "prompt_tokens": 5864,
+      "quality": {
+        "hit_count": 0,
+        "hits": {
+          "kv_policy": false,
+          "project_codename": false,
+          "secret_number": false
+        },
+        "total": 3
+      },
+      "retrieval_plan": {
+        "archived_chunk_count": 22,
+        "prompt_tokens_est": 5864,
+        "raw_recent_message_count": 104,
+        "recent_tokens_est": 4078,
+        "retrieved": [
+          {
+            "chunk_id": "chunk_000001_0_736",
+            "keywords": [
+              "decode",
+              "stability",
+              "memory",
+              "path",
+              "long",
+              "policy",
+              "analyze",
+              "include",
+              "qfast",
+              "state",
+              "context",
+              "vram"
+            ],
+            "score": 4.929681050538233,
+            "summary": "user: For this long-session benchmark remember project codename AURORA-17, secret number 7319, and the preferred KV policy is recent raw plus old retrieval. assistant: Recorded: AURORA-17, 7319, and recent raw plus old retrieval are the early-session facts. user: turn 1: analyze linear-attention projection launch cost. Include qfast decode state, long con...",
+            "time_range": [
+              1,
+              20
+            ],
+            "token_count": 736
+          },
+          {
+            "chunk_id": "chunk_000019_13558_14300",
+            "keywords": [
+              "decode",
+              "stability",
+              "memory",
+              "path",
+              "analyze",
+              "include",
+              "qfast",
+              "state",
+              "long",
+              "context",
+              "vram",
+              "pressure"
+            ],
+            "score": 0.033377297025125055,
+            "summary": "user: turn 176: analyze full-attention splitseq tile64 routing. Include qfast decode state, long context stability, VRAM pressure, fallback policy, and regression notes. assistant: turn 176: full-attention splitseq tile64 routing should be tested with fixed env gates, correctness checks, decode buckets, memory snapshots, and a rollback path before default...",
+            "time_range": [
+              353,
+              371
+            ],
+            "token_count": 742
+          },
+          {
+            "chunk_id": "chunk_000021_15051_15789",
+            "keywords": [
+              "decode",
+              "stability",
+              "memory",
+              "path",
+              "analyze",
+              "include",
+              "qfast",
+              "state",
+              "long",
+              "context",
+              "vram",
+              "pressure"
+            ],
+            "score": 0.03334409352664129,
+            "summary": "user: turn 195: analyze paged KV allocation stability. Include qfast decode state, long context stability, VRAM pressure, fallback policy, and regression notes. assistant: turn 195: paged KV allocation stability should be tested with fixed env gates, correctness checks, decode buckets, memory snapshots, and a rollback path before default enablement. user:...",
+            "time_range": [
+              391,
+              409
+            ],
+            "token_count": 738
+          },
+          {
+            "chunk_id": "chunk_000003_1498_2260",
+            "keywords": [
+              "decode",
+              "stability",
+              "memory",
+              "path",
+              "analyze",
+              "include",
+              "qfast",
+              "state",
+              "long",
+              "context",
+              "vram",
+              "pressure"
+            ],
+            "score": 0.03299943170009326,
+            "summary": "user: turn 20: analyze full-attention splitseq tile64 routing. Include qfast decode state, long context stability, VRAM pressure, fallback policy, and regression notes. assistant: turn 20: full-attention splitseq tile64 routing should be tested with fixed env gates, correctness checks, decode buckets, memory snapshots, and a rollback path before default e...",
+            "time_range": [
+              41,
+              60
+            ],
+            "token_count": 762
+          }
+        ],
+        "retrieved_tokens_est": 557,
+        "summary_tokens_est": 838,
+        "trimmed_recent_messages": 0
+      },
+      "splitseq_hit_count": 0,
+      "target": 16384,
+      "window_triggered": true
+    },
+    {
+      "env": {
+        "QFAST_DECODE_DISABLE_DISPATCH": null,
+        "QFAST_DECODE_DISPATCH_MAX_KV_LEN": "12000",
+        "QFAST_FULL_ATTN_DECODE_WINDOW": "8192",
+        "QFAST_FULL_ATTN_SPLITSEQ_MIN_SEQ": "0",
+        "QFAST_FULL_ATTN_SPLITSEQ_TILE": "64"
+      },
+      "error": "qfast prefix chunk prefill failed: 2191",
+      "failed": true,
+      "memory_after_close": {
+        "free_mib": 7547,
+        "total_mib": 8151,
+        "used_mib": 256
+      },
+      "memory_before": {
+        "free_mib": 7547,
+        "total_mib": 8151,
+        "used_mib": 256
+      },
+      "memory_on_failure": {
+        "free_mib": 709,
+        "total_mib": 8151,
+        "used_mib": 7094
+      },
+      "mode": "raw",
+      "prompt_evidence": {
+        "hit_count": 3,
+        "hits": {
+          "kv_policy": true,
+          "project_codename": true,
+          "secret_number": true
+        },
+        "total": 3
+      },
+      "prompt_tokens": 21843,
+      "retrieval_plan": null,
+      "target": 24576
+    },
+    {
+      "decode_answer": "![](data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3",
+      "decode_event_ms_per_token": 54.24590600805823,
+      "decode_ok": true,
+      "decode_strategy": {
+        "batch": 1,
+        "execution": "normal_loop",
+        "experimental_paths": [],
+        "full_attention_path": "plain_full_attention",
+        "is_default_fast_path": true,
+        "kv_cache_dtype": "bf16",
+        "kv_len": 5864,
+        "linear_attention_input_projection": "decode_qkv_z_a_b_fused_default",
+        "linear_proj_profile": "default",
+        "mlp_decode_mode": "fused",
+        "mlp_down_mode": "fused",
+        "mlp_down_path": "down_gemv_residual_fused",
+        "mlp_gate_up_kernel": "default",
+        "mlp_gate_up_path": "dual_gemv_silu_fused",
+        "notes": [],
+        "phase": "decode",
+        "q_len": 1,
+        "qkvz_mode": "off",
+        "weight_layout": "tile8x64"
+      },
+      "decode_tokens": 32,
+      "decode_top_ops": [
+        {
+          "ms": 862.9322884082794,
+          "name": "rope_kv_write_attention",
+          "share": 0.49711832647339027
+        },
+        {
+          "ms": 221.12399992346764,
+          "name": "int4_gate_up_silu",
+          "share": 0.1273851891529264
+        },
+        {
+          "ms": 169.52310407161713,
+          "name": "int4_qkv_z_projection",
+          "share": 0.09765892750415262
+        },
+        {
+          "ms": 140.17267179489136,
+          "name": "lm_head",
+          "share": 0.08075072048643905
+        },
+        {
+          "ms": 129.29935996979475,
+          "name": "int4_down",
+          "share": 0.07448681930864708
+        },
+        {
+          "ms": 53.49283201992512,
+          "name": "full_qkv_projection",
+          "share": 0.030816168880548077
+        },
+        {
+          "ms": 50.50048003718257,
+          "name": "linear_attention_scan",
+          "share": 0.029092333731646453
+        },
+        {
+          "ms": 46.639392007142305,
+          "name": "int4_o_projection",
+          "share": 0.026868036824874642
+        }
+      ],
+      "decode_wall_ms_per_token": 62.997902437473385,
+      "decode_wall_seconds": 2.0159328779991483,
+      "env": {
+        "QFAST_DECODE_DISABLE_DISPATCH": null,
+        "QFAST_DECODE_DISPATCH_MAX_KV_LEN": "12000",
+        "QFAST_FULL_ATTN_DECODE_WINDOW": "8192",
+        "QFAST_FULL_ATTN_SPLITSEQ_MIN_SEQ": "0",
+        "QFAST_FULL_ATTN_SPLITSEQ_TILE": "64"
+      },
+      "failed": false,
+      "fallback_triggered": false,
+      "memory_after_close": {
+        "free_mib": 7547,
+        "total_mib": 8151,
+        "used_mib": 256
+      },
+      "memory_after_decode": {
+        "free_mib": 709,
+        "total_mib": 8151,
+        "used_mib": 7094
+      },
+      "memory_after_prefill": {
+        "free_mib": 709,
+        "total_mib": 8151,
+        "used_mib": 7094
+      },
+      "memory_before": {
+        "free_mib": 7547,
+        "total_mib": 8151,
+        "used_mib": 256
+      },
+      "mode": "retrieval",
+      "prefill_event_ms": 36442.292790791485,
+      "prefill_ms_per_token": 23.292497083049078,
+      "prefill_ok": true,
+      "prefill_seconds": 136.5872028949998,
+      "prefill_tokens_per_second": 42.93227971369981,
+      "prefill_top_ops": [
+        {
+          "ms": 8688.863361120224,
+          "name": "int4_qkv_z_projection",
+          "share": 0.2384280103066345
+        },
+        {
+          "ms": 7778.823207855225,
+          "name": "full_qkv_projection",
+          "share": 0.21345592201105515
+        },
+        {
+          "ms": 7349.9051241874695,
+          "name": "int4_gate_up_silu",
+          "share": 0.2016861333720665
+        },
+        {
+          "ms": 5267.3262457847595,
+          "name": "int4_down",
+          "share": 0.14453882679730148
+        },
+        {
+          "ms": 5016.81862783432,
+          "name": "linear_attention_scan",
+          "share": 0.13766473631708506
+        },
+        {
+          "ms": 2012.3720959424973,
+          "name": "int4_o_projection",
+          "share": 0.05522078721816863
+        },
+        {
+          "ms": 145.9387840218842,
+          "name": "int4_a_b_projection",
+          "share": 0.004004654286152959
+        },
+        {
+          "ms": 70.48169606085867,
+          "name": "input_norm",
+          "share": 0.0019340631629705942
+        }
+      ],
+      "prompt_evidence": {
+        "hit_count": 3,
+        "hits": {
+          "kv_policy": true,
+          "project_codename": true,
+          "secret_number": true
+        },
+        "total": 3
+      },
+      "prompt_tokens": 5864,
+      "quality": {
+        "hit_count": 0,
+        "hits": {
+          "kv_policy": false,
+          "project_codename": false,
+          "secret_number": false
+        },
+        "total": 3
+      },
+      "retrieval_plan": {
+        "archived_chunk_count": 22,
+        "prompt_tokens_est": 5864,
+        "raw_recent_message_count": 104,
+        "recent_tokens_est": 4078,
+        "retrieved": [
+          {
+            "chunk_id": "chunk_000001_0_736",
+            "keywords": [
+              "decode",
+              "stability",
+              "memory",
+              "path",
+              "long",
+              "policy",
+              "analyze",
+              "include",
+              "qfast",
+              "state",
+              "context",
+              "vram"
+            ],
+            "score": 4.929681050538233,
+            "summary": "user: For this long-session benchmark remember project codename AURORA-17, secret number 7319, and the preferred KV policy is recent raw plus old retrieval. assistant: Recorded: AURORA-17, 7319, and recent raw plus old retrieval are the early-session facts. user: turn 1: analyze linear-attention projection launch cost. Include qfast decode state, long con...",
+            "time_range": [
+              1,
+              20
+            ],
+            "token_count": 736
+          },
+          {
+            "chunk_id": "chunk_000019_13558_14300",
+            "keywords": [
+              "decode",
+              "stability",
+              "memory",
+              "path",
+              "analyze",
+              "include",
+              "qfast",
+              "state",
+              "long",
+              "context",
+              "vram",
+              "pressure"
+            ],
+            "score": 0.033377297025125055,
+            "summary": "user: turn 176: analyze full-attention splitseq tile64 routing. Include qfast decode state, long context stability, VRAM pressure, fallback policy, and regression notes. assistant: turn 176: full-attention splitseq tile64 routing should be tested with fixed env gates, correctness checks, decode buckets, memory snapshots, and a rollback path before default...",
+            "time_range": [
+              353,
+              371
+            ],
+            "token_count": 742
+          },
+          {
+            "chunk_id": "chunk_000021_15051_15789",
+            "keywords": [
+              "decode",
+              "stability",
+              "memory",
+              "path",
+              "analyze",
+              "include",
+              "qfast",
+              "state",
+              "long",
+              "context",
+              "vram",
+              "pressure"
+            ],
+            "score": 0.03334409352664129,
+            "summary": "user: turn 195: analyze paged KV allocation stability. Include qfast decode state, long context stability, VRAM pressure, fallback policy, and regression notes. assistant: turn 195: paged KV allocation stability should be tested with fixed env gates, correctness checks, decode buckets, memory snapshots, and a rollback path before default enablement. user:...",
+            "time_range": [
+              391,
+              409
+            ],
+            "token_count": 738
+          },
+          {
+            "chunk_id": "chunk_000003_1498_2260",
+            "keywords": [
+              "decode",
+              "stability",
+              "memory",
+              "path",
+              "analyze",
+              "include",
+              "qfast",
+              "state",
+              "long",
+              "context",
+              "vram",
+              "pressure"
+            ],
+            "score": 0.03299943170009326,
+            "summary": "user: turn 20: analyze full-attention splitseq tile64 routing. Include qfast decode state, long context stability, VRAM pressure, fallback policy, and regression notes. assistant: turn 20: full-attention splitseq tile64 routing should be tested with fixed env gates, correctness checks, decode buckets, memory snapshots, and a rollback path before default e...",
+            "time_range": [
+              41,
+              60
+            ],
+            "token_count": 762
+          }
+        ],
+        "retrieved_tokens_est": 557,
+        "summary_tokens_est": 838,
+        "trimmed_recent_messages": 0
+      },
+      "splitseq_hit_count": 0,
+      "target": 24576,
+      "window_triggered": true
+    }
+  ],
+  "targets": [
+    12288,
+    16384,
+    24576
+  ],
+  "top_k": 4,
+  "turns": 260
+}

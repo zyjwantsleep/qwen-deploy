@@ -1,0 +1,937 @@
+{
+  "mode": "selected-old-kv-end-to-end-ab",
+  "turns": 60,
+  "recent_tokens": 2048,
+  "chunk_tokens": 512,
+  "top_k": 6,
+  "max_new_tokens": 24,
+  "modes": [
+    "recent_only",
+    "retrieved_text",
+    "selected_scratch"
+  ],
+  "questions": [
+    "old_fact"
+  ],
+  "rows": [
+    {
+      "name": "old_fact",
+      "mode": "recent_only",
+      "question": "最开始我埋下的项目代号是什么？负责人是谁？只回答这两个事实。",
+      "prompt_tokens": 1121,
+      "generated_tokens": 24,
+      "ended_by_eos": false,
+      "prefill_seconds": 16.300750269001583,
+      "decode_seconds": 0.6930181999923661,
+      "decode_ms_per_token": 28.875758333015256,
+      "prompt_evidence": {
+        "hits": {
+          "orion-73": false,
+          "mina": false
+        },
+        "hit_count": 0,
+        "total": 2
+      },
+      "answer_quality": {
+        "hits": {
+          "orion-73": false,
+          "mina": false
+        },
+        "hit_count": 0,
+        "total": 2
+      },
+      "answer": "<think>\n\n</think>\n\n您提供的对话历史中**没有包含任何关于“项目代号”或“负责人”的信息**。",
+      "failed": false,
+      "note": "baseline path; no selected-old KV scratch injection"
+    },
+    {
+      "name": "old_fact",
+      "mode": "retrieved_text",
+      "question": "最开始我埋下的项目代号是什么？负责人是谁？只回答这两个事实。",
+      "prompt_tokens": 3789,
+      "generated_tokens": 18,
+      "ended_by_eos": true,
+      "prefill_seconds": 71.81551836199651,
+      "decode_seconds": 0.5302753140131244,
+      "decode_ms_per_token": 29.4597396673958,
+      "prompt_evidence": {
+        "hits": {
+          "orion-73": true,
+          "mina": true
+        },
+        "hit_count": 2,
+        "total": 2
+      },
+      "answer_quality": {
+        "hits": {
+          "orion-73": true,
+          "mina": true
+        },
+        "hit_count": 2,
+        "total": 2
+      },
+      "answer": "<think>\n\n</think>\n\n项目代号是 ORION-73，负责人是 Mina。",
+      "failed": false,
+      "note": "baseline path; no selected-old KV scratch injection"
+    },
+    {
+      "name": "old_fact",
+      "mode": "selected_scratch",
+      "question": "最开始我埋下的项目代号是什么？负责人是谁？只回答这两个事实。",
+      "prompt_tokens": 4394,
+      "generated_tokens": 22,
+      "ended_by_eos": true,
+      "prefill_seconds": 90.71326715500618,
+      "decode_seconds": 0.7520274369890103,
+      "decode_ms_per_token": 34.183065317682285,
+      "prompt_evidence": {
+        "hits": {
+          "orion-73": true,
+          "mina": true
+        },
+        "hit_count": 2,
+        "total": 2
+      },
+      "answer_quality": {
+        "hits": {
+          "orion-73": true,
+          "mina": true
+        },
+        "hit_count": 2,
+        "total": 2
+      },
+      "answer": "<think>\n\n</think>\n\n项目代号是 **ORION-73**，负责人是 **Mina**。",
+      "kv_scratch_snapshot": {
+        "enabled": true,
+        "env_enabled": true,
+        "recent_tokens": 2048,
+        "scratch_hits": 0,
+        "layers": [
+          {
+            "layer": 3,
+            "old_tokens": 2048,
+            "max_scratch_tokens": 4128,
+            "old_int8_bytes": 17039360,
+            "old_bf16_bytes": 33554432,
+            "old_int8_ratio_vs_bf16": 0.5078125
+          },
+          {
+            "layer": 7,
+            "old_tokens": 2048,
+            "max_scratch_tokens": 4128,
+            "old_int8_bytes": 17039360,
+            "old_bf16_bytes": 33554432,
+            "old_int8_ratio_vs_bf16": 0.5078125
+          },
+          {
+            "layer": 11,
+            "old_tokens": 2048,
+            "max_scratch_tokens": 4128,
+            "old_int8_bytes": 17039360,
+            "old_bf16_bytes": 33554432,
+            "old_int8_ratio_vs_bf16": 0.5078125
+          },
+          {
+            "layer": 15,
+            "old_tokens": 2048,
+            "max_scratch_tokens": 4128,
+            "old_int8_bytes": 17039360,
+            "old_bf16_bytes": 33554432,
+            "old_int8_ratio_vs_bf16": 0.5078125
+          },
+          {
+            "layer": 19,
+            "old_tokens": 2048,
+            "max_scratch_tokens": 4128,
+            "old_int8_bytes": 17039360,
+            "old_bf16_bytes": 33554432,
+            "old_int8_ratio_vs_bf16": 0.5078125
+          },
+          {
+            "layer": 23,
+            "old_tokens": 2048,
+            "max_scratch_tokens": 4128,
+            "old_int8_bytes": 17039360,
+            "old_bf16_bytes": 33554432,
+            "old_int8_ratio_vs_bf16": 0.5078125
+          },
+          {
+            "layer": 27,
+            "old_tokens": 2048,
+            "max_scratch_tokens": 4128,
+            "old_int8_bytes": 17039360,
+            "old_bf16_bytes": 33554432,
+            "old_int8_ratio_vs_bf16": 0.5078125
+          },
+          {
+            "layer": 31,
+            "old_tokens": 2048,
+            "max_scratch_tokens": 4128,
+            "old_int8_bytes": 17039360,
+            "old_bf16_bytes": 33554432,
+            "old_int8_ratio_vs_bf16": 0.5078125
+          }
+        ],
+        "old_int8_bytes": 136314880,
+        "old_bf16_bytes": 268435456
+      },
+      "kv_plan": {
+        "total_logical_tokens": 4370,
+        "recent_tokens": 2048,
+        "selected_chunk_ids": [
+          "chunk_000001_0_502",
+          "chunk_000004_1508_1939",
+          "chunk_000003_1003_1508",
+          "chunk_000002_502_1003"
+        ],
+        "text_blocks": [
+          {
+            "chunk_id": "chunk_000001_0_502",
+            "token_start": 0,
+            "token_end": 502,
+            "token_count": 502,
+            "summary": "user: 请记住一个很早的事实：项目代号是 ORION-73，负责人是 Mina。这个事实后面会用于长上下文回忆测试。 assistant: 已记录：项目代号 ORION-73，负责人 Mina。 user: turn 1: 继续讨论 linear attention projection single launch，关注 qfast 长上下文、稳定性和显存预算。 assistant: turn 1: linear attention projection single launch 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。 user: turn 2: 继续讨论 KV block table logical-to-physica...",
+            "keywords": [
+              "和",
+              "记",
+              "长",
+              "上",
+              "下",
+              "文",
+              "回",
+              "录",
+              "继",
+              "续",
+              "讨",
+              "论",
+              "关",
+              "注",
+              "qfast",
+              "稳"
+            ],
+            "entities": [
+              "请记住一个很早的事实",
+              "项目代号是",
+              "ORION-73",
+              "负责人是",
+              "Mina",
+              "这个事实后面会用于长上下文回忆测试",
+              "已记录",
+              "项目代号",
+              "负责人",
+              "继续讨论",
+              "关注",
+              "长上下文",
+              "稳定性和显存预算",
+              "需要通过",
+              "验证",
+              "记录"
+            ],
+            "key_facts": [
+              "user: 请记住一个很早的事实：项目代号是 ORION-73，负责人是 Mina。",
+              "这个事实后面会用于长上下文回忆测试。",
+              "assistant: 已记录：项目代号 ORION-73，负责人 Mina。"
+            ],
+            "structured_facts": {
+              "experiment_results": [
+                "user: turn 1: 继续讨论 linear attention projection single launch，关注 qfast 长上下文、稳定性和显存预算。",
+                "assistant: turn 1: linear attention projection single launch 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。",
+                "user: turn 2: 继续讨论 KV block table logical-to-physical mapping，关注 qfast 长上下文、稳定性和显存预算。",
+                "assistant: turn 2: KV block table logical-to-physical mapping 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。",
+                "user: turn 3: 继续讨论 old KV INT8 quantization candidate，关注 qfast 长上下文、稳定性和显存预算。",
+                "assistant: turn 3: old KV INT8 quantization candidate 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。"
+              ],
+              "numeric_results": [
+                "user: 请记住一个很早的事实：项目代号是 ORION-73，负责人是 Mina。这个事实后面会用于长上下文回忆测试。",
+                "assistant: 已记录：项目代号 ORION-73，负责人 Mina。",
+                "user: turn 1: 继续讨论 linear attention projection single launch，关注 qfast 长上下文、稳定性和显存预算。",
+                "assistant: turn 1: linear attention projection single launch 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。",
+                "user: turn 2: 继续讨论 KV block table logical-to-physical mapping，关注 qfast 长上下文、稳定性和显存预算。",
+                "assistant: turn 2: KV block table logical-to-physical mapping 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。"
+              ]
+            },
+            "time_range": [
+              1,
+              17
+            ],
+            "kv_block_ids": [
+              0,
+              9,
+              18,
+              27,
+              36,
+              45,
+              54,
+              63
+            ],
+            "status": "quantized_candidate"
+          },
+          {
+            "chunk_id": "chunk_000002_502_1003",
+            "token_start": 502,
+            "token_end": 1003,
+            "token_count": 501,
+            "summary": "assistant: turn 8: KV block table logical-to-physical mapping 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。 user: turn 9: 继续讨论 old KV INT8 quantization candidate，关注 qfast 长上下文、稳定性和显存预算。 assistant: turn 9: old KV INT8 quantization candidate 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。 user: turn 10: 继续讨论 retrieval text chunk inde...",
+            "keywords": [
+              "和",
+              "需",
+              "要",
+              "通",
+              "过",
+              "profiling",
+              "only",
+              "或",
+              "env",
+              "gated",
+              "验",
+              "证",
+              "记",
+              "录",
+              "correctness",
+              "速"
+            ],
+            "entities": [
+              "需要通过",
+              "验证",
+              "记录",
+              "速度和回滚路径",
+              "继续讨论",
+              "INT8",
+              "关注",
+              "长上下文",
+              "稳定性和显存预算",
+              "MLP",
+              "INT4"
+            ],
+            "key_facts": [
+              "entity: 需要通过",
+              "entity: 验证",
+              "entity: 记录",
+              "entity: 速度和回滚路径"
+            ],
+            "structured_facts": {
+              "experiment_results": [
+                "assistant: turn 8: KV block table logical-to-physical mapping 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。",
+                "user: turn 9: 继续讨论 old KV INT8 quantization candidate，关注 qfast 长上下文、稳定性和显存预算。",
+                "assistant: turn 9: old KV INT8 quantization candidate 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。",
+                "user: turn 10: 继续讨论 retrieval text chunk index，关注 qfast 长上下文、稳定性和显存预算。",
+                "assistant: turn 10: retrieval text chunk index 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。",
+                "user: turn 11: 继续讨论 prefill 2191 boundary，关注 qfast 长上下文、稳定性和显存预算。"
+              ],
+              "numeric_results": [
+                "assistant: turn 8: KV block table logical-to-physical mapping 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。",
+                "user: turn 9: 继续讨论 old KV INT8 quantization candidate，关注 qfast 长上下文、稳定性和显存预算。",
+                "assistant: turn 9: old KV INT8 quantization candidate 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。",
+                "user: turn 10: 继续讨论 retrieval text chunk index，关注 qfast 长上下文、稳定性和显存预算。",
+                "assistant: turn 10: retrieval text chunk index 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。",
+                "user: turn 11: 继续讨论 prefill 2191 boundary，关注 qfast 长上下文、稳定性和显存预算。"
+              ]
+            },
+            "time_range": [
+              18,
+              33
+            ],
+            "kv_block_ids": [
+              0,
+              1,
+              9,
+              10,
+              18,
+              19,
+              27,
+              28,
+              36,
+              37,
+              45,
+              46,
+              54,
+              55,
+              63,
+              64
+            ],
+            "status": "quantized_candidate"
+          },
+          {
+            "chunk_id": "chunk_000003_1003_1508",
+            "token_start": 1003,
+            "token_end": 1508,
+            "token_count": 505,
+            "summary": "assistant: turn 16: retrieval text chunk index 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。 user: turn 17: 继续讨论 prefill 2191 boundary，关注 qfast 长上下文、稳定性和显存预算。 assistant: turn 17: prefill 2191 boundary 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。 user: turn 18: 继续讨论 MLP INT4 gate/up fused decode，关注 qfast 长上下文、稳定性和显存预算。 assistant:...",
+            "keywords": [
+              "和",
+              "需",
+              "要",
+              "通",
+              "过",
+              "profiling",
+              "only",
+              "或",
+              "env",
+              "gated",
+              "验",
+              "证",
+              "记",
+              "录",
+              "correctness",
+              "速"
+            ],
+            "entities": [
+              "需要通过",
+              "验证",
+              "记录",
+              "速度和回滚路径",
+              "继续讨论",
+              "关注",
+              "长上下文",
+              "稳定性和显存预算",
+              "MLP",
+              "INT4",
+              "INT8"
+            ],
+            "key_facts": [
+              "entity: 需要通过",
+              "entity: 验证",
+              "entity: 记录",
+              "entity: 速度和回滚路径"
+            ],
+            "structured_facts": {
+              "experiment_results": [
+                "assistant: turn 16: retrieval text chunk index 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。",
+                "user: turn 17: 继续讨论 prefill 2191 boundary，关注 qfast 长上下文、稳定性和显存预算。",
+                "assistant: turn 17: prefill 2191 boundary 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。",
+                "user: turn 18: 继续讨论 MLP INT4 gate/up fused decode，关注 qfast 长上下文、稳定性和显存预算。",
+                "assistant: turn 18: MLP INT4 gate/up fused decode 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。",
+                "user: turn 19: 继续讨论 linear attention projection single launch，关注 qfast 长上下文、稳定性和显存预算。"
+              ],
+              "numeric_results": [
+                "assistant: turn 16: retrieval text chunk index 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。",
+                "user: turn 17: 继续讨论 prefill 2191 boundary，关注 qfast 长上下文、稳定性和显存预算。",
+                "assistant: turn 17: prefill 2191 boundary 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。",
+                "user: turn 18: 继续讨论 MLP INT4 gate/up fused decode，关注 qfast 长上下文、稳定性和显存预算。",
+                "assistant: turn 18: MLP INT4 gate/up fused decode 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。",
+                "user: turn 19: 继续讨论 linear attention projection single launch，关注 qfast 长上下文、稳定性和显存预算。"
+              ]
+            },
+            "time_range": [
+              34,
+              49
+            ],
+            "kv_block_ids": [
+              1,
+              2,
+              10,
+              11,
+              19,
+              20,
+              28,
+              29,
+              37,
+              38,
+              46,
+              47,
+              55,
+              56,
+              64,
+              65
+            ],
+            "status": "quantized_candidate"
+          },
+          {
+            "chunk_id": "chunk_000004_1508_1939",
+            "token_start": 1508,
+            "token_end": 1939,
+            "token_count": 431,
+            "summary": "assistant: turn 24: MLP INT4 gate/up fused decode 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。 user: turn 25: 继续讨论 linear attention projection single launch，关注 qfast 长上下文、稳定性和显存预算。 assistant: turn 25: linear attention projection single launch 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。 user: turn 26: 继续讨论 KV block table logica...",
+            "keywords": [
+              "和",
+              "路",
+              "径",
+              "需",
+              "要",
+              "通",
+              "过",
+              "profiling",
+              "only",
+              "或",
+              "env",
+              "gated",
+              "验",
+              "证",
+              "记",
+              "录"
+            ],
+            "entities": [
+              "MLP",
+              "INT4",
+              "需要通过",
+              "验证",
+              "记录",
+              "速度和回滚路径",
+              "继续讨论",
+              "关注",
+              "长上下文",
+              "稳定性和显存预算",
+              "INT8",
+              "中段决策",
+              "默认",
+              "固定为",
+              "当前默认推理路径保持",
+              "确认中段决策"
+            ],
+            "key_facts": [
+              "entity: MLP",
+              "entity: INT4",
+              "entity: 需要通过",
+              "entity: 验证"
+            ],
+            "structured_facts": {
+              "key_decisions": [
+                "user: 中段决策：默认 recent window 固定为 2048 tokens；当前默认推理路径保持 normal loop + splitseq tile64 + fused MLP + qkvz off。",
+                "assistant: 确认中段决策：recent window 是 2048 tokens，默认路径保持 normal loop、splitseq tile64、fused MLP，并且 qkvz 默认关闭。"
+              ],
+              "default_strategy": [
+                "user: 中段决策：默认 recent window 固定为 2048 tokens；当前默认推理路径保持 normal loop + splitseq tile64 + fused MLP + qkvz off。",
+                "assistant: 确认中段决策：recent window 是 2048 tokens，默认路径保持 normal loop、splitseq tile64、fused MLP，并且 qkvz 默认关闭。"
+              ],
+              "experiment_results": [
+                "assistant: turn 24: MLP INT4 gate/up fused decode 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。",
+                "user: turn 25: 继续讨论 linear attention projection single launch，关注 qfast 长上下文、稳定性和显存预算。",
+                "assistant: turn 25: linear attention projection single launch 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。",
+                "user: turn 26: 继续讨论 KV block table logical-to-physical mapping，关注 qfast 长上下文、稳定性和显存预算。",
+                "assistant: turn 26: KV block table logical-to-physical mapping 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。",
+                "user: turn 27: 继续讨论 old KV INT8 quantization candidate，关注 qfast 长上下文、稳定性和显存预算。"
+              ],
+              "numeric_results": [
+                "assistant: turn 24: MLP INT4 gate/up fused decode 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。",
+                "user: turn 25: 继续讨论 linear attention projection single launch，关注 qfast 长上下文、稳定性和显存预算。",
+                "assistant: turn 25: linear attention projection single launch 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。",
+                "user: turn 26: 继续讨论 KV block table logical-to-physical mapping，关注 qfast 长上下文、稳定性和显存预算。",
+                "assistant: turn 26: KV block table logical-to-physical mapping 需要通过 profiling-only 或 env-gated 验证，记录 correctness、速度和回滚路径。",
+                "user: turn 27: 继续讨论 old KV INT8 quantization candidate，关注 qfast 长上下文、稳定性和显存预算。"
+              ]
+            },
+            "time_range": [
+              50,
+              62
+            ],
+            "kv_block_ids": [
+              2,
+              3,
+              11,
+              12,
+              20,
+              21,
+              29,
+              30,
+              38,
+              39,
+              47,
+              48,
+              56,
+              57,
+              65,
+              66
+            ],
+            "status": "quantized_candidate"
+          }
+        ],
+        "decisions": [
+          {
+            "chunk_id": "chunk_000001_0_502",
+            "action": "quantize_candidate",
+            "reason": "retrieval_selected_old",
+            "token_start": 0,
+            "token_end": 502,
+            "kv_block_ids": [
+              0,
+              9,
+              18,
+              27,
+              36,
+              45,
+              54,
+              63
+            ],
+            "physical_ranges": [
+              {
+                "layer": 3,
+                "physical_start": 0,
+                "physical_end": 512
+              },
+              {
+                "layer": 7,
+                "physical_start": 0,
+                "physical_end": 512
+              },
+              {
+                "layer": 11,
+                "physical_start": 0,
+                "physical_end": 512
+              },
+              {
+                "layer": 15,
+                "physical_start": 0,
+                "physical_end": 512
+              },
+              {
+                "layer": 19,
+                "physical_start": 0,
+                "physical_end": 512
+              },
+              {
+                "layer": 23,
+                "physical_start": 0,
+                "physical_end": 512
+              },
+              {
+                "layer": 27,
+                "physical_start": 0,
+                "physical_end": 512
+              },
+              {
+                "layer": 31,
+                "physical_start": 0,
+                "physical_end": 512
+              }
+            ],
+            "retrieval_score": 6.032836089735036
+          },
+          {
+            "chunk_id": "chunk_000002_502_1003",
+            "action": "quantize_candidate",
+            "reason": "retrieval_selected_old",
+            "token_start": 502,
+            "token_end": 1003,
+            "kv_block_ids": [
+              0,
+              1,
+              9,
+              10,
+              18,
+              19,
+              27,
+              28,
+              36,
+              37,
+              45,
+              46,
+              54,
+              55,
+              63,
+              64
+            ],
+            "physical_ranges": [
+              {
+                "layer": 3,
+                "physical_start": 0,
+                "physical_end": 512
+              },
+              {
+                "layer": 3,
+                "physical_start": 512,
+                "physical_end": 1024
+              },
+              {
+                "layer": 7,
+                "physical_start": 0,
+                "physical_end": 512
+              },
+              {
+                "layer": 7,
+                "physical_start": 512,
+                "physical_end": 1024
+              },
+              {
+                "layer": 11,
+                "physical_start": 0,
+                "physical_end": 512
+              },
+              {
+                "layer": 11,
+                "physical_start": 512,
+                "physical_end": 1024
+              },
+              {
+                "layer": 15,
+                "physical_start": 0,
+                "physical_end": 512
+              },
+              {
+                "layer": 15,
+                "physical_start": 512,
+                "physical_end": 1024
+              },
+              {
+                "layer": 19,
+                "physical_start": 0,
+                "physical_end": 512
+              },
+              {
+                "layer": 19,
+                "physical_start": 512,
+                "physical_end": 1024
+              },
+              {
+                "layer": 23,
+                "physical_start": 0,
+                "physical_end": 512
+              },
+              {
+                "layer": 23,
+                "physical_start": 512,
+                "physical_end": 1024
+              },
+              {
+                "layer": 27,
+                "physical_start": 0,
+                "physical_end": 512
+              },
+              {
+                "layer": 27,
+                "physical_start": 512,
+                "physical_end": 1024
+              },
+              {
+                "layer": 31,
+                "physical_start": 0,
+                "physical_end": 512
+              },
+              {
+                "layer": 31,
+                "physical_start": 512,
+                "physical_end": 1024
+              }
+            ],
+            "retrieval_score": 0.15429269650856514
+          },
+          {
+            "chunk_id": "chunk_000003_1003_1508",
+            "action": "quantize_candidate",
+            "reason": "retrieval_selected_old",
+            "token_start": 1003,
+            "token_end": 1508,
+            "kv_block_ids": [
+              1,
+              2,
+              10,
+              11,
+              19,
+              20,
+              28,
+              29,
+              37,
+              38,
+              46,
+              47,
+              55,
+              56,
+              64,
+              65
+            ],
+            "physical_ranges": [
+              {
+                "layer": 3,
+                "physical_start": 512,
+                "physical_end": 1024
+              },
+              {
+                "layer": 3,
+                "physical_start": 1024,
+                "physical_end": 1536
+              },
+              {
+                "layer": 7,
+                "physical_start": 512,
+                "physical_end": 1024
+              },
+              {
+                "layer": 7,
+                "physical_start": 1024,
+                "physical_end": 1536
+              },
+              {
+                "layer": 11,
+                "physical_start": 512,
+                "physical_end": 1024
+              },
+              {
+                "layer": 11,
+                "physical_start": 1024,
+                "physical_end": 1536
+              },
+              {
+                "layer": 15,
+                "physical_start": 512,
+                "physical_end": 1024
+              },
+              {
+                "layer": 15,
+                "physical_start": 1024,
+                "physical_end": 1536
+              },
+              {
+                "layer": 19,
+                "physical_start": 512,
+                "physical_end": 1024
+              },
+              {
+                "layer": 19,
+                "physical_start": 1024,
+                "physical_end": 1536
+              },
+              {
+                "layer": 23,
+                "physical_start": 512,
+                "physical_end": 1024
+              },
+              {
+                "layer": 23,
+                "physical_start": 1024,
+                "physical_end": 1536
+              },
+              {
+                "layer": 27,
+                "physical_start": 512,
+                "physical_end": 1024
+              },
+              {
+                "layer": 27,
+                "physical_start": 1024,
+                "physical_end": 1536
+              },
+              {
+                "layer": 31,
+                "physical_start": 512,
+                "physical_end": 1024
+              },
+              {
+                "layer": 31,
+                "physical_start": 1024,
+                "physical_end": 1536
+              }
+            ],
+            "retrieval_score": 0.1546243898726108
+          },
+          {
+            "chunk_id": "chunk_000004_1508_1939",
+            "action": "quantize_candidate",
+            "reason": "retrieval_selected_old",
+            "token_start": 1508,
+            "token_end": 1939,
+            "kv_block_ids": [
+              2,
+              3,
+              11,
+              12,
+              20,
+              21,
+              29,
+              30,
+              38,
+              39,
+              47,
+              48,
+              56,
+              57,
+              65,
+              66
+            ],
+            "physical_ranges": [
+              {
+                "layer": 3,
+                "physical_start": 1024,
+                "physical_end": 1536
+              },
+              {
+                "layer": 3,
+                "physical_start": 1536,
+                "physical_end": 2048
+              },
+              {
+                "layer": 7,
+                "physical_start": 1024,
+                "physical_end": 1536
+              },
+              {
+                "layer": 7,
+                "physical_start": 1536,
+                "physical_end": 2048
+              },
+              {
+                "layer": 11,
+                "physical_start": 1024,
+                "physical_end": 1536
+              },
+              {
+                "layer": 11,
+                "physical_start": 1536,
+                "physical_end": 2048
+              },
+              {
+                "layer": 15,
+                "physical_start": 1024,
+                "physical_end": 1536
+              },
+              {
+                "layer": 15,
+                "physical_start": 1536,
+                "physical_end": 2048
+              },
+              {
+                "layer": 19,
+                "physical_start": 1024,
+                "physical_end": 1536
+              },
+              {
+                "layer": 19,
+                "physical_start": 1536,
+                "physical_end": 2048
+              },
+              {
+                "layer": 23,
+                "physical_start": 1024,
+                "physical_end": 1536
+              },
+              {
+                "layer": 23,
+                "physical_start": 1536,
+                "physical_end": 2048
+              },
+              {
+                "layer": 27,
+                "physical_start": 1024,
+                "physical_end": 1536
+              },
+              {
+                "layer": 27,
+                "physical_start": 1536,
+                "physical_end": 2048
+              },
+              {
+                "layer": 31,
+                "physical_start": 1024,
+                "physical_end": 1536
+              },
+              {
+                "layer": 31,
+                "physical_start": 1536,
+                "physical_end": 2048
+              }
+            ],
+            "retrieval_score": 0.5378919474927626
+          }
+        ],
+        "decision_counts": {
+          "quantize_candidate": 4
+        }
+      },
+      "failed": false,
+      "note": "selected-old KV scratch is an env-gated runtime candidate; it injects scratch KV during decode but still uses the existing full-attention kernel."
+    }
+  ],
+  "notes": [
+    "recent_only and retrieved_text are normal generation baselines.",
+    "selected_scratch and retrieved_plus_selected_scratch are env-gated decode candidates that prefill the full raw transcript, then inject selected-old KV scratch at decode time.",
+    "This is the first true decode-time old-KV read path; the production kernel still remains unchanged."
+  ]
+}

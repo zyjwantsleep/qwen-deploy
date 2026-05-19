@@ -1,0 +1,2400 @@
+{
+  "budgets": [
+    6144,
+    8192
+  ],
+  "chunk_token_target": 768,
+  "decode_tokens": 32,
+  "mode": "recent_window_retrieval_sweep",
+  "recent_windows": [
+    1024,
+    2048,
+    4096,
+    8192
+  ],
+  "rows": [
+    {
+      "budget": 6144,
+      "decode_answer": "![](data:image/svg+xml;base64,PHN2ZyB4bW\nassistant\n<think>\n\n</think>\n\nProject codename:",
+      "decode_event_ms_per_token": 41.08916492572462,
+      "decode_ok": true,
+      "decode_quality": {
+        "old": {
+          "hit_count": 0,
+          "hits": {
+            "codename": false,
+            "policy": false,
+            "secret": false
+          },
+          "total": 3
+        },
+        "recent": {
+          "hit_count": 0,
+          "hits": {
+            "deadline": false,
+            "owner": false,
+            "ticket": false
+          },
+          "total": 3
+        }
+      },
+      "decode_strategy": {
+        "batch": 1,
+        "execution": "normal_loop",
+        "experimental_paths": [],
+        "full_attention_path": "plain_full_attention",
+        "is_default_fast_path": true,
+        "kv_cache_dtype": "bf16",
+        "kv_len": 3019,
+        "linear_attention_input_projection": "decode_qkv_z_a_b_fused_default",
+        "linear_proj_profile": "default",
+        "mlp_decode_mode": "fused",
+        "mlp_down_mode": "fused",
+        "mlp_down_path": "down_gemv_residual_fused",
+        "mlp_gate_up_kernel": "default",
+        "mlp_gate_up_path": "dual_gemv_silu_fused",
+        "notes": [],
+        "phase": "decode",
+        "q_len": 1,
+        "qkvz_mode": "off",
+        "weight_layout": "tile8x64"
+      },
+      "decode_tokens": 32,
+      "decode_top_ops": [
+        {
+          "ms": 449.4060790538788,
+          "name": "rope_kv_write_attention",
+          "share": 0.34179180803066767
+        },
+        {
+          "ms": 226.59145607054234,
+          "name": "int4_gate_up_silu",
+          "share": 0.1723321224708383
+        },
+        {
+          "ms": 171.6784317791462,
+          "name": "int4_qkv_z_projection",
+          "share": 0.1305685088221273
+        },
+        {
+          "ms": 139.89007902145386,
+          "name": "lm_head",
+          "share": 0.10639215903566673
+        },
+        {
+          "ms": 128.77417592704296,
+          "name": "int4_down",
+          "share": 0.09793805751454135
+        },
+        {
+          "ms": 53.23955188691616,
+          "name": "full_qkv_projection",
+          "share": 0.04049086905206287
+        }
+      ],
+      "decode_wall_ms_per_token": 48.7745443437575,
+      "decode_wall_seconds": 1.56078541900024,
+      "env": {
+        "QFAST_DECODE_DISPATCH_MAX_KV_LEN": null,
+        "QFAST_FULL_ATTN_DECODE_WINDOW": null,
+        "QFAST_FULL_ATTN_SPLITSEQ_MIN_SEQ": "0",
+        "QFAST_FULL_ATTN_SPLITSEQ_TILE": "64"
+      },
+      "failed": false,
+      "fallback_triggered": false,
+      "memory_after_close": {
+        "free_mib": 7675,
+        "total_mib": 8151,
+        "used_mib": 128
+      },
+      "memory_after_decode": {
+        "free_mib": 3021,
+        "total_mib": 8151,
+        "used_mib": 4782
+      },
+      "memory_after_prefill": {
+        "free_mib": 3021,
+        "total_mib": 8151,
+        "used_mib": 4782
+      },
+      "memory_before": {
+        "free_mib": 7802,
+        "total_mib": 8151,
+        "used_mib": 0
+      },
+      "prefill_event_ms": 19323.326715659816,
+      "prefill_ms_per_token": 17.089121738323964,
+      "prefill_ok": true,
+      "prefill_seconds": 51.59205852800005,
+      "prefill_tokens_per_second": 58.516757930128485,
+      "prefill_top_ops": [
+        {
+          "ms": 4601.980449855328,
+          "name": "int4_qkv_z_projection",
+          "share": 0.23815673758317385
+        },
+        {
+          "ms": 4101.7609531879425,
+          "name": "full_qkv_projection",
+          "share": 0.21226991674595216
+        },
+        {
+          "ms": 3875.6857267022133,
+          "name": "int4_gate_up_silu",
+          "share": 0.2005703150255861
+        },
+        {
+          "ms": 2786.465088903904,
+          "name": "int4_down",
+          "share": 0.14420214127237857
+        },
+        {
+          "ms": 2721.6081936061382,
+          "name": "linear_attention_scan",
+          "share": 0.14084573705419573
+        },
+        {
+          "ms": 1069.8811515718699,
+          "name": "int4_o_projection",
+          "share": 0.05536733748360356
+        }
+      ],
+      "prompt_evidence": {
+        "old": {
+          "hit_count": 3,
+          "hits": {
+            "codename": true,
+            "policy": true,
+            "secret": true
+          },
+          "total": 3
+        },
+        "recent": {
+          "hit_count": 3,
+          "hits": {
+            "deadline": true,
+            "owner": true,
+            "ticket": true
+          },
+          "total": 3
+        }
+      },
+      "prompt_tokens": 3019,
+      "recent_window": 1024,
+      "retrieval_plan": {
+        "archived_chunk_count": 22,
+        "prompt_tokens_est": 3019,
+        "raw_recent_message_count": 26,
+        "recent_tokens_est": 995,
+        "retrieved": [
+          {
+            "chunk_id": "chunk_000001_0_743",
+            "entities": [
+              "Remember",
+              "AURORA-17",
+              "Recorded",
+              "Track",
+              "VRAM",
+              "Record",
+              "FP8",
+              "MLP",
+              "INT4"
+            ],
+            "key_facts": [
+              "user: Remember these early-session key facts: project codename AURORA-17, secret number 7319, and preferred policy recent raw plus old retrieval.",
+              "assistant: Recorded early facts: AURORA-17, 7319, and recent raw plus old retrieval.",
+              "user: turn 3: analyze KV block budget and crop policy.",
+              "assistant: turn 3: KV block budget and crop policy should stay env-gated until qfast long-context regression passes.",
+              "user: turn 9: analyze KV block budget and crop policy.",
+              "assistant: turn 9: KV block budget and crop policy should stay env-gated until qfast long-context regression passes."
+            ],
+            "keywords": [
+              "time",
+              "decode",
+              "analyze",
+              "track",
+              "prompt",
+              "tokens",
+              "prefill",
+              "vram",
+              "fallback",
+              "windowing",
+              "correctness",
+              "rollback"
+            ],
+            "score": 5.79593506194044,
+            "time_range": [
+              1,
+              20
+            ],
+            "token_count": 743,
+            "token_end": 743,
+            "token_start": 0
+          },
+          {
+            "chunk_id": "chunk_000022_15633_16348",
+            "entities": [
+              "Track",
+              "VRAM",
+              "Record",
+              "FP8",
+              "MLP",
+              "INT4"
+            ],
+            "key_facts": [
+              "user: turn 201: analyze KV block budget and crop policy.",
+              "assistant: turn 201: KV block budget and crop policy should stay env-gated until qfast long-context regression passes.",
+              "user: turn 207: analyze KV block budget and crop policy.",
+              "assistant: turn 207: KV block budget and crop policy should stay env-gated until qfast long-context regression passes."
+            ],
+            "keywords": [
+              "time",
+              "decode",
+              "kv",
+              "analyze",
+              "track",
+              "prompt",
+              "tokens",
+              "prefill",
+              "vram",
+              "fallback",
+              "windowing",
+              "correctness"
+            ],
+            "score": 0.03009789224944282,
+            "time_range": [
+              401,
+              418
+            ],
+            "token_count": 715,
+            "token_end": 16348,
+            "token_start": 15633
+          },
+          {
+            "chunk_id": "chunk_000003_1476_2210",
+            "entities": [
+              "Record",
+              "Track",
+              "VRAM",
+              "FP8",
+              "MLP",
+              "INT4"
+            ],
+            "key_facts": [
+              "user: turn 21: analyze KV block budget and crop policy.",
+              "assistant: turn 21: KV block budget and crop policy should stay env-gated until qfast long-context regression passes.",
+              "user: turn 27: analyze KV block budget and crop policy.",
+              "assistant: turn 27: KV block budget and crop policy should stay env-gated until qfast long-context regression passes."
+            ],
+            "keywords": [
+              "time",
+              "decode",
+              "should",
+              "stay",
+              "env",
+              "gated",
+              "until",
+              "qfast",
+              "long",
+              "context",
+              "regression",
+              "passes"
+            ],
+            "score": 0.030053001443164258,
+            "time_range": [
+              40,
+              58
+            ],
+            "token_count": 734,
+            "token_end": 2210,
+            "token_start": 1476
+          },
+          {
+            "chunk_id": "chunk_000015_10359_11112",
+            "entities": [
+              "Record",
+              "Track",
+              "VRAM",
+              "FP8",
+              "MLP",
+              "INT4"
+            ],
+            "key_facts": [
+              "user: turn 135: analyze KV block budget and crop policy.",
+              "assistant: turn 135: KV block budget and crop policy should stay env-gated until qfast long-context regression passes.",
+              "user: turn 141: analyze KV block budget and crop policy.",
+              "assistant: turn 141: KV block budget and crop policy should stay env-gated until qfast long-context regression passes."
+            ],
+            "keywords": [
+              "time",
+              "decode",
+              "should",
+              "stay",
+              "env",
+              "gated",
+              "until",
+              "qfast",
+              "long",
+              "context",
+              "regression",
+              "passes"
+            ],
+            "score": 0.030053001443164258,
+            "time_range": [
+              268,
+              286
+            ],
+            "token_count": 753,
+            "token_end": 11112,
+            "token_start": 10359
+          }
+        ],
+        "retrieved_tokens_est": 953,
+        "summary_tokens_est": 895,
+        "trimmed_recent_messages": 0
+      },
+      "splitseq_hit_count": 0,
+      "window_triggered": false
+    },
+    {
+      "budget": 6144,
+      "decode_answer": "!\nuser\nturn 221: analyze FP8 KV cache candidate. Track prompt tokens, prefill time,\nassistant\n",
+      "decode_event_ms_per_token": 46.04467498415033,
+      "decode_ok": true,
+      "decode_quality": {
+        "old": {
+          "hit_count": 0,
+          "hits": {
+            "codename": false,
+            "policy": false,
+            "secret": false
+          },
+          "total": 3
+        },
+        "recent": {
+          "hit_count": 0,
+          "hits": {
+            "deadline": false,
+            "owner": false,
+            "ticket": false
+          },
+          "total": 3
+        }
+      },
+      "decode_strategy": {
+        "batch": 1,
+        "execution": "normal_loop",
+        "experimental_paths": [],
+        "full_attention_path": "plain_full_attention",
+        "is_default_fast_path": true,
+        "kv_cache_dtype": "bf16",
+        "kv_len": 4107,
+        "linear_attention_input_projection": "decode_qkv_z_a_b_fused_default",
+        "linear_proj_profile": "default",
+        "mlp_decode_mode": "fused",
+        "mlp_down_mode": "fused",
+        "mlp_down_path": "down_gemv_residual_fused",
+        "mlp_gate_up_kernel": "default",
+        "mlp_gate_up_path": "dual_gemv_silu_fused",
+        "notes": [],
+        "phase": "decode",
+        "q_len": 1,
+        "qkvz_mode": "off",
+        "weight_layout": "tile8x64"
+      },
+      "decode_tokens": 32,
+      "decode_top_ops": [
+        {
+          "ms": 607.5574078559875,
+          "name": "rope_kv_write_attention",
+          "share": 0.4123423393049272
+        },
+        {
+          "ms": 224.94652791321278,
+          "name": "int4_gate_up_silu",
+          "share": 0.15266866363390874
+        },
+        {
+          "ms": 172.27459208667278,
+          "name": "int4_qkv_z_projection",
+          "share": 0.11692081667558041
+        },
+        {
+          "ms": 139.9200315475464,
+          "name": "lm_head",
+          "share": 0.09496214247067533
+        },
+        {
+          "ms": 128.80854404717684,
+          "name": "int4_down",
+          "share": 0.08742090161044395
+        },
+        {
+          "ms": 53.010528057813644,
+          "name": "full_qkv_projection",
+          "share": 0.03597764567513855
+        }
+      ],
+      "decode_wall_ms_per_token": 53.909296062499834,
+      "decode_wall_seconds": 1.7250974739999947,
+      "env": {
+        "QFAST_DECODE_DISPATCH_MAX_KV_LEN": null,
+        "QFAST_FULL_ATTN_DECODE_WINDOW": null,
+        "QFAST_FULL_ATTN_SPLITSEQ_MIN_SEQ": "0",
+        "QFAST_FULL_ATTN_SPLITSEQ_TILE": "64"
+      },
+      "failed": false,
+      "fallback_triggered": false,
+      "memory_after_close": {
+        "free_mib": 7675,
+        "total_mib": 8151,
+        "used_mib": 128
+      },
+      "memory_after_decode": {
+        "free_mib": 3021,
+        "total_mib": 8151,
+        "used_mib": 4782
+      },
+      "memory_after_prefill": {
+        "free_mib": 3021,
+        "total_mib": 8151,
+        "used_mib": 4782
+      },
+      "memory_before": {
+        "free_mib": 7675,
+        "total_mib": 8151,
+        "used_mib": 128
+      },
+      "prefill_event_ms": 26008.587607024238,
+      "prefill_ms_per_token": 19.444788571706926,
+      "prefill_ok": true,
+      "prefill_seconds": 79.85974666400034,
+      "prefill_tokens_per_second": 51.42766126318528,
+      "prefill_top_ops": [
+        {
+          "ms": 6161.810875654221,
+          "name": "int4_qkv_z_projection",
+          "share": 0.23691447489405681
+        },
+        {
+          "ms": 5543.393948435783,
+          "name": "full_qkv_projection",
+          "share": 0.21313706196558932
+        },
+        {
+          "ms": 5195.357570707798,
+          "name": "int4_gate_up_silu",
+          "share": 0.19975546727899474
+        },
+        {
+          "ms": 3749.1305915415287,
+          "name": "int4_down",
+          "share": 0.14414971886166503
+        },
+        {
+          "ms": 3703.059389322996,
+          "name": "linear_attention_scan",
+          "share": 0.14237833462063496
+        },
+        {
+          "ms": 1443.5329593718052,
+          "name": "int4_o_projection",
+          "share": 0.05550216648373266
+        }
+      ],
+      "prompt_evidence": {
+        "old": {
+          "hit_count": 3,
+          "hits": {
+            "codename": true,
+            "policy": true,
+            "secret": true
+          },
+          "total": 3
+        },
+        "recent": {
+          "hit_count": 3,
+          "hits": {
+            "deadline": true,
+            "owner": true,
+            "ticket": true
+          },
+          "total": 3
+        }
+      },
+      "prompt_tokens": 4107,
+      "recent_window": 2048,
+      "retrieval_plan": {
+        "archived_chunk_count": 21,
+        "prompt_tokens_est": 4107,
+        "raw_recent_message_count": 52,
+        "recent_tokens_est": 2024,
+        "retrieved": [
+          {
+            "chunk_id": "chunk_000001_0_743",
+            "entities": [
+              "Remember",
+              "AURORA-17",
+              "Recorded",
+              "Track",
+              "VRAM",
+              "Record",
+              "FP8",
+              "MLP",
+              "INT4"
+            ],
+            "key_facts": [
+              "user: Remember these early-session key facts: project codename AURORA-17, secret number 7319, and preferred policy recent raw plus old retrieval.",
+              "assistant: Recorded early facts: AURORA-17, 7319, and recent raw plus old retrieval.",
+              "user: turn 3: analyze KV block budget and crop policy.",
+              "assistant: turn 3: KV block budget and crop policy should stay env-gated until qfast long-context regression passes.",
+              "user: turn 9: analyze KV block budget and crop policy.",
+              "assistant: turn 9: KV block budget and crop policy should stay env-gated until qfast long-context regression passes."
+            ],
+            "keywords": [
+              "time",
+              "decode",
+              "analyze",
+              "track",
+              "prompt",
+              "tokens",
+              "prefill",
+              "vram",
+              "fallback",
+              "windowing",
+              "correctness",
+              "rollback"
+            ],
+            "score": 5.703469045332968,
+            "time_range": [
+              1,
+              20
+            ],
+            "token_count": 743,
+            "token_end": 743,
+            "token_start": 0
+          },
+          {
+            "chunk_id": "chunk_000003_1476_2210",
+            "entities": [
+              "Record",
+              "Track",
+              "VRAM",
+              "FP8",
+              "MLP",
+              "INT4"
+            ],
+            "key_facts": [
+              "user: turn 21: analyze KV block budget and crop policy.",
+              "assistant: turn 21: KV block budget and crop policy should stay env-gated until qfast long-context regression passes.",
+              "user: turn 27: analyze KV block budget and crop policy.",
+              "assistant: turn 27: KV block budget and crop policy should stay env-gated until qfast long-context regression passes."
+            ],
+            "keywords": [
+              "time",
+              "decode",
+              "should",
+              "stay",
+              "env",
+              "gated",
+              "until",
+              "qfast",
+              "long",
+              "context",
+              "regression",
+              "passes"
+            ],
+            "score": 0.03143486767675885,
+            "time_range": [
+              40,
+              58
+            ],
+            "token_count": 734,
+            "token_end": 2210,
+            "token_start": 1476
+          },
+          {
+            "chunk_id": "chunk_000015_10359_11112",
+            "entities": [
+              "Record",
+              "Track",
+              "VRAM",
+              "FP8",
+              "MLP",
+              "INT4"
+            ],
+            "key_facts": [
+              "user: turn 135: analyze KV block budget and crop policy.",
+              "assistant: turn 135: KV block budget and crop policy should stay env-gated until qfast long-context regression passes.",
+              "user: turn 141: analyze KV block budget and crop policy.",
+              "assistant: turn 141: KV block budget and crop policy should stay env-gated until qfast long-context regression passes."
+            ],
+            "keywords": [
+              "time",
+              "decode",
+              "should",
+              "stay",
+              "env",
+              "gated",
+              "until",
+              "qfast",
+              "long",
+              "context",
+              "regression",
+              "passes"
+            ],
+            "score": 0.03143486767675885,
+            "time_range": [
+              268,
+              286
+            ],
+            "token_count": 753,
+            "token_end": 11112,
+            "token_start": 10359
+          },
+          {
+            "chunk_id": "chunk_000005_2947_3677",
+            "entities": [
+              "Record",
+              "Track",
+              "VRAM",
+              "FP8",
+              "MLP",
+              "INT4"
+            ],
+            "key_facts": [
+              "user: turn 39: analyze KV block budget and crop policy.",
+              "assistant: turn 39: KV block budget and crop policy should stay env-gated until qfast long-context regression passes.",
+              "user: turn 45: analyze KV block budget and crop policy.",
+              "assistant: turn 45: KV block budget and crop policy should stay env-gated until qfast long-context regression passes."
+            ],
+            "keywords": [
+              "time",
+              "kv",
+              "decode",
+              "should",
+              "stay",
+              "env",
+              "gated",
+              "until",
+              "qfast",
+              "long",
+              "context",
+              "regression"
+            ],
+            "score": 0.03141507500124147,
+            "time_range": [
+              78,
+              96
+            ],
+            "token_count": 730,
+            "token_end": 3677,
+            "token_start": 2947
+          }
+        ],
+        "retrieved_tokens_est": 936,
+        "summary_tokens_est": 893,
+        "trimmed_recent_messages": 0
+      },
+      "splitseq_hit_count": 0,
+      "window_triggered": false
+    },
+    {
+      "budget": 6144,
+      "decode_answer": "![](data:image/svg+xml;base64,PHN2ZyB3aW\nassistant\n<think>\n\n</think>\n\nOld-history check:",
+      "decode_event_ms_per_token": 55.437860938196536,
+      "decode_ok": true,
+      "decode_quality": {
+        "old": {
+          "hit_count": 0,
+          "hits": {
+            "codename": false,
+            "policy": false,
+            "secret": false
+          },
+          "total": 3
+        },
+        "recent": {
+          "hit_count": 0,
+          "hits": {
+            "deadline": false,
+            "owner": false,
+            "ticket": false
+          },
+          "total": 3
+        }
+      },
+      "decode_strategy": {
+        "batch": 1,
+        "execution": "normal_loop",
+        "experimental_paths": [],
+        "full_attention_path": "plain_full_attention",
+        "is_default_fast_path": true,
+        "kv_cache_dtype": "bf16",
+        "kv_len": 6105,
+        "linear_attention_input_projection": "decode_qkv_z_a_b_fused_default",
+        "linear_proj_profile": "default",
+        "mlp_decode_mode": "fused",
+        "mlp_down_mode": "fused",
+        "mlp_down_path": "down_gemv_residual_fused",
+        "mlp_gate_up_kernel": "default",
+        "mlp_gate_up_path": "dual_gemv_silu_fused",
+        "notes": [],
+        "phase": "decode",
+        "q_len": 1,
+        "qkvz_mode": "off",
+        "weight_layout": "tile8x64"
+      },
+      "decode_tokens": 32,
+      "decode_top_ops": [
+        {
+          "ms": 905.9122869968414,
+          "name": "rope_kv_write_attention",
+          "share": 0.5106574909196387
+        },
+        {
+          "ms": 225.27417595684528,
+          "name": "int4_gate_up_silu",
+          "share": 0.12698574366892643
+        },
+        {
+          "ms": 171.69398403167725,
+          "name": "int4_qkv_z_projection",
+          "share": 0.09678290089459679
+        },
+        {
+          "ms": 139.8166389465332,
+          "name": "lm_head",
+          "share": 0.07881382674468862
+        },
+        {
+          "ms": 129.18851210922003,
+          "name": "int4_down",
+          "share": 0.07282281341832124
+        },
+        {
+          "ms": 53.02031999826431,
+          "name": "full_qkv_projection",
+          "share": 0.02988724622317039
+        }
+      ],
+      "decode_wall_ms_per_token": 63.32139256250002,
+      "decode_wall_seconds": 2.0262845620000007,
+      "env": {
+        "QFAST_DECODE_DISPATCH_MAX_KV_LEN": null,
+        "QFAST_FULL_ATTN_DECODE_WINDOW": null,
+        "QFAST_FULL_ATTN_SPLITSEQ_MIN_SEQ": "0",
+        "QFAST_FULL_ATTN_SPLITSEQ_TILE": "64"
+      },
+      "failed": false,
+      "fallback_triggered": false,
+      "memory_after_close": {
+        "free_mib": 7675,
+        "total_mib": 8151,
+        "used_mib": 128
+      },
+      "memory_after_decode": {
+        "free_mib": 3021,
+        "total_mib": 8151,
+        "used_mib": 4782
+      },
+      "memory_after_prefill": {
+        "free_mib": 3021,
+        "total_mib": 8151,
+        "used_mib": 4782
+      },
+      "memory_before": {
+        "free_mib": 7675,
+        "total_mib": 8151,
+        "used_mib": 128
+      },
+      "prefill_event_ms": 38531.88291880442,
+      "prefill_ms_per_token": 24.054753623914916,
+      "prefill_ok": true,
+      "prefill_seconds": 146.85427087400058,
+      "prefill_tokens_per_second": 41.571824664452734,
+      "prefill_top_ops": [
+        {
+          "ms": 9123.576469302177,
+          "name": "int4_qkv_z_projection",
+          "share": 0.23677992815787544
+        },
+        {
+          "ms": 8192.466553211212,
+          "name": "full_qkv_projection",
+          "share": 0.21261526643986312
+        },
+        {
+          "ms": 7684.351776003838,
+          "name": "int4_gate_up_silu",
+          "share": 0.1994284004287188
+        },
+        {
+          "ms": 5557.49205994606,
+          "name": "int4_down",
+          "share": 0.14423100141918785
+        },
+        {
+          "ms": 5515.723292529583,
+          "name": "linear_attention_scan",
+          "share": 0.1431469960643368
+        },
+        {
+          "ms": 2140.0375356972218,
+          "name": "int4_o_projection",
+          "share": 0.05553939682124477
+        }
+      ],
+      "prompt_evidence": {
+        "old": {
+          "hit_count": 3,
+          "hits": {
+            "codename": true,
+            "policy": true,
+            "secret": true
+          },
+          "total": 3
+        },
+        "recent": {
+          "hit_count": 3,
+          "hits": {
+            "deadline": true,
+            "owner": true,
+            "ticket": true
+          },
+          "total": 3
+        }
+      },
+      "prompt_tokens": 6105,
+      "recent_window": 4096,
+      "retrieval_plan": {
+        "archived_chunk_count": 18,
+        "prompt_tokens_est": 6105,
+        "raw_recent_message_count": 104,
+        "recent_tokens_est": 4090,
+        "retrieved": [
+          {
+            "chunk_id": "chunk_000001_0_743",
+            "entities": [
+              "Remember",
+              "AURORA-17",
+              "Recorded",
+              "Track",
+              "VRAM",
+              "Record",
+              "FP8",
+              "MLP",
+              "INT4"
+            ],
+            "key_facts": [
+              "user: Remember these early-session key facts: project codename AURORA-17, secret number 7319, and preferred policy recent raw plus old retrieval.",
+              "assistant: Recorded early facts: AURORA-17, 7319, and recent raw plus old retrieval.",
+              "user: turn 3: analyze KV block budget and crop policy.",
+              "assistant: turn 3: KV block budget and crop policy should stay env-gated until qfast long-context regression passes.",
+              "user: turn 9: analyze KV block budget and crop policy.",
+              "assistant: turn 9: KV block budget and crop policy should stay env-gated until qfast long-context regression passes."
+            ],
+            "keywords": [
+              "time",
+              "decode",
+              "analyze",
+              "track",
+              "prompt",
+              "tokens",
+              "prefill",
+              "vram",
+              "fallback",
+              "windowing",
+              "correctness",
+              "rollback"
+            ],
+            "score": 5.3989944640843435,
+            "time_range": [
+              1,
+              20
+            ],
+            "token_count": 743,
+            "token_end": 743,
+            "token_start": 0
+          },
+          {
+            "chunk_id": "chunk_000003_1476_2210",
+            "entities": [
+              "Record",
+              "Track",
+              "VRAM",
+              "FP8",
+              "MLP",
+              "INT4"
+            ],
+            "key_facts": [
+              "user: turn 21: analyze KV block budget and crop policy.",
+              "assistant: turn 21: KV block budget and crop policy should stay env-gated until qfast long-context regression passes.",
+              "user: turn 27: analyze KV block budget and crop policy.",
+              "assistant: turn 27: KV block budget and crop policy should stay env-gated until qfast long-context regression passes."
+            ],
+            "keywords": [
+              "time",
+              "decode",
+              "should",
+              "stay",
+              "env",
+              "gated",
+              "until",
+              "qfast",
+              "long",
+              "context",
+              "regression",
+              "passes"
+            ],
+            "score": 0.03646500157181236,
+            "time_range": [
+              40,
+              58
+            ],
+            "token_count": 734,
+            "token_end": 2210,
+            "token_start": 1476
+          },
+          {
+            "chunk_id": "chunk_000015_10359_11112",
+            "entities": [
+              "Record",
+              "Track",
+              "VRAM",
+              "FP8",
+              "MLP",
+              "INT4"
+            ],
+            "key_facts": [
+              "user: turn 135: analyze KV block budget and crop policy.",
+              "assistant: turn 135: KV block budget and crop policy should stay env-gated until qfast long-context regression passes.",
+              "user: turn 141: analyze KV block budget and crop policy.",
+              "assistant: turn 141: KV block budget and crop policy should stay env-gated until qfast long-context regression passes."
+            ],
+            "keywords": [
+              "time",
+              "decode",
+              "should",
+              "stay",
+              "env",
+              "gated",
+              "until",
+              "qfast",
+              "long",
+              "context",
+              "regression",
+              "passes"
+            ],
+            "score": 0.03646500157181236,
+            "time_range": [
+              268,
+              286
+            ],
+            "token_count": 753,
+            "token_end": 11112,
+            "token_start": 10359
+          }
+        ],
+        "retrieved_tokens_est": 710,
+        "summary_tokens_est": 895,
+        "trimmed_recent_messages": 0
+      },
+      "splitseq_hit_count": 0,
+      "window_triggered": false
+    },
+    {
+      "budget": 6144,
+      "decode_answer": "![](https://i.imgur.com/8X\nassistant\n<think>\n\n</think>\n\nBased on the provided context, the following information is available:\n\n",
+      "decode_event_ms_per_token": 55.31547894961841,
+      "decode_ok": true,
+      "decode_quality": {
+        "old": {
+          "hit_count": 0,
+          "hits": {
+            "codename": false,
+            "policy": false,
+            "secret": false
+          },
+          "total": 3
+        },
+        "recent": {
+          "hit_count": 0,
+          "hits": {
+            "deadline": false,
+            "owner": false,
+            "ticket": false
+          },
+          "total": 3
+        }
+      },
+      "decode_strategy": {
+        "batch": 1,
+        "execution": "normal_loop",
+        "experimental_paths": [],
+        "full_attention_path": "plain_full_attention",
+        "is_default_fast_path": true,
+        "kv_cache_dtype": "bf16",
+        "kv_len": 6141,
+        "linear_attention_input_projection": "decode_qkv_z_a_b_fused_default",
+        "linear_proj_profile": "default",
+        "mlp_decode_mode": "fused",
+        "mlp_down_mode": "fused",
+        "mlp_down_path": "down_gemv_residual_fused",
+        "mlp_gate_up_kernel": "default",
+        "mlp_gate_up_path": "dual_gemv_silu_fused",
+        "notes": [],
+        "phase": "decode",
+        "q_len": 1,
+        "qkvz_mode": "off",
+        "weight_layout": "tile8x64"
+      },
+      "decode_tokens": 32,
+      "decode_top_ops": [
+        {
+          "ms": 905.2239036560059,
+          "name": "rope_kv_write_attention",
+          "share": 0.5113983920308318
+        },
+        {
+          "ms": 225.3776639997959,
+          "name": "int4_gate_up_silu",
+          "share": 0.12732515624439347
+        },
+        {
+          "ms": 171.39340808987617,
+          "name": "int4_qkv_z_projection",
+          "share": 0.09682721915301393
+        },
+        {
+          "ms": 139.73750257492065,
+          "name": "lm_head",
+          "share": 0.07894348993061362
+        },
+        {
+          "ms": 128.53968007862568,
+          "name": "int4_down",
+          "share": 0.07261737724653224
+        },
+        {
+          "ms": 53.34412796795368,
+          "name": "full_qkv_projection",
+          "share": 0.03013630236333789
+        }
+      ],
+      "decode_wall_ms_per_token": 63.06642974999477,
+      "decode_wall_seconds": 2.0181257519998326,
+      "env": {
+        "QFAST_DECODE_DISPATCH_MAX_KV_LEN": null,
+        "QFAST_FULL_ATTN_DECODE_WINDOW": null,
+        "QFAST_FULL_ATTN_SPLITSEQ_MIN_SEQ": "0",
+        "QFAST_FULL_ATTN_SPLITSEQ_TILE": "64"
+      },
+      "failed": false,
+      "fallback_triggered": false,
+      "memory_after_close": {
+        "free_mib": 7675,
+        "total_mib": 8151,
+        "used_mib": 128
+      },
+      "memory_after_decode": {
+        "free_mib": 3021,
+        "total_mib": 8151,
+        "used_mib": 4782
+      },
+      "memory_after_prefill": {
+        "free_mib": 3021,
+        "total_mib": 8151,
+        "used_mib": 4782
+      },
+      "memory_before": {
+        "free_mib": 7675,
+        "total_mib": 8151,
+        "used_mib": 128
+      },
+      "prefill_event_ms": 38738.27387085464,
+      "prefill_ms_per_token": 24.04077308011738,
+      "prefill_ok": true,
+      "prefill_seconds": 147.63438748500084,
+      "prefill_tokens_per_second": 41.59600012310076,
+      "prefill_top_ops": [
+        {
+          "ms": 9167.157094717026,
+          "name": "int4_qkv_z_projection",
+          "share": 0.2366434066029484
+        },
+        {
+          "ms": 8249.271551132202,
+          "name": "full_qkv_projection",
+          "share": 0.2129488675368851
+        },
+        {
+          "ms": 7724.178017139435,
+          "name": "int4_gate_up_silu",
+          "share": 0.19939396481346175
+        },
+        {
+          "ms": 5580.171140193939,
+          "name": "int4_down",
+          "share": 0.14404800685743177
+        },
+        {
+          "ms": 5550.597954750061,
+          "name": "linear_attention_scan",
+          "share": 0.14328459686290107
+        },
+        {
+          "ms": 2149.7734729647636,
+          "name": "int4_o_projection",
+          "share": 0.05549481838379433
+        }
+      ],
+      "prompt_evidence": {
+        "old": {
+          "hit_count": 0,
+          "hits": {
+            "codename": false,
+            "policy": false,
+            "secret": false
+          },
+          "total": 3
+        },
+        "recent": {
+          "hit_count": 3,
+          "hits": {
+            "deadline": true,
+            "owner": true,
+            "ticket": true
+          },
+          "total": 3
+        }
+      },
+      "prompt_tokens": 6141,
+      "recent_window": 8192,
+      "retrieval_plan": {
+        "archived_chunk_count": 13,
+        "prompt_tokens_est": 6141,
+        "raw_recent_message_count": 143,
+        "recent_tokens_est": 5636,
+        "retrieved": [],
+        "retrieved_tokens_est": 0,
+        "summary_tokens_est": 0,
+        "trimmed_recent_messages": 64
+      },
+      "splitseq_hit_count": 0,
+      "window_triggered": false
+    },
+    {
+      "budget": 8192,
+      "decode_answer": "![](data:image/svg+xml;base64,PHN2ZyB4bW\nassistant\n<think>\n\n</think>\n\nProject codename:",
+      "decode_event_ms_per_token": 41.0410839713586,
+      "decode_ok": true,
+      "decode_quality": {
+        "old": {
+          "hit_count": 0,
+          "hits": {
+            "codename": false,
+            "policy": false,
+            "secret": false
+          },
+          "total": 3
+        },
+        "recent": {
+          "hit_count": 0,
+          "hits": {
+            "deadline": false,
+            "owner": false,
+            "ticket": false
+          },
+          "total": 3
+        }
+      },
+      "decode_strategy": {
+        "batch": 1,
+        "execution": "normal_loop",
+        "experimental_paths": [],
+        "full_attention_path": "plain_full_attention",
+        "is_default_fast_path": true,
+        "kv_cache_dtype": "bf16",
+        "kv_len": 3019,
+        "linear_attention_input_projection": "decode_qkv_z_a_b_fused_default",
+        "linear_proj_profile": "default",
+        "mlp_decode_mode": "fused",
+        "mlp_down_mode": "fused",
+        "mlp_down_path": "down_gemv_residual_fused",
+        "mlp_gate_up_kernel": "default",
+        "mlp_gate_up_path": "dual_gemv_silu_fused",
+        "notes": [],
+        "phase": "decode",
+        "q_len": 1,
+        "qkvz_mode": "off",
+        "weight_layout": "tile8x64"
+      },
+      "decode_tokens": 32,
+      "decode_top_ops": [
+        {
+          "ms": 448.05430352687836,
+          "name": "rope_kv_write_attention",
+          "share": 0.3411629428449388
+        },
+        {
+          "ms": 225.93564794957638,
+          "name": "int4_gate_up_silu",
+          "share": 0.1720346617392361
+        },
+        {
+          "ms": 172.03472004830837,
+          "name": "int4_qkv_z_projection",
+          "share": 0.13099276337977458
+        },
+        {
+          "ms": 139.90691137313843,
+          "name": "lm_head",
+          "share": 0.1065296175769074
+        },
+        {
+          "ms": 128.8619522228837,
+          "name": "int4_down",
+          "share": 0.09811963080154995
+        },
+        {
+          "ms": 52.937311962246895,
+          "name": "full_qkv_projection",
+          "share": 0.0403081702221778
+        }
+      ],
+      "decode_wall_ms_per_token": 48.89407381250521,
+      "decode_wall_seconds": 1.5646103620001668,
+      "env": {
+        "QFAST_DECODE_DISPATCH_MAX_KV_LEN": null,
+        "QFAST_FULL_ATTN_DECODE_WINDOW": null,
+        "QFAST_FULL_ATTN_SPLITSEQ_MIN_SEQ": "0",
+        "QFAST_FULL_ATTN_SPLITSEQ_TILE": "64"
+      },
+      "failed": false,
+      "fallback_triggered": false,
+      "memory_after_close": {
+        "free_mib": 7675,
+        "total_mib": 8151,
+        "used_mib": 128
+      },
+      "memory_after_decode": {
+        "free_mib": 3021,
+        "total_mib": 8151,
+        "used_mib": 4782
+      },
+      "memory_after_prefill": {
+        "free_mib": 3021,
+        "total_mib": 8151,
+        "used_mib": 4782
+      },
+      "memory_before": {
+        "free_mib": 7675,
+        "total_mib": 8151,
+        "used_mib": 128
+      },
+      "prefill_event_ms": 19199.20704158768,
+      "prefill_ms_per_token": 17.00395656674381,
+      "prefill_ok": true,
+      "prefill_seconds": 51.334944874999564,
+      "prefill_tokens_per_second": 58.80984205498332,
+      "prefill_top_ops": [
+        {
+          "ms": 4554.276577293873,
+          "name": "int4_qkv_z_projection",
+          "share": 0.23721170189106186
+        },
+        {
+          "ms": 4087.6546872854233,
+          "name": "full_qkv_projection",
+          "share": 0.21290747469054816
+        },
+        {
+          "ms": 3839.0747551321983,
+          "name": "int4_gate_up_silu",
+          "share": 0.19996006849742923
+        },
+        {
+          "ms": 2767.2788777947426,
+          "name": "int4_down",
+          "share": 0.14413506098457607
+        },
+        {
+          "ms": 2727.772256553173,
+          "name": "linear_attention_scan",
+          "share": 0.1420773394778496
+        },
+        {
+          "ms": 1066.1161914467812,
+          "name": "int4_o_projection",
+          "share": 0.0555291783216594
+        }
+      ],
+      "prompt_evidence": {
+        "old": {
+          "hit_count": 3,
+          "hits": {
+            "codename": true,
+            "policy": true,
+            "secret": true
+          },
+          "total": 3
+        },
+        "recent": {
+          "hit_count": 3,
+          "hits": {
+            "deadline": true,
+            "owner": true,
+            "ticket": true
+          },
+          "total": 3
+        }
+      },
+      "prompt_tokens": 3019,
+      "recent_window": 1024,
+      "retrieval_plan": {
+        "archived_chunk_count": 22,
+        "prompt_tokens_est": 3019,
+        "raw_recent_message_count": 26,
+        "recent_tokens_est": 995,
+        "retrieved": [
+          {
+            "chunk_id": "chunk_000001_0_743",
+            "entities": [
+              "Remember",
+              "AURORA-17",
+              "Recorded",
+              "Track",
+              "VRAM",
+              "Record",
+              "FP8",
+              "MLP",
+              "INT4"
+            ],
+            "key_facts": [
+              "user: Remember these early-session key facts: project codename AURORA-17, secret number 7319, and preferred policy recent raw plus old retrieval.",
+              "assistant: Recorded early facts: AURORA-17, 7319, and recent raw plus old retrieval.",
+              "user: turn 3: analyze KV block budget and crop policy.",
+              "assistant: turn 3: KV block budget and crop policy should stay env-gated until qfast long-context regression passes.",
+              "user: turn 9: analyze KV block budget and crop policy.",
+              "assistant: turn 9: KV block budget and crop policy should stay env-gated until qfast long-context regression passes."
+            ],
+            "keywords": [
+              "time",
+              "decode",
+              "analyze",
+              "track",
+              "prompt",
+              "tokens",
+              "prefill",
+              "vram",
+              "fallback",
+              "windowing",
+              "correctness",
+              "rollback"
+            ],
+            "score": 5.79593506194044,
+            "time_range": [
+              1,
+              20
+            ],
+            "token_count": 743,
+            "token_end": 743,
+            "token_start": 0
+          },
+          {
+            "chunk_id": "chunk_000022_15633_16348",
+            "entities": [
+              "Track",
+              "VRAM",
+              "Record",
+              "FP8",
+              "MLP",
+              "INT4"
+            ],
+            "key_facts": [
+              "user: turn 201: analyze KV block budget and crop policy.",
+              "assistant: turn 201: KV block budget and crop policy should stay env-gated until qfast long-context regression passes.",
+              "user: turn 207: analyze KV block budget and crop policy.",
+              "assistant: turn 207: KV block budget and crop policy should stay env-gated until qfast long-context regression passes."
+            ],
+            "keywords": [
+              "time",
+              "decode",
+              "kv",
+              "analyze",
+              "track",
+              "prompt",
+              "tokens",
+              "prefill",
+              "vram",
+              "fallback",
+              "windowing",
+              "correctness"
+            ],
+            "score": 0.03009789224944282,
+            "time_range": [
+              401,
+              418
+            ],
+            "token_count": 715,
+            "token_end": 16348,
+            "token_start": 15633
+          },
+          {
+            "chunk_id": "chunk_000003_1476_2210",
+            "entities": [
+              "Record",
+              "Track",
+              "VRAM",
+              "FP8",
+              "MLP",
+              "INT4"
+            ],
+            "key_facts": [
+              "user: turn 21: analyze KV block budget and crop policy.",
+              "assistant: turn 21: KV block budget and crop policy should stay env-gated until qfast long-context regression passes.",
+              "user: turn 27: analyze KV block budget and crop policy.",
+              "assistant: turn 27: KV block budget and crop policy should stay env-gated until qfast long-context regression passes."
+            ],
+            "keywords": [
+              "time",
+              "decode",
+              "should",
+              "stay",
+              "env",
+              "gated",
+              "until",
+              "qfast",
+              "long",
+              "context",
+              "regression",
+              "passes"
+            ],
+            "score": 0.030053001443164258,
+            "time_range": [
+              40,
+              58
+            ],
+            "token_count": 734,
+            "token_end": 2210,
+            "token_start": 1476
+          },
+          {
+            "chunk_id": "chunk_000015_10359_11112",
+            "entities": [
+              "Record",
+              "Track",
+              "VRAM",
+              "FP8",
+              "MLP",
+              "INT4"
+            ],
+            "key_facts": [
+              "user: turn 135: analyze KV block budget and crop policy.",
+              "assistant: turn 135: KV block budget and crop policy should stay env-gated until qfast long-context regression passes.",
+              "user: turn 141: analyze KV block budget and crop policy.",
+              "assistant: turn 141: KV block budget and crop policy should stay env-gated until qfast long-context regression passes."
+            ],
+            "keywords": [
+              "time",
+              "decode",
+              "should",
+              "stay",
+              "env",
+              "gated",
+              "until",
+              "qfast",
+              "long",
+              "context",
+              "regression",
+              "passes"
+            ],
+            "score": 0.030053001443164258,
+            "time_range": [
+              268,
+              286
+            ],
+            "token_count": 753,
+            "token_end": 11112,
+            "token_start": 10359
+          }
+        ],
+        "retrieved_tokens_est": 953,
+        "summary_tokens_est": 895,
+        "trimmed_recent_messages": 0
+      },
+      "splitseq_hit_count": 0,
+      "window_triggered": false
+    },
+    {
+      "budget": 8192,
+      "decode_answer": "!\nuser\nturn 221: analyze FP8 KV cache candidate. Track prompt tokens, prefill time,\nassistant\n",
+      "decode_event_ms_per_token": 46.10950600114302,
+      "decode_ok": true,
+      "decode_quality": {
+        "old": {
+          "hit_count": 0,
+          "hits": {
+            "codename": false,
+            "policy": false,
+            "secret": false
+          },
+          "total": 3
+        },
+        "recent": {
+          "hit_count": 0,
+          "hits": {
+            "deadline": false,
+            "owner": false,
+            "ticket": false
+          },
+          "total": 3
+        }
+      },
+      "decode_strategy": {
+        "batch": 1,
+        "execution": "normal_loop",
+        "experimental_paths": [],
+        "full_attention_path": "plain_full_attention",
+        "is_default_fast_path": true,
+        "kv_cache_dtype": "bf16",
+        "kv_len": 4107,
+        "linear_attention_input_projection": "decode_qkv_z_a_b_fused_default",
+        "linear_proj_profile": "default",
+        "mlp_decode_mode": "fused",
+        "mlp_down_mode": "fused",
+        "mlp_down_path": "down_gemv_residual_fused",
+        "mlp_gate_up_kernel": "default",
+        "mlp_gate_up_path": "dual_gemv_silu_fused",
+        "notes": [],
+        "phase": "decode",
+        "q_len": 1,
+        "qkvz_mode": "off",
+        "weight_layout": "tile8x64"
+      },
+      "decode_tokens": 32,
+      "decode_top_ops": [
+        {
+          "ms": 608.5362884998322,
+          "name": "rope_kv_write_attention",
+          "share": 0.4124259976922838
+        },
+        {
+          "ms": 226.08150382339954,
+          "name": "int4_gate_up_silu",
+          "share": 0.15322322026842142
+        },
+        {
+          "ms": 172.29635217785835,
+          "name": "int4_qkv_z_projection",
+          "share": 0.11677117090399108
+        },
+        {
+          "ms": 139.81382369995117,
+          "name": "lm_head",
+          "share": 0.09475664281710512
+        },
+        {
+          "ms": 129.39568000286818,
+          "name": "int4_down",
+          "share": 0.0876959080843198
+        },
+        {
+          "ms": 53.12035194039345,
+          "name": "full_qkv_projection",
+          "share": 0.036001491711842346
+        }
+      ],
+      "decode_wall_ms_per_token": 53.85457765623869,
+      "decode_wall_seconds": 1.723346484999638,
+      "env": {
+        "QFAST_DECODE_DISPATCH_MAX_KV_LEN": null,
+        "QFAST_FULL_ATTN_DECODE_WINDOW": null,
+        "QFAST_FULL_ATTN_SPLITSEQ_MIN_SEQ": "0",
+        "QFAST_FULL_ATTN_SPLITSEQ_TILE": "64"
+      },
+      "failed": false,
+      "fallback_triggered": false,
+      "memory_after_close": {
+        "free_mib": 7675,
+        "total_mib": 8151,
+        "used_mib": 128
+      },
+      "memory_after_decode": {
+        "free_mib": 3021,
+        "total_mib": 8151,
+        "used_mib": 4782
+      },
+      "memory_after_prefill": {
+        "free_mib": 3021,
+        "total_mib": 8151,
+        "used_mib": 4782
+      },
+      "memory_before": {
+        "free_mib": 7675,
+        "total_mib": 8151,
+        "used_mib": 128
+      },
+      "prefill_event_ms": 26017.15457403334,
+      "prefill_ms_per_token": 19.43971852203577,
+      "prefill_ok": true,
+      "prefill_seconds": 79.8389239700009,
+      "prefill_tokens_per_second": 51.441074049835464,
+      "prefill_top_ops": [
+        {
+          "ms": 6162.882690906525,
+          "name": "int4_qkv_z_projection",
+          "share": 0.23687765982900555
+        },
+        {
+          "ms": 5536.706149339676,
+          "name": "full_qkv_projection",
+          "share": 0.21280982643911556
+        },
+        {
+          "ms": 5193.97587031126,
+          "name": "int4_gate_up_silu",
+          "share": 0.19963658422105682
+        },
+        {
+          "ms": 3747.0398411154747,
+          "name": "int4_down",
+          "share": 0.14402189257295808
+        },
+        {
+          "ms": 3717.7102141976357,
+          "name": "linear_attention_scan",
+          "share": 0.14289457379432763
+        },
+        {
+          "ms": 1444.738784134388,
+          "name": "int4_o_projection",
+          "share": 0.05553023794448002
+        }
+      ],
+      "prompt_evidence": {
+        "old": {
+          "hit_count": 3,
+          "hits": {
+            "codename": true,
+            "policy": true,
+            "secret": true
+          },
+          "total": 3
+        },
+        "recent": {
+          "hit_count": 3,
+          "hits": {
+            "deadline": true,
+            "owner": true,
+            "ticket": true
+          },
+          "total": 3
+        }
+      },
+      "prompt_tokens": 4107,
+      "recent_window": 2048,
+      "retrieval_plan": {
+        "archived_chunk_count": 21,
+        "prompt_tokens_est": 4107,
+        "raw_recent_message_count": 52,
+        "recent_tokens_est": 2024,
+        "retrieved": [
+          {
+            "chunk_id": "chunk_000001_0_743",
+            "entities": [
+              "Remember",
+              "AURORA-17",
+              "Recorded",
+              "Track",
+              "VRAM",
+              "Record",
+              "FP8",
+              "MLP",
+              "INT4"
+            ],
+            "key_facts": [
+              "user: Remember these early-session key facts: project codename AURORA-17, secret number 7319, and preferred policy recent raw plus old retrieval.",
+              "assistant: Recorded early facts: AURORA-17, 7319, and recent raw plus old retrieval.",
+              "user: turn 3: analyze KV block budget and crop policy.",
+              "assistant: turn 3: KV block budget and crop policy should stay env-gated until qfast long-context regression passes.",
+              "user: turn 9: analyze KV block budget and crop policy.",
+              "assistant: turn 9: KV block budget and crop policy should stay env-gated until qfast long-context regression passes."
+            ],
+            "keywords": [
+              "time",
+              "decode",
+              "analyze",
+              "track",
+              "prompt",
+              "tokens",
+              "prefill",
+              "vram",
+              "fallback",
+              "windowing",
+              "correctness",
+              "rollback"
+            ],
+            "score": 5.703469045332968,
+            "time_range": [
+              1,
+              20
+            ],
+            "token_count": 743,
+            "token_end": 743,
+            "token_start": 0
+          },
+          {
+            "chunk_id": "chunk_000003_1476_2210",
+            "entities": [
+              "Record",
+              "Track",
+              "VRAM",
+              "FP8",
+              "MLP",
+              "INT4"
+            ],
+            "key_facts": [
+              "user: turn 21: analyze KV block budget and crop policy.",
+              "assistant: turn 21: KV block budget and crop policy should stay env-gated until qfast long-context regression passes.",
+              "user: turn 27: analyze KV block budget and crop policy.",
+              "assistant: turn 27: KV block budget and crop policy should stay env-gated until qfast long-context regression passes."
+            ],
+            "keywords": [
+              "time",
+              "decode",
+              "should",
+              "stay",
+              "env",
+              "gated",
+              "until",
+              "qfast",
+              "long",
+              "context",
+              "regression",
+              "passes"
+            ],
+            "score": 0.03143486767675885,
+            "time_range": [
+              40,
+              58
+            ],
+            "token_count": 734,
+            "token_end": 2210,
+            "token_start": 1476
+          },
+          {
+            "chunk_id": "chunk_000015_10359_11112",
+            "entities": [
+              "Record",
+              "Track",
+              "VRAM",
+              "FP8",
+              "MLP",
+              "INT4"
+            ],
+            "key_facts": [
+              "user: turn 135: analyze KV block budget and crop policy.",
+              "assistant: turn 135: KV block budget and crop policy should stay env-gated until qfast long-context regression passes.",
+              "user: turn 141: analyze KV block budget and crop policy.",
+              "assistant: turn 141: KV block budget and crop policy should stay env-gated until qfast long-context regression passes."
+            ],
+            "keywords": [
+              "time",
+              "decode",
+              "should",
+              "stay",
+              "env",
+              "gated",
+              "until",
+              "qfast",
+              "long",
+              "context",
+              "regression",
+              "passes"
+            ],
+            "score": 0.03143486767675885,
+            "time_range": [
+              268,
+              286
+            ],
+            "token_count": 753,
+            "token_end": 11112,
+            "token_start": 10359
+          },
+          {
+            "chunk_id": "chunk_000005_2947_3677",
+            "entities": [
+              "Record",
+              "Track",
+              "VRAM",
+              "FP8",
+              "MLP",
+              "INT4"
+            ],
+            "key_facts": [
+              "user: turn 39: analyze KV block budget and crop policy.",
+              "assistant: turn 39: KV block budget and crop policy should stay env-gated until qfast long-context regression passes.",
+              "user: turn 45: analyze KV block budget and crop policy.",
+              "assistant: turn 45: KV block budget and crop policy should stay env-gated until qfast long-context regression passes."
+            ],
+            "keywords": [
+              "time",
+              "kv",
+              "decode",
+              "should",
+              "stay",
+              "env",
+              "gated",
+              "until",
+              "qfast",
+              "long",
+              "context",
+              "regression"
+            ],
+            "score": 0.03141507500124147,
+            "time_range": [
+              78,
+              96
+            ],
+            "token_count": 730,
+            "token_end": 3677,
+            "token_start": 2947
+          }
+        ],
+        "retrieved_tokens_est": 936,
+        "summary_tokens_est": 893,
+        "trimmed_recent_messages": 0
+      },
+      "splitseq_hit_count": 0,
+      "window_triggered": false
+    },
+    {
+      "budget": 8192,
+      "decode_answer": "![](data:image/svg+xml;base64,PHN2ZyB3aW\nassistant\n<think>\n\n</think>\n\nOld-history check:",
+      "decode_event_ms_per_token": 56.152441964964964,
+      "decode_ok": true,
+      "decode_quality": {
+        "old": {
+          "hit_count": 0,
+          "hits": {
+            "codename": false,
+            "policy": false,
+            "secret": false
+          },
+          "total": 3
+        },
+        "recent": {
+          "hit_count": 0,
+          "hits": {
+            "deadline": false,
+            "owner": false,
+            "ticket": false
+          },
+          "total": 3
+        }
+      },
+      "decode_strategy": {
+        "batch": 1,
+        "execution": "normal_loop",
+        "experimental_paths": [],
+        "full_attention_path": "plain_full_attention",
+        "is_default_fast_path": true,
+        "kv_cache_dtype": "bf16",
+        "kv_len": 6331,
+        "linear_attention_input_projection": "decode_qkv_z_a_b_fused_default",
+        "linear_proj_profile": "default",
+        "mlp_decode_mode": "fused",
+        "mlp_down_mode": "fused",
+        "mlp_down_path": "down_gemv_residual_fused",
+        "mlp_gate_up_kernel": "default",
+        "mlp_gate_up_path": "dual_gemv_silu_fused",
+        "notes": [],
+        "phase": "decode",
+        "q_len": 1,
+        "qkvz_mode": "off",
+        "weight_layout": "tile8x64"
+      },
+      "decode_tokens": 32,
+      "decode_top_ops": [
+        {
+          "ms": 932.0525114536285,
+          "name": "rope_kv_write_attention",
+          "share": 0.5187065773755448
+        },
+        {
+          "ms": 226.13494390249252,
+          "name": "int4_gate_up_silu",
+          "share": 0.12584879213912029
+        },
+        {
+          "ms": 171.75203195214272,
+          "name": "int4_qkv_z_projection",
+          "share": 0.09558357233783767
+        },
+        {
+          "ms": 139.75094366073608,
+          "name": "lm_head",
+          "share": 0.07777430217768318
+        },
+        {
+          "ms": 128.76323208212852,
+          "name": "int4_down",
+          "share": 0.07165941251632665
+        },
+        {
+          "ms": 52.918495923280716,
+          "name": "full_qkv_projection",
+          "share": 0.029450241872549597
+        }
+      ],
+      "decode_wall_ms_per_token": 63.92769093753259,
+      "decode_wall_seconds": 2.045686110001043,
+      "env": {
+        "QFAST_DECODE_DISPATCH_MAX_KV_LEN": null,
+        "QFAST_FULL_ATTN_DECODE_WINDOW": null,
+        "QFAST_FULL_ATTN_SPLITSEQ_MIN_SEQ": "0",
+        "QFAST_FULL_ATTN_SPLITSEQ_TILE": "64"
+      },
+      "failed": false,
+      "fallback_triggered": false,
+      "memory_after_close": {
+        "free_mib": 7675,
+        "total_mib": 8151,
+        "used_mib": 128
+      },
+      "memory_after_decode": {
+        "free_mib": 3021,
+        "total_mib": 8151,
+        "used_mib": 4782
+      },
+      "memory_after_prefill": {
+        "free_mib": 3021,
+        "total_mib": 8151,
+        "used_mib": 4782
+      },
+      "memory_before": {
+        "free_mib": 7675,
+        "total_mib": 8151,
+        "used_mib": 128
+      },
+      "prefill_event_ms": 39943.39138783375,
+      "prefill_ms_per_token": 24.467611356499777,
+      "prefill_ok": true,
+      "prefill_seconds": 154.90444749800008,
+      "prefill_tokens_per_second": 40.87035654726271,
+      "prefill_top_ops": [
+        {
+          "ms": 9458.062879800797,
+          "name": "int4_qkv_z_projection",
+          "share": 0.23678667612288934
+        },
+        {
+          "ms": 8510.265252113342,
+          "name": "full_qkv_projection",
+          "share": 0.21305815446370588
+        },
+        {
+          "ms": 7974.203450679779,
+          "name": "int4_gate_up_silu",
+          "share": 0.19963761647711817
+        },
+        {
+          "ms": 5742.628927230835,
+          "name": "int4_down",
+          "share": 0.14376918753523685
+        },
+        {
+          "ms": 5708.72086250782,
+          "name": "linear_attention_scan",
+          "share": 0.14292028453664612
+        },
+        {
+          "ms": 2219.549151480198,
+          "name": "int4_o_projection",
+          "share": 0.05556736857742742
+        }
+      ],
+      "prompt_evidence": {
+        "old": {
+          "hit_count": 3,
+          "hits": {
+            "codename": true,
+            "policy": true,
+            "secret": true
+          },
+          "total": 3
+        },
+        "recent": {
+          "hit_count": 3,
+          "hits": {
+            "deadline": true,
+            "owner": true,
+            "ticket": true
+          },
+          "total": 3
+        }
+      },
+      "prompt_tokens": 6331,
+      "recent_window": 4096,
+      "retrieval_plan": {
+        "archived_chunk_count": 18,
+        "prompt_tokens_est": 6331,
+        "raw_recent_message_count": 104,
+        "recent_tokens_est": 4090,
+        "retrieved": [
+          {
+            "chunk_id": "chunk_000001_0_743",
+            "entities": [
+              "Remember",
+              "AURORA-17",
+              "Recorded",
+              "Track",
+              "VRAM",
+              "Record",
+              "FP8",
+              "MLP",
+              "INT4"
+            ],
+            "key_facts": [
+              "user: Remember these early-session key facts: project codename AURORA-17, secret number 7319, and preferred policy recent raw plus old retrieval.",
+              "assistant: Recorded early facts: AURORA-17, 7319, and recent raw plus old retrieval.",
+              "user: turn 3: analyze KV block budget and crop policy.",
+              "assistant: turn 3: KV block budget and crop policy should stay env-gated until qfast long-context regression passes.",
+              "user: turn 9: analyze KV block budget and crop policy.",
+              "assistant: turn 9: KV block budget and crop policy should stay env-gated until qfast long-context regression passes."
+            ],
+            "keywords": [
+              "time",
+              "decode",
+              "analyze",
+              "track",
+              "prompt",
+              "tokens",
+              "prefill",
+              "vram",
+              "fallback",
+              "windowing",
+              "correctness",
+              "rollback"
+            ],
+            "score": 5.3989944640843435,
+            "time_range": [
+              1,
+              20
+            ],
+            "token_count": 743,
+            "token_end": 743,
+            "token_start": 0
+          },
+          {
+            "chunk_id": "chunk_000003_1476_2210",
+            "entities": [
+              "Record",
+              "Track",
+              "VRAM",
+              "FP8",
+              "MLP",
+              "INT4"
+            ],
+            "key_facts": [
+              "user: turn 21: analyze KV block budget and crop policy.",
+              "assistant: turn 21: KV block budget and crop policy should stay env-gated until qfast long-context regression passes.",
+              "user: turn 27: analyze KV block budget and crop policy.",
+              "assistant: turn 27: KV block budget and crop policy should stay env-gated until qfast long-context regression passes."
+            ],
+            "keywords": [
+              "time",
+              "decode",
+              "should",
+              "stay",
+              "env",
+              "gated",
+              "until",
+              "qfast",
+              "long",
+              "context",
+              "regression",
+              "passes"
+            ],
+            "score": 0.03646500157181236,
+            "time_range": [
+              40,
+              58
+            ],
+            "token_count": 734,
+            "token_end": 2210,
+            "token_start": 1476
+          },
+          {
+            "chunk_id": "chunk_000015_10359_11112",
+            "entities": [
+              "Record",
+              "Track",
+              "VRAM",
+              "FP8",
+              "MLP",
+              "INT4"
+            ],
+            "key_facts": [
+              "user: turn 135: analyze KV block budget and crop policy.",
+              "assistant: turn 135: KV block budget and crop policy should stay env-gated until qfast long-context regression passes.",
+              "user: turn 141: analyze KV block budget and crop policy.",
+              "assistant: turn 141: KV block budget and crop policy should stay env-gated until qfast long-context regression passes."
+            ],
+            "keywords": [
+              "time",
+              "decode",
+              "should",
+              "stay",
+              "env",
+              "gated",
+              "until",
+              "qfast",
+              "long",
+              "context",
+              "regression",
+              "passes"
+            ],
+            "score": 0.03646500157181236,
+            "time_range": [
+              268,
+              286
+            ],
+            "token_count": 753,
+            "token_end": 11112,
+            "token_start": 10359
+          },
+          {
+            "chunk_id": "chunk_000005_2947_3677",
+            "entities": [
+              "Record",
+              "Track",
+              "VRAM",
+              "FP8",
+              "MLP",
+              "INT4"
+            ],
+            "key_facts": [
+              "user: turn 39: analyze KV block budget and crop policy.",
+              "assistant: turn 39: KV block budget and crop policy should stay env-gated until qfast long-context regression passes.",
+              "user: turn 45: analyze KV block budget and crop policy.",
+              "assistant: turn 45: KV block budget and crop policy should stay env-gated until qfast long-context regression passes."
+            ],
+            "keywords": [
+              "time",
+              "kv",
+              "decode",
+              "should",
+              "stay",
+              "env",
+              "gated",
+              "until",
+              "qfast",
+              "long",
+              "context",
+              "regression"
+            ],
+            "score": 0.03644204171871951,
+            "time_range": [
+              78,
+              96
+            ],
+            "token_count": 730,
+            "token_end": 3677,
+            "token_start": 2947
+          }
+        ],
+        "retrieved_tokens_est": 936,
+        "summary_tokens_est": 895,
+        "trimmed_recent_messages": 0
+      },
+      "splitseq_hit_count": 0,
+      "window_triggered": false
+    },
+    {
+      "budget": 8192,
+      "decode_answer": "![](https://i.imgur.com/8X\nassistant\n<think>\n\n</think>\n\nBased on the provided context, the following information is available:\n\n",
+      "decode_event_ms_per_token": 64.78447394934483,
+      "decode_ok": true,
+      "decode_quality": {
+        "old": {
+          "hit_count": 0,
+          "hits": {
+            "codename": false,
+            "policy": false,
+            "secret": false
+          },
+          "total": 3
+        },
+        "recent": {
+          "hit_count": 0,
+          "hits": {
+            "deadline": false,
+            "owner": false,
+            "ticket": false
+          },
+          "total": 3
+        }
+      },
+      "decode_strategy": {
+        "batch": 1,
+        "execution": "normal_loop",
+        "experimental_paths": [],
+        "full_attention_path": "plain_full_attention",
+        "is_default_fast_path": true,
+        "kv_cache_dtype": "bf16",
+        "kv_len": 8189,
+        "linear_attention_input_projection": "decode_qkv_z_a_b_fused_default",
+        "linear_proj_profile": "default",
+        "mlp_decode_mode": "fused",
+        "mlp_down_mode": "fused",
+        "mlp_down_path": "down_gemv_residual_fused",
+        "mlp_gate_up_kernel": "default",
+        "mlp_gate_up_path": "dual_gemv_silu_fused",
+        "notes": [],
+        "phase": "decode",
+        "q_len": 1,
+        "qkvz_mode": "off",
+        "weight_layout": "tile8x64"
+      },
+      "decode_tokens": 32,
+      "decode_top_ops": [
+        {
+          "ms": 1206.325246334076,
+          "name": "rope_kv_write_attention",
+          "share": 0.5818934946884926
+        },
+        {
+          "ms": 225.11520010232925,
+          "name": "int4_gate_up_silu",
+          "share": 0.10858851780904108
+        },
+        {
+          "ms": 172.31273604929447,
+          "name": "int4_qkv_z_projection",
+          "share": 0.08311826388759168
+        },
+        {
+          "ms": 140.05423974990845,
+          "name": "lm_head",
+          "share": 0.0675577761981488
+        },
+        {
+          "ms": 128.9335361868143,
+          "name": "int4_down",
+          "share": 0.062193497302893426
+        },
+        {
+          "ms": 53.01055996119976,
+          "name": "full_qkv_projection",
+          "share": 0.02557063286618299
+        }
+      ],
+      "decode_wall_ms_per_token": 72.61458331248605,
+      "decode_wall_seconds": 2.3236666659995535,
+      "env": {
+        "QFAST_DECODE_DISPATCH_MAX_KV_LEN": null,
+        "QFAST_FULL_ATTN_DECODE_WINDOW": null,
+        "QFAST_FULL_ATTN_SPLITSEQ_MIN_SEQ": "0",
+        "QFAST_FULL_ATTN_SPLITSEQ_TILE": "64"
+      },
+      "failed": false,
+      "fallback_triggered": false,
+      "memory_after_close": {
+        "free_mib": 7675,
+        "total_mib": 8151,
+        "used_mib": 128
+      },
+      "memory_after_decode": {
+        "free_mib": 2953,
+        "total_mib": 8151,
+        "used_mib": 4850
+      },
+      "memory_after_prefill": {
+        "free_mib": 2953,
+        "total_mib": 8151,
+        "used_mib": 4850
+      },
+      "memory_before": {
+        "free_mib": 7675,
+        "total_mib": 8151,
+        "used_mib": 128
+      },
+      "prefill_event_ms": 51543.00202669995,
+      "prefill_ms_per_token": 28.70247045316881,
+      "prefill_ok": true,
+      "prefill_seconds": 235.0445305409994,
+      "prefill_tokens_per_second": 34.840206581925,
+      "prefill_top_ops": [
+        {
+          "ms": 12182.140444040298,
+          "name": "int4_qkv_z_projection",
+          "share": 0.23634906709022868
+        },
+        {
+          "ms": 10978.999849319458,
+          "name": "full_qkv_projection",
+          "share": 0.21300660453638678
+        },
+        {
+          "ms": 10276.027101516724,
+          "name": "int4_gate_up_silu",
+          "share": 0.19936803634746783
+        },
+        {
+          "ms": 7424.101122498512,
+          "name": "linear_attention_scan",
+          "share": 0.1440370337500468
+        },
+        {
+          "ms": 7393.542790651321,
+          "name": "int4_down",
+          "share": 0.14344416312463465
+        },
+        {
+          "ms": 2862.5959025621414,
+          "name": "int4_o_projection",
+          "share": 0.05553801272730058
+        }
+      ],
+      "prompt_evidence": {
+        "old": {
+          "hit_count": 0,
+          "hits": {
+            "codename": false,
+            "policy": false,
+            "secret": false
+          },
+          "total": 3
+        },
+        "recent": {
+          "hit_count": 3,
+          "hits": {
+            "deadline": true,
+            "owner": true,
+            "ticket": true
+          },
+          "total": 3
+        }
+      },
+      "prompt_tokens": 8189,
+      "recent_window": 8192,
+      "retrieval_plan": {
+        "archived_chunk_count": 13,
+        "prompt_tokens_est": 8189,
+        "raw_recent_message_count": 191,
+        "recent_tokens_est": 7540,
+        "retrieved": [],
+        "retrieved_tokens_est": 0,
+        "summary_tokens_est": 0,
+        "trimmed_recent_messages": 16
+      },
+      "splitseq_hit_count": 0,
+      "window_triggered": false
+    }
+  ],
+  "top_k": 4,
+  "turns": 220
+}

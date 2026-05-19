@@ -1,0 +1,78 @@
+{
+  "head_dim": 256,
+  "heads": 16,
+  "interpretation": {
+    "baseline": "existing qfast_full_attention_store_cache_gated_kernel",
+    "warp1": "one-warp-per-head standalone profile kernel; not wired into full-layer/generate path"
+  },
+  "kv_heads": 4,
+  "mode": "qfast-gated-scan-variants-profile",
+  "rows": [
+    {
+      "baseline_ms_per_call": 0.2649440000823233,
+      "baseline_seconds": 0.0079483200024697,
+      "max_abs_err": 6.845220923423767e-08,
+      "mean_abs_err": 1.5802537944864525e-08,
+      "repeat": 30,
+      "seq_len": 768,
+      "warp1_ms_per_call": 0.44299483342911117,
+      "warp1_seconds": 0.013289845002873335,
+      "warp1_speedup": 0.5980746954348399
+    },
+    {
+      "baseline_ms_per_call": 0.33825763312052004,
+      "baseline_seconds": 0.010147728993615601,
+      "max_abs_err": 5.21540641784668e-08,
+      "mean_abs_err": 1.1670885591286151e-08,
+      "repeat": 30,
+      "seq_len": 1024,
+      "warp1_ms_per_call": 0.6279241000205124,
+      "warp1_seconds": 0.01883772300061537,
+      "warp1_speedup": 0.538691910550129
+    },
+    {
+      "baseline_ms_per_call": 0.9099085667306402,
+      "baseline_seconds": 0.027297257001919206,
+      "max_abs_err": 8.568167686462402e-08,
+      "mean_abs_err": 9.287420610348818e-09,
+      "repeat": 30,
+      "seq_len": 1536,
+      "warp1_ms_per_call": 1.7972207666995625,
+      "warp1_seconds": 0.053916623000986874,
+      "warp1_speedup": 0.5062864749785899
+    },
+    {
+      "baseline_ms_per_call": 1.3170474332582671,
+      "baseline_seconds": 0.039511422997748014,
+      "max_abs_err": 1.7881393432617188e-07,
+      "mean_abs_err": 2.773595220162406e-08,
+      "repeat": 30,
+      "seq_len": 2048,
+      "warp1_ms_per_call": 2.5602144664541506,
+      "warp1_seconds": 0.07680643399362452,
+      "warp1_speedup": 0.5144285568710004
+    },
+    {
+      "baseline_ms_per_call": 4.0492354666639585,
+      "baseline_seconds": 0.12147706399991876,
+      "max_abs_err": 2.5331974029541016e-07,
+      "mean_abs_err": 2.167112356232792e-08,
+      "repeat": 30,
+      "seq_len": 3072,
+      "warp1_ms_per_call": 3.5778679334422727,
+      "warp1_seconds": 0.10733603800326819,
+      "warp1_speedup": 1.1317453695861217
+    },
+    {
+      "baseline_ms_per_call": 4.928156600120322,
+      "baseline_seconds": 0.14784469800360966,
+      "max_abs_err": 1.7881393432617188e-07,
+      "mean_abs_err": 9.491024854924035e-09,
+      "repeat": 30,
+      "seq_len": 4096,
+      "warp1_ms_per_call": 4.766894399896652,
+      "warp1_seconds": 0.14300683199689956,
+      "warp1_speedup": 1.0338296145656523
+    }
+  ]
+}

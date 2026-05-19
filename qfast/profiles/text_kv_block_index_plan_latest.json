@@ -1,0 +1,6136 @@
+{
+  "archived_chunk_count": 20,
+  "chunk_token_target": 512,
+  "kv_block_table": {
+    "block_tokens": 512,
+    "entries": [
+      {
+        "block_id": 0,
+        "layer": 3,
+        "linear": true,
+        "logical_end": 512,
+        "logical_start": 0,
+        "logical_tokens": 512,
+        "physical_end": 512,
+        "physical_start": 0,
+        "physical_tokens": 512,
+        "status": "spilled",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 1,
+        "layer": 3,
+        "linear": true,
+        "logical_end": 1024,
+        "logical_start": 512,
+        "logical_tokens": 512,
+        "physical_end": 1024,
+        "physical_start": 512,
+        "physical_tokens": 512,
+        "status": "spilled",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 2,
+        "layer": 3,
+        "linear": true,
+        "logical_end": 1536,
+        "logical_start": 1024,
+        "logical_tokens": 512,
+        "physical_end": 1536,
+        "physical_start": 1024,
+        "physical_tokens": 512,
+        "status": "spilled",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 3,
+        "layer": 3,
+        "linear": true,
+        "logical_end": 2048,
+        "logical_start": 1536,
+        "logical_tokens": 512,
+        "physical_end": 2048,
+        "physical_start": 1536,
+        "physical_tokens": 512,
+        "status": "quantized_candidate",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 4,
+        "layer": 3,
+        "linear": true,
+        "logical_end": 2560,
+        "logical_start": 2048,
+        "logical_tokens": 512,
+        "physical_end": 2560,
+        "physical_start": 2048,
+        "physical_tokens": 512,
+        "status": "quantized_candidate",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 5,
+        "layer": 3,
+        "linear": true,
+        "logical_end": 3072,
+        "logical_start": 2560,
+        "logical_tokens": 512,
+        "physical_end": 3072,
+        "physical_start": 2560,
+        "physical_tokens": 512,
+        "status": "quantized_candidate",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 6,
+        "layer": 3,
+        "linear": true,
+        "logical_end": 3584,
+        "logical_start": 3072,
+        "logical_tokens": 512,
+        "physical_end": 3584,
+        "physical_start": 3072,
+        "physical_tokens": 512,
+        "status": "quantized_candidate",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 7,
+        "layer": 3,
+        "linear": true,
+        "logical_end": 4096,
+        "logical_start": 3584,
+        "logical_tokens": 512,
+        "physical_end": 4096,
+        "physical_start": 3584,
+        "physical_tokens": 512,
+        "status": "spilled",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 8,
+        "layer": 3,
+        "linear": true,
+        "logical_end": 4608,
+        "logical_start": 4096,
+        "logical_tokens": 512,
+        "physical_end": 4608,
+        "physical_start": 4096,
+        "physical_tokens": 512,
+        "status": "spilled",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 9,
+        "layer": 3,
+        "linear": true,
+        "logical_end": 5120,
+        "logical_start": 4608,
+        "logical_tokens": 512,
+        "physical_end": 5120,
+        "physical_start": 4608,
+        "physical_tokens": 512,
+        "status": "spilled",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 10,
+        "layer": 3,
+        "linear": true,
+        "logical_end": 5632,
+        "logical_start": 5120,
+        "logical_tokens": 512,
+        "physical_end": 5632,
+        "physical_start": 5120,
+        "physical_tokens": 512,
+        "status": "spilled",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 11,
+        "layer": 3,
+        "linear": true,
+        "logical_end": 6144,
+        "logical_start": 5632,
+        "logical_tokens": 512,
+        "physical_end": 6144,
+        "physical_start": 5632,
+        "physical_tokens": 512,
+        "status": "quantized_candidate",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 12,
+        "layer": 3,
+        "linear": true,
+        "logical_end": 6656,
+        "logical_start": 6144,
+        "logical_tokens": 512,
+        "physical_end": 6656,
+        "physical_start": 6144,
+        "physical_tokens": 512,
+        "status": "quantized_candidate",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 13,
+        "layer": 3,
+        "linear": true,
+        "logical_end": 7168,
+        "logical_start": 6656,
+        "logical_tokens": 512,
+        "physical_end": 7168,
+        "physical_start": 6656,
+        "physical_tokens": 512,
+        "status": "spilled",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 14,
+        "layer": 3,
+        "linear": true,
+        "logical_end": 7680,
+        "logical_start": 7168,
+        "logical_tokens": 512,
+        "physical_end": 7680,
+        "physical_start": 7168,
+        "physical_tokens": 512,
+        "status": "spilled",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 15,
+        "layer": 3,
+        "linear": true,
+        "logical_end": 8192,
+        "logical_start": 7680,
+        "logical_tokens": 512,
+        "physical_end": 8192,
+        "physical_start": 7680,
+        "physical_tokens": 512,
+        "status": "spilled",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 16,
+        "layer": 3,
+        "linear": true,
+        "logical_end": 8704,
+        "logical_start": 8192,
+        "logical_tokens": 512,
+        "physical_end": 8704,
+        "physical_start": 8192,
+        "physical_tokens": 512,
+        "status": "quantized_candidate",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 17,
+        "layer": 3,
+        "linear": true,
+        "logical_end": 9216,
+        "logical_start": 8704,
+        "logical_tokens": 512,
+        "physical_end": 9216,
+        "physical_start": 8704,
+        "physical_tokens": 512,
+        "status": "quantized_candidate",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 18,
+        "layer": 3,
+        "linear": true,
+        "logical_end": 9728,
+        "logical_start": 9216,
+        "logical_tokens": 512,
+        "physical_end": 9728,
+        "physical_start": 9216,
+        "physical_tokens": 512,
+        "status": "spilled",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 19,
+        "layer": 3,
+        "linear": true,
+        "logical_end": 10240,
+        "logical_start": 9728,
+        "logical_tokens": 512,
+        "physical_end": 10240,
+        "physical_start": 9728,
+        "physical_tokens": 512,
+        "status": "recent_raw",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 20,
+        "layer": 3,
+        "linear": true,
+        "logical_end": 10752,
+        "logical_start": 10240,
+        "logical_tokens": 512,
+        "physical_end": 10752,
+        "physical_start": 10240,
+        "physical_tokens": 512,
+        "status": "recent_raw",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 21,
+        "layer": 3,
+        "linear": true,
+        "logical_end": 11264,
+        "logical_start": 10752,
+        "logical_tokens": 512,
+        "physical_end": 11264,
+        "physical_start": 10752,
+        "physical_tokens": 512,
+        "status": "recent_raw",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 22,
+        "layer": 3,
+        "linear": true,
+        "logical_end": 11776,
+        "logical_start": 11264,
+        "logical_tokens": 512,
+        "physical_end": 11776,
+        "physical_start": 11264,
+        "physical_tokens": 512,
+        "status": "recent_raw",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 23,
+        "layer": 3,
+        "linear": true,
+        "logical_end": 11897,
+        "logical_start": 11776,
+        "logical_tokens": 121,
+        "physical_end": 11897,
+        "physical_start": 11776,
+        "physical_tokens": 121,
+        "status": "recent_raw",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 24,
+        "layer": 7,
+        "linear": true,
+        "logical_end": 512,
+        "logical_start": 0,
+        "logical_tokens": 512,
+        "physical_end": 512,
+        "physical_start": 0,
+        "physical_tokens": 512,
+        "status": "spilled",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 25,
+        "layer": 7,
+        "linear": true,
+        "logical_end": 1024,
+        "logical_start": 512,
+        "logical_tokens": 512,
+        "physical_end": 1024,
+        "physical_start": 512,
+        "physical_tokens": 512,
+        "status": "spilled",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 26,
+        "layer": 7,
+        "linear": true,
+        "logical_end": 1536,
+        "logical_start": 1024,
+        "logical_tokens": 512,
+        "physical_end": 1536,
+        "physical_start": 1024,
+        "physical_tokens": 512,
+        "status": "spilled",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 27,
+        "layer": 7,
+        "linear": true,
+        "logical_end": 2048,
+        "logical_start": 1536,
+        "logical_tokens": 512,
+        "physical_end": 2048,
+        "physical_start": 1536,
+        "physical_tokens": 512,
+        "status": "quantized_candidate",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 28,
+        "layer": 7,
+        "linear": true,
+        "logical_end": 2560,
+        "logical_start": 2048,
+        "logical_tokens": 512,
+        "physical_end": 2560,
+        "physical_start": 2048,
+        "physical_tokens": 512,
+        "status": "quantized_candidate",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 29,
+        "layer": 7,
+        "linear": true,
+        "logical_end": 3072,
+        "logical_start": 2560,
+        "logical_tokens": 512,
+        "physical_end": 3072,
+        "physical_start": 2560,
+        "physical_tokens": 512,
+        "status": "quantized_candidate",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 30,
+        "layer": 7,
+        "linear": true,
+        "logical_end": 3584,
+        "logical_start": 3072,
+        "logical_tokens": 512,
+        "physical_end": 3584,
+        "physical_start": 3072,
+        "physical_tokens": 512,
+        "status": "quantized_candidate",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 31,
+        "layer": 7,
+        "linear": true,
+        "logical_end": 4096,
+        "logical_start": 3584,
+        "logical_tokens": 512,
+        "physical_end": 4096,
+        "physical_start": 3584,
+        "physical_tokens": 512,
+        "status": "spilled",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 32,
+        "layer": 7,
+        "linear": true,
+        "logical_end": 4608,
+        "logical_start": 4096,
+        "logical_tokens": 512,
+        "physical_end": 4608,
+        "physical_start": 4096,
+        "physical_tokens": 512,
+        "status": "spilled",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 33,
+        "layer": 7,
+        "linear": true,
+        "logical_end": 5120,
+        "logical_start": 4608,
+        "logical_tokens": 512,
+        "physical_end": 5120,
+        "physical_start": 4608,
+        "physical_tokens": 512,
+        "status": "spilled",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 34,
+        "layer": 7,
+        "linear": true,
+        "logical_end": 5632,
+        "logical_start": 5120,
+        "logical_tokens": 512,
+        "physical_end": 5632,
+        "physical_start": 5120,
+        "physical_tokens": 512,
+        "status": "spilled",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 35,
+        "layer": 7,
+        "linear": true,
+        "logical_end": 6144,
+        "logical_start": 5632,
+        "logical_tokens": 512,
+        "physical_end": 6144,
+        "physical_start": 5632,
+        "physical_tokens": 512,
+        "status": "quantized_candidate",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 36,
+        "layer": 7,
+        "linear": true,
+        "logical_end": 6656,
+        "logical_start": 6144,
+        "logical_tokens": 512,
+        "physical_end": 6656,
+        "physical_start": 6144,
+        "physical_tokens": 512,
+        "status": "quantized_candidate",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 37,
+        "layer": 7,
+        "linear": true,
+        "logical_end": 7168,
+        "logical_start": 6656,
+        "logical_tokens": 512,
+        "physical_end": 7168,
+        "physical_start": 6656,
+        "physical_tokens": 512,
+        "status": "spilled",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 38,
+        "layer": 7,
+        "linear": true,
+        "logical_end": 7680,
+        "logical_start": 7168,
+        "logical_tokens": 512,
+        "physical_end": 7680,
+        "physical_start": 7168,
+        "physical_tokens": 512,
+        "status": "spilled",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 39,
+        "layer": 7,
+        "linear": true,
+        "logical_end": 8192,
+        "logical_start": 7680,
+        "logical_tokens": 512,
+        "physical_end": 8192,
+        "physical_start": 7680,
+        "physical_tokens": 512,
+        "status": "spilled",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 40,
+        "layer": 7,
+        "linear": true,
+        "logical_end": 8704,
+        "logical_start": 8192,
+        "logical_tokens": 512,
+        "physical_end": 8704,
+        "physical_start": 8192,
+        "physical_tokens": 512,
+        "status": "quantized_candidate",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 41,
+        "layer": 7,
+        "linear": true,
+        "logical_end": 9216,
+        "logical_start": 8704,
+        "logical_tokens": 512,
+        "physical_end": 9216,
+        "physical_start": 8704,
+        "physical_tokens": 512,
+        "status": "quantized_candidate",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 42,
+        "layer": 7,
+        "linear": true,
+        "logical_end": 9728,
+        "logical_start": 9216,
+        "logical_tokens": 512,
+        "physical_end": 9728,
+        "physical_start": 9216,
+        "physical_tokens": 512,
+        "status": "spilled",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 43,
+        "layer": 7,
+        "linear": true,
+        "logical_end": 10240,
+        "logical_start": 9728,
+        "logical_tokens": 512,
+        "physical_end": 10240,
+        "physical_start": 9728,
+        "physical_tokens": 512,
+        "status": "recent_raw",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 44,
+        "layer": 7,
+        "linear": true,
+        "logical_end": 10752,
+        "logical_start": 10240,
+        "logical_tokens": 512,
+        "physical_end": 10752,
+        "physical_start": 10240,
+        "physical_tokens": 512,
+        "status": "recent_raw",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 45,
+        "layer": 7,
+        "linear": true,
+        "logical_end": 11264,
+        "logical_start": 10752,
+        "logical_tokens": 512,
+        "physical_end": 11264,
+        "physical_start": 10752,
+        "physical_tokens": 512,
+        "status": "recent_raw",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 46,
+        "layer": 7,
+        "linear": true,
+        "logical_end": 11776,
+        "logical_start": 11264,
+        "logical_tokens": 512,
+        "physical_end": 11776,
+        "physical_start": 11264,
+        "physical_tokens": 512,
+        "status": "recent_raw",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 47,
+        "layer": 7,
+        "linear": true,
+        "logical_end": 11897,
+        "logical_start": 11776,
+        "logical_tokens": 121,
+        "physical_end": 11897,
+        "physical_start": 11776,
+        "physical_tokens": 121,
+        "status": "recent_raw",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 48,
+        "layer": 11,
+        "linear": true,
+        "logical_end": 512,
+        "logical_start": 0,
+        "logical_tokens": 512,
+        "physical_end": 512,
+        "physical_start": 0,
+        "physical_tokens": 512,
+        "status": "spilled",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 49,
+        "layer": 11,
+        "linear": true,
+        "logical_end": 1024,
+        "logical_start": 512,
+        "logical_tokens": 512,
+        "physical_end": 1024,
+        "physical_start": 512,
+        "physical_tokens": 512,
+        "status": "spilled",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 50,
+        "layer": 11,
+        "linear": true,
+        "logical_end": 1536,
+        "logical_start": 1024,
+        "logical_tokens": 512,
+        "physical_end": 1536,
+        "physical_start": 1024,
+        "physical_tokens": 512,
+        "status": "spilled",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 51,
+        "layer": 11,
+        "linear": true,
+        "logical_end": 2048,
+        "logical_start": 1536,
+        "logical_tokens": 512,
+        "physical_end": 2048,
+        "physical_start": 1536,
+        "physical_tokens": 512,
+        "status": "quantized_candidate",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 52,
+        "layer": 11,
+        "linear": true,
+        "logical_end": 2560,
+        "logical_start": 2048,
+        "logical_tokens": 512,
+        "physical_end": 2560,
+        "physical_start": 2048,
+        "physical_tokens": 512,
+        "status": "quantized_candidate",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 53,
+        "layer": 11,
+        "linear": true,
+        "logical_end": 3072,
+        "logical_start": 2560,
+        "logical_tokens": 512,
+        "physical_end": 3072,
+        "physical_start": 2560,
+        "physical_tokens": 512,
+        "status": "quantized_candidate",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 54,
+        "layer": 11,
+        "linear": true,
+        "logical_end": 3584,
+        "logical_start": 3072,
+        "logical_tokens": 512,
+        "physical_end": 3584,
+        "physical_start": 3072,
+        "physical_tokens": 512,
+        "status": "quantized_candidate",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 55,
+        "layer": 11,
+        "linear": true,
+        "logical_end": 4096,
+        "logical_start": 3584,
+        "logical_tokens": 512,
+        "physical_end": 4096,
+        "physical_start": 3584,
+        "physical_tokens": 512,
+        "status": "spilled",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 56,
+        "layer": 11,
+        "linear": true,
+        "logical_end": 4608,
+        "logical_start": 4096,
+        "logical_tokens": 512,
+        "physical_end": 4608,
+        "physical_start": 4096,
+        "physical_tokens": 512,
+        "status": "spilled",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 57,
+        "layer": 11,
+        "linear": true,
+        "logical_end": 5120,
+        "logical_start": 4608,
+        "logical_tokens": 512,
+        "physical_end": 5120,
+        "physical_start": 4608,
+        "physical_tokens": 512,
+        "status": "spilled",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 58,
+        "layer": 11,
+        "linear": true,
+        "logical_end": 5632,
+        "logical_start": 5120,
+        "logical_tokens": 512,
+        "physical_end": 5632,
+        "physical_start": 5120,
+        "physical_tokens": 512,
+        "status": "spilled",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 59,
+        "layer": 11,
+        "linear": true,
+        "logical_end": 6144,
+        "logical_start": 5632,
+        "logical_tokens": 512,
+        "physical_end": 6144,
+        "physical_start": 5632,
+        "physical_tokens": 512,
+        "status": "quantized_candidate",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 60,
+        "layer": 11,
+        "linear": true,
+        "logical_end": 6656,
+        "logical_start": 6144,
+        "logical_tokens": 512,
+        "physical_end": 6656,
+        "physical_start": 6144,
+        "physical_tokens": 512,
+        "status": "quantized_candidate",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 61,
+        "layer": 11,
+        "linear": true,
+        "logical_end": 7168,
+        "logical_start": 6656,
+        "logical_tokens": 512,
+        "physical_end": 7168,
+        "physical_start": 6656,
+        "physical_tokens": 512,
+        "status": "spilled",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 62,
+        "layer": 11,
+        "linear": true,
+        "logical_end": 7680,
+        "logical_start": 7168,
+        "logical_tokens": 512,
+        "physical_end": 7680,
+        "physical_start": 7168,
+        "physical_tokens": 512,
+        "status": "spilled",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 63,
+        "layer": 11,
+        "linear": true,
+        "logical_end": 8192,
+        "logical_start": 7680,
+        "logical_tokens": 512,
+        "physical_end": 8192,
+        "physical_start": 7680,
+        "physical_tokens": 512,
+        "status": "spilled",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 64,
+        "layer": 11,
+        "linear": true,
+        "logical_end": 8704,
+        "logical_start": 8192,
+        "logical_tokens": 512,
+        "physical_end": 8704,
+        "physical_start": 8192,
+        "physical_tokens": 512,
+        "status": "quantized_candidate",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 65,
+        "layer": 11,
+        "linear": true,
+        "logical_end": 9216,
+        "logical_start": 8704,
+        "logical_tokens": 512,
+        "physical_end": 9216,
+        "physical_start": 8704,
+        "physical_tokens": 512,
+        "status": "quantized_candidate",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 66,
+        "layer": 11,
+        "linear": true,
+        "logical_end": 9728,
+        "logical_start": 9216,
+        "logical_tokens": 512,
+        "physical_end": 9728,
+        "physical_start": 9216,
+        "physical_tokens": 512,
+        "status": "spilled",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 67,
+        "layer": 11,
+        "linear": true,
+        "logical_end": 10240,
+        "logical_start": 9728,
+        "logical_tokens": 512,
+        "physical_end": 10240,
+        "physical_start": 9728,
+        "physical_tokens": 512,
+        "status": "recent_raw",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 68,
+        "layer": 11,
+        "linear": true,
+        "logical_end": 10752,
+        "logical_start": 10240,
+        "logical_tokens": 512,
+        "physical_end": 10752,
+        "physical_start": 10240,
+        "physical_tokens": 512,
+        "status": "recent_raw",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 69,
+        "layer": 11,
+        "linear": true,
+        "logical_end": 11264,
+        "logical_start": 10752,
+        "logical_tokens": 512,
+        "physical_end": 11264,
+        "physical_start": 10752,
+        "physical_tokens": 512,
+        "status": "recent_raw",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 70,
+        "layer": 11,
+        "linear": true,
+        "logical_end": 11776,
+        "logical_start": 11264,
+        "logical_tokens": 512,
+        "physical_end": 11776,
+        "physical_start": 11264,
+        "physical_tokens": 512,
+        "status": "recent_raw",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 71,
+        "layer": 11,
+        "linear": true,
+        "logical_end": 11897,
+        "logical_start": 11776,
+        "logical_tokens": 121,
+        "physical_end": 11897,
+        "physical_start": 11776,
+        "physical_tokens": 121,
+        "status": "recent_raw",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 72,
+        "layer": 15,
+        "linear": true,
+        "logical_end": 512,
+        "logical_start": 0,
+        "logical_tokens": 512,
+        "physical_end": 512,
+        "physical_start": 0,
+        "physical_tokens": 512,
+        "status": "spilled",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 73,
+        "layer": 15,
+        "linear": true,
+        "logical_end": 1024,
+        "logical_start": 512,
+        "logical_tokens": 512,
+        "physical_end": 1024,
+        "physical_start": 512,
+        "physical_tokens": 512,
+        "status": "spilled",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 74,
+        "layer": 15,
+        "linear": true,
+        "logical_end": 1536,
+        "logical_start": 1024,
+        "logical_tokens": 512,
+        "physical_end": 1536,
+        "physical_start": 1024,
+        "physical_tokens": 512,
+        "status": "spilled",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 75,
+        "layer": 15,
+        "linear": true,
+        "logical_end": 2048,
+        "logical_start": 1536,
+        "logical_tokens": 512,
+        "physical_end": 2048,
+        "physical_start": 1536,
+        "physical_tokens": 512,
+        "status": "quantized_candidate",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 76,
+        "layer": 15,
+        "linear": true,
+        "logical_end": 2560,
+        "logical_start": 2048,
+        "logical_tokens": 512,
+        "physical_end": 2560,
+        "physical_start": 2048,
+        "physical_tokens": 512,
+        "status": "quantized_candidate",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 77,
+        "layer": 15,
+        "linear": true,
+        "logical_end": 3072,
+        "logical_start": 2560,
+        "logical_tokens": 512,
+        "physical_end": 3072,
+        "physical_start": 2560,
+        "physical_tokens": 512,
+        "status": "quantized_candidate",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 78,
+        "layer": 15,
+        "linear": true,
+        "logical_end": 3584,
+        "logical_start": 3072,
+        "logical_tokens": 512,
+        "physical_end": 3584,
+        "physical_start": 3072,
+        "physical_tokens": 512,
+        "status": "quantized_candidate",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 79,
+        "layer": 15,
+        "linear": true,
+        "logical_end": 4096,
+        "logical_start": 3584,
+        "logical_tokens": 512,
+        "physical_end": 4096,
+        "physical_start": 3584,
+        "physical_tokens": 512,
+        "status": "spilled",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 80,
+        "layer": 15,
+        "linear": true,
+        "logical_end": 4608,
+        "logical_start": 4096,
+        "logical_tokens": 512,
+        "physical_end": 4608,
+        "physical_start": 4096,
+        "physical_tokens": 512,
+        "status": "spilled",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 81,
+        "layer": 15,
+        "linear": true,
+        "logical_end": 5120,
+        "logical_start": 4608,
+        "logical_tokens": 512,
+        "physical_end": 5120,
+        "physical_start": 4608,
+        "physical_tokens": 512,
+        "status": "spilled",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 82,
+        "layer": 15,
+        "linear": true,
+        "logical_end": 5632,
+        "logical_start": 5120,
+        "logical_tokens": 512,
+        "physical_end": 5632,
+        "physical_start": 5120,
+        "physical_tokens": 512,
+        "status": "spilled",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 83,
+        "layer": 15,
+        "linear": true,
+        "logical_end": 6144,
+        "logical_start": 5632,
+        "logical_tokens": 512,
+        "physical_end": 6144,
+        "physical_start": 5632,
+        "physical_tokens": 512,
+        "status": "quantized_candidate",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 84,
+        "layer": 15,
+        "linear": true,
+        "logical_end": 6656,
+        "logical_start": 6144,
+        "logical_tokens": 512,
+        "physical_end": 6656,
+        "physical_start": 6144,
+        "physical_tokens": 512,
+        "status": "quantized_candidate",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 85,
+        "layer": 15,
+        "linear": true,
+        "logical_end": 7168,
+        "logical_start": 6656,
+        "logical_tokens": 512,
+        "physical_end": 7168,
+        "physical_start": 6656,
+        "physical_tokens": 512,
+        "status": "spilled",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 86,
+        "layer": 15,
+        "linear": true,
+        "logical_end": 7680,
+        "logical_start": 7168,
+        "logical_tokens": 512,
+        "physical_end": 7680,
+        "physical_start": 7168,
+        "physical_tokens": 512,
+        "status": "spilled",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 87,
+        "layer": 15,
+        "linear": true,
+        "logical_end": 8192,
+        "logical_start": 7680,
+        "logical_tokens": 512,
+        "physical_end": 8192,
+        "physical_start": 7680,
+        "physical_tokens": 512,
+        "status": "spilled",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 88,
+        "layer": 15,
+        "linear": true,
+        "logical_end": 8704,
+        "logical_start": 8192,
+        "logical_tokens": 512,
+        "physical_end": 8704,
+        "physical_start": 8192,
+        "physical_tokens": 512,
+        "status": "quantized_candidate",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 89,
+        "layer": 15,
+        "linear": true,
+        "logical_end": 9216,
+        "logical_start": 8704,
+        "logical_tokens": 512,
+        "physical_end": 9216,
+        "physical_start": 8704,
+        "physical_tokens": 512,
+        "status": "quantized_candidate",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 90,
+        "layer": 15,
+        "linear": true,
+        "logical_end": 9728,
+        "logical_start": 9216,
+        "logical_tokens": 512,
+        "physical_end": 9728,
+        "physical_start": 9216,
+        "physical_tokens": 512,
+        "status": "spilled",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 91,
+        "layer": 15,
+        "linear": true,
+        "logical_end": 10240,
+        "logical_start": 9728,
+        "logical_tokens": 512,
+        "physical_end": 10240,
+        "physical_start": 9728,
+        "physical_tokens": 512,
+        "status": "recent_raw",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 92,
+        "layer": 15,
+        "linear": true,
+        "logical_end": 10752,
+        "logical_start": 10240,
+        "logical_tokens": 512,
+        "physical_end": 10752,
+        "physical_start": 10240,
+        "physical_tokens": 512,
+        "status": "recent_raw",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 93,
+        "layer": 15,
+        "linear": true,
+        "logical_end": 11264,
+        "logical_start": 10752,
+        "logical_tokens": 512,
+        "physical_end": 11264,
+        "physical_start": 10752,
+        "physical_tokens": 512,
+        "status": "recent_raw",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 94,
+        "layer": 15,
+        "linear": true,
+        "logical_end": 11776,
+        "logical_start": 11264,
+        "logical_tokens": 512,
+        "physical_end": 11776,
+        "physical_start": 11264,
+        "physical_tokens": 512,
+        "status": "recent_raw",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 95,
+        "layer": 15,
+        "linear": true,
+        "logical_end": 11897,
+        "logical_start": 11776,
+        "logical_tokens": 121,
+        "physical_end": 11897,
+        "physical_start": 11776,
+        "physical_tokens": 121,
+        "status": "recent_raw",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 96,
+        "layer": 19,
+        "linear": true,
+        "logical_end": 512,
+        "logical_start": 0,
+        "logical_tokens": 512,
+        "physical_end": 512,
+        "physical_start": 0,
+        "physical_tokens": 512,
+        "status": "spilled",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 97,
+        "layer": 19,
+        "linear": true,
+        "logical_end": 1024,
+        "logical_start": 512,
+        "logical_tokens": 512,
+        "physical_end": 1024,
+        "physical_start": 512,
+        "physical_tokens": 512,
+        "status": "spilled",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 98,
+        "layer": 19,
+        "linear": true,
+        "logical_end": 1536,
+        "logical_start": 1024,
+        "logical_tokens": 512,
+        "physical_end": 1536,
+        "physical_start": 1024,
+        "physical_tokens": 512,
+        "status": "spilled",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 99,
+        "layer": 19,
+        "linear": true,
+        "logical_end": 2048,
+        "logical_start": 1536,
+        "logical_tokens": 512,
+        "physical_end": 2048,
+        "physical_start": 1536,
+        "physical_tokens": 512,
+        "status": "quantized_candidate",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 100,
+        "layer": 19,
+        "linear": true,
+        "logical_end": 2560,
+        "logical_start": 2048,
+        "logical_tokens": 512,
+        "physical_end": 2560,
+        "physical_start": 2048,
+        "physical_tokens": 512,
+        "status": "quantized_candidate",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 101,
+        "layer": 19,
+        "linear": true,
+        "logical_end": 3072,
+        "logical_start": 2560,
+        "logical_tokens": 512,
+        "physical_end": 3072,
+        "physical_start": 2560,
+        "physical_tokens": 512,
+        "status": "quantized_candidate",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 102,
+        "layer": 19,
+        "linear": true,
+        "logical_end": 3584,
+        "logical_start": 3072,
+        "logical_tokens": 512,
+        "physical_end": 3584,
+        "physical_start": 3072,
+        "physical_tokens": 512,
+        "status": "quantized_candidate",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 103,
+        "layer": 19,
+        "linear": true,
+        "logical_end": 4096,
+        "logical_start": 3584,
+        "logical_tokens": 512,
+        "physical_end": 4096,
+        "physical_start": 3584,
+        "physical_tokens": 512,
+        "status": "spilled",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 104,
+        "layer": 19,
+        "linear": true,
+        "logical_end": 4608,
+        "logical_start": 4096,
+        "logical_tokens": 512,
+        "physical_end": 4608,
+        "physical_start": 4096,
+        "physical_tokens": 512,
+        "status": "spilled",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 105,
+        "layer": 19,
+        "linear": true,
+        "logical_end": 5120,
+        "logical_start": 4608,
+        "logical_tokens": 512,
+        "physical_end": 5120,
+        "physical_start": 4608,
+        "physical_tokens": 512,
+        "status": "spilled",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 106,
+        "layer": 19,
+        "linear": true,
+        "logical_end": 5632,
+        "logical_start": 5120,
+        "logical_tokens": 512,
+        "physical_end": 5632,
+        "physical_start": 5120,
+        "physical_tokens": 512,
+        "status": "spilled",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 107,
+        "layer": 19,
+        "linear": true,
+        "logical_end": 6144,
+        "logical_start": 5632,
+        "logical_tokens": 512,
+        "physical_end": 6144,
+        "physical_start": 5632,
+        "physical_tokens": 512,
+        "status": "quantized_candidate",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 108,
+        "layer": 19,
+        "linear": true,
+        "logical_end": 6656,
+        "logical_start": 6144,
+        "logical_tokens": 512,
+        "physical_end": 6656,
+        "physical_start": 6144,
+        "physical_tokens": 512,
+        "status": "quantized_candidate",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 109,
+        "layer": 19,
+        "linear": true,
+        "logical_end": 7168,
+        "logical_start": 6656,
+        "logical_tokens": 512,
+        "physical_end": 7168,
+        "physical_start": 6656,
+        "physical_tokens": 512,
+        "status": "spilled",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 110,
+        "layer": 19,
+        "linear": true,
+        "logical_end": 7680,
+        "logical_start": 7168,
+        "logical_tokens": 512,
+        "physical_end": 7680,
+        "physical_start": 7168,
+        "physical_tokens": 512,
+        "status": "spilled",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 111,
+        "layer": 19,
+        "linear": true,
+        "logical_end": 8192,
+        "logical_start": 7680,
+        "logical_tokens": 512,
+        "physical_end": 8192,
+        "physical_start": 7680,
+        "physical_tokens": 512,
+        "status": "spilled",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 112,
+        "layer": 19,
+        "linear": true,
+        "logical_end": 8704,
+        "logical_start": 8192,
+        "logical_tokens": 512,
+        "physical_end": 8704,
+        "physical_start": 8192,
+        "physical_tokens": 512,
+        "status": "quantized_candidate",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 113,
+        "layer": 19,
+        "linear": true,
+        "logical_end": 9216,
+        "logical_start": 8704,
+        "logical_tokens": 512,
+        "physical_end": 9216,
+        "physical_start": 8704,
+        "physical_tokens": 512,
+        "status": "quantized_candidate",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 114,
+        "layer": 19,
+        "linear": true,
+        "logical_end": 9728,
+        "logical_start": 9216,
+        "logical_tokens": 512,
+        "physical_end": 9728,
+        "physical_start": 9216,
+        "physical_tokens": 512,
+        "status": "spilled",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 115,
+        "layer": 19,
+        "linear": true,
+        "logical_end": 10240,
+        "logical_start": 9728,
+        "logical_tokens": 512,
+        "physical_end": 10240,
+        "physical_start": 9728,
+        "physical_tokens": 512,
+        "status": "recent_raw",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 116,
+        "layer": 19,
+        "linear": true,
+        "logical_end": 10752,
+        "logical_start": 10240,
+        "logical_tokens": 512,
+        "physical_end": 10752,
+        "physical_start": 10240,
+        "physical_tokens": 512,
+        "status": "recent_raw",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 117,
+        "layer": 19,
+        "linear": true,
+        "logical_end": 11264,
+        "logical_start": 10752,
+        "logical_tokens": 512,
+        "physical_end": 11264,
+        "physical_start": 10752,
+        "physical_tokens": 512,
+        "status": "recent_raw",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 118,
+        "layer": 19,
+        "linear": true,
+        "logical_end": 11776,
+        "logical_start": 11264,
+        "logical_tokens": 512,
+        "physical_end": 11776,
+        "physical_start": 11264,
+        "physical_tokens": 512,
+        "status": "recent_raw",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 119,
+        "layer": 19,
+        "linear": true,
+        "logical_end": 11897,
+        "logical_start": 11776,
+        "logical_tokens": 121,
+        "physical_end": 11897,
+        "physical_start": 11776,
+        "physical_tokens": 121,
+        "status": "recent_raw",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 120,
+        "layer": 23,
+        "linear": true,
+        "logical_end": 512,
+        "logical_start": 0,
+        "logical_tokens": 512,
+        "physical_end": 512,
+        "physical_start": 0,
+        "physical_tokens": 512,
+        "status": "spilled",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 121,
+        "layer": 23,
+        "linear": true,
+        "logical_end": 1024,
+        "logical_start": 512,
+        "logical_tokens": 512,
+        "physical_end": 1024,
+        "physical_start": 512,
+        "physical_tokens": 512,
+        "status": "spilled",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 122,
+        "layer": 23,
+        "linear": true,
+        "logical_end": 1536,
+        "logical_start": 1024,
+        "logical_tokens": 512,
+        "physical_end": 1536,
+        "physical_start": 1024,
+        "physical_tokens": 512,
+        "status": "spilled",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 123,
+        "layer": 23,
+        "linear": true,
+        "logical_end": 2048,
+        "logical_start": 1536,
+        "logical_tokens": 512,
+        "physical_end": 2048,
+        "physical_start": 1536,
+        "physical_tokens": 512,
+        "status": "quantized_candidate",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 124,
+        "layer": 23,
+        "linear": true,
+        "logical_end": 2560,
+        "logical_start": 2048,
+        "logical_tokens": 512,
+        "physical_end": 2560,
+        "physical_start": 2048,
+        "physical_tokens": 512,
+        "status": "quantized_candidate",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 125,
+        "layer": 23,
+        "linear": true,
+        "logical_end": 3072,
+        "logical_start": 2560,
+        "logical_tokens": 512,
+        "physical_end": 3072,
+        "physical_start": 2560,
+        "physical_tokens": 512,
+        "status": "quantized_candidate",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 126,
+        "layer": 23,
+        "linear": true,
+        "logical_end": 3584,
+        "logical_start": 3072,
+        "logical_tokens": 512,
+        "physical_end": 3584,
+        "physical_start": 3072,
+        "physical_tokens": 512,
+        "status": "quantized_candidate",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 127,
+        "layer": 23,
+        "linear": true,
+        "logical_end": 4096,
+        "logical_start": 3584,
+        "logical_tokens": 512,
+        "physical_end": 4096,
+        "physical_start": 3584,
+        "physical_tokens": 512,
+        "status": "spilled",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 128,
+        "layer": 23,
+        "linear": true,
+        "logical_end": 4608,
+        "logical_start": 4096,
+        "logical_tokens": 512,
+        "physical_end": 4608,
+        "physical_start": 4096,
+        "physical_tokens": 512,
+        "status": "spilled",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 129,
+        "layer": 23,
+        "linear": true,
+        "logical_end": 5120,
+        "logical_start": 4608,
+        "logical_tokens": 512,
+        "physical_end": 5120,
+        "physical_start": 4608,
+        "physical_tokens": 512,
+        "status": "spilled",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 130,
+        "layer": 23,
+        "linear": true,
+        "logical_end": 5632,
+        "logical_start": 5120,
+        "logical_tokens": 512,
+        "physical_end": 5632,
+        "physical_start": 5120,
+        "physical_tokens": 512,
+        "status": "spilled",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 131,
+        "layer": 23,
+        "linear": true,
+        "logical_end": 6144,
+        "logical_start": 5632,
+        "logical_tokens": 512,
+        "physical_end": 6144,
+        "physical_start": 5632,
+        "physical_tokens": 512,
+        "status": "quantized_candidate",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 132,
+        "layer": 23,
+        "linear": true,
+        "logical_end": 6656,
+        "logical_start": 6144,
+        "logical_tokens": 512,
+        "physical_end": 6656,
+        "physical_start": 6144,
+        "physical_tokens": 512,
+        "status": "quantized_candidate",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 133,
+        "layer": 23,
+        "linear": true,
+        "logical_end": 7168,
+        "logical_start": 6656,
+        "logical_tokens": 512,
+        "physical_end": 7168,
+        "physical_start": 6656,
+        "physical_tokens": 512,
+        "status": "spilled",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 134,
+        "layer": 23,
+        "linear": true,
+        "logical_end": 7680,
+        "logical_start": 7168,
+        "logical_tokens": 512,
+        "physical_end": 7680,
+        "physical_start": 7168,
+        "physical_tokens": 512,
+        "status": "spilled",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 135,
+        "layer": 23,
+        "linear": true,
+        "logical_end": 8192,
+        "logical_start": 7680,
+        "logical_tokens": 512,
+        "physical_end": 8192,
+        "physical_start": 7680,
+        "physical_tokens": 512,
+        "status": "spilled",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 136,
+        "layer": 23,
+        "linear": true,
+        "logical_end": 8704,
+        "logical_start": 8192,
+        "logical_tokens": 512,
+        "physical_end": 8704,
+        "physical_start": 8192,
+        "physical_tokens": 512,
+        "status": "quantized_candidate",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 137,
+        "layer": 23,
+        "linear": true,
+        "logical_end": 9216,
+        "logical_start": 8704,
+        "logical_tokens": 512,
+        "physical_end": 9216,
+        "physical_start": 8704,
+        "physical_tokens": 512,
+        "status": "quantized_candidate",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 138,
+        "layer": 23,
+        "linear": true,
+        "logical_end": 9728,
+        "logical_start": 9216,
+        "logical_tokens": 512,
+        "physical_end": 9728,
+        "physical_start": 9216,
+        "physical_tokens": 512,
+        "status": "spilled",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 139,
+        "layer": 23,
+        "linear": true,
+        "logical_end": 10240,
+        "logical_start": 9728,
+        "logical_tokens": 512,
+        "physical_end": 10240,
+        "physical_start": 9728,
+        "physical_tokens": 512,
+        "status": "recent_raw",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 140,
+        "layer": 23,
+        "linear": true,
+        "logical_end": 10752,
+        "logical_start": 10240,
+        "logical_tokens": 512,
+        "physical_end": 10752,
+        "physical_start": 10240,
+        "physical_tokens": 512,
+        "status": "recent_raw",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 141,
+        "layer": 23,
+        "linear": true,
+        "logical_end": 11264,
+        "logical_start": 10752,
+        "logical_tokens": 512,
+        "physical_end": 11264,
+        "physical_start": 10752,
+        "physical_tokens": 512,
+        "status": "recent_raw",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 142,
+        "layer": 23,
+        "linear": true,
+        "logical_end": 11776,
+        "logical_start": 11264,
+        "logical_tokens": 512,
+        "physical_end": 11776,
+        "physical_start": 11264,
+        "physical_tokens": 512,
+        "status": "recent_raw",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 143,
+        "layer": 23,
+        "linear": true,
+        "logical_end": 11897,
+        "logical_start": 11776,
+        "logical_tokens": 121,
+        "physical_end": 11897,
+        "physical_start": 11776,
+        "physical_tokens": 121,
+        "status": "recent_raw",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 144,
+        "layer": 27,
+        "linear": true,
+        "logical_end": 512,
+        "logical_start": 0,
+        "logical_tokens": 512,
+        "physical_end": 512,
+        "physical_start": 0,
+        "physical_tokens": 512,
+        "status": "spilled",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 145,
+        "layer": 27,
+        "linear": true,
+        "logical_end": 1024,
+        "logical_start": 512,
+        "logical_tokens": 512,
+        "physical_end": 1024,
+        "physical_start": 512,
+        "physical_tokens": 512,
+        "status": "spilled",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 146,
+        "layer": 27,
+        "linear": true,
+        "logical_end": 1536,
+        "logical_start": 1024,
+        "logical_tokens": 512,
+        "physical_end": 1536,
+        "physical_start": 1024,
+        "physical_tokens": 512,
+        "status": "spilled",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 147,
+        "layer": 27,
+        "linear": true,
+        "logical_end": 2048,
+        "logical_start": 1536,
+        "logical_tokens": 512,
+        "physical_end": 2048,
+        "physical_start": 1536,
+        "physical_tokens": 512,
+        "status": "quantized_candidate",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 148,
+        "layer": 27,
+        "linear": true,
+        "logical_end": 2560,
+        "logical_start": 2048,
+        "logical_tokens": 512,
+        "physical_end": 2560,
+        "physical_start": 2048,
+        "physical_tokens": 512,
+        "status": "quantized_candidate",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 149,
+        "layer": 27,
+        "linear": true,
+        "logical_end": 3072,
+        "logical_start": 2560,
+        "logical_tokens": 512,
+        "physical_end": 3072,
+        "physical_start": 2560,
+        "physical_tokens": 512,
+        "status": "quantized_candidate",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 150,
+        "layer": 27,
+        "linear": true,
+        "logical_end": 3584,
+        "logical_start": 3072,
+        "logical_tokens": 512,
+        "physical_end": 3584,
+        "physical_start": 3072,
+        "physical_tokens": 512,
+        "status": "quantized_candidate",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 151,
+        "layer": 27,
+        "linear": true,
+        "logical_end": 4096,
+        "logical_start": 3584,
+        "logical_tokens": 512,
+        "physical_end": 4096,
+        "physical_start": 3584,
+        "physical_tokens": 512,
+        "status": "spilled",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 152,
+        "layer": 27,
+        "linear": true,
+        "logical_end": 4608,
+        "logical_start": 4096,
+        "logical_tokens": 512,
+        "physical_end": 4608,
+        "physical_start": 4096,
+        "physical_tokens": 512,
+        "status": "spilled",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 153,
+        "layer": 27,
+        "linear": true,
+        "logical_end": 5120,
+        "logical_start": 4608,
+        "logical_tokens": 512,
+        "physical_end": 5120,
+        "physical_start": 4608,
+        "physical_tokens": 512,
+        "status": "spilled",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 154,
+        "layer": 27,
+        "linear": true,
+        "logical_end": 5632,
+        "logical_start": 5120,
+        "logical_tokens": 512,
+        "physical_end": 5632,
+        "physical_start": 5120,
+        "physical_tokens": 512,
+        "status": "spilled",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 155,
+        "layer": 27,
+        "linear": true,
+        "logical_end": 6144,
+        "logical_start": 5632,
+        "logical_tokens": 512,
+        "physical_end": 6144,
+        "physical_start": 5632,
+        "physical_tokens": 512,
+        "status": "quantized_candidate",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 156,
+        "layer": 27,
+        "linear": true,
+        "logical_end": 6656,
+        "logical_start": 6144,
+        "logical_tokens": 512,
+        "physical_end": 6656,
+        "physical_start": 6144,
+        "physical_tokens": 512,
+        "status": "quantized_candidate",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 157,
+        "layer": 27,
+        "linear": true,
+        "logical_end": 7168,
+        "logical_start": 6656,
+        "logical_tokens": 512,
+        "physical_end": 7168,
+        "physical_start": 6656,
+        "physical_tokens": 512,
+        "status": "spilled",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 158,
+        "layer": 27,
+        "linear": true,
+        "logical_end": 7680,
+        "logical_start": 7168,
+        "logical_tokens": 512,
+        "physical_end": 7680,
+        "physical_start": 7168,
+        "physical_tokens": 512,
+        "status": "spilled",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 159,
+        "layer": 27,
+        "linear": true,
+        "logical_end": 8192,
+        "logical_start": 7680,
+        "logical_tokens": 512,
+        "physical_end": 8192,
+        "physical_start": 7680,
+        "physical_tokens": 512,
+        "status": "spilled",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 160,
+        "layer": 27,
+        "linear": true,
+        "logical_end": 8704,
+        "logical_start": 8192,
+        "logical_tokens": 512,
+        "physical_end": 8704,
+        "physical_start": 8192,
+        "physical_tokens": 512,
+        "status": "quantized_candidate",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 161,
+        "layer": 27,
+        "linear": true,
+        "logical_end": 9216,
+        "logical_start": 8704,
+        "logical_tokens": 512,
+        "physical_end": 9216,
+        "physical_start": 8704,
+        "physical_tokens": 512,
+        "status": "quantized_candidate",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 162,
+        "layer": 27,
+        "linear": true,
+        "logical_end": 9728,
+        "logical_start": 9216,
+        "logical_tokens": 512,
+        "physical_end": 9728,
+        "physical_start": 9216,
+        "physical_tokens": 512,
+        "status": "spilled",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 163,
+        "layer": 27,
+        "linear": true,
+        "logical_end": 10240,
+        "logical_start": 9728,
+        "logical_tokens": 512,
+        "physical_end": 10240,
+        "physical_start": 9728,
+        "physical_tokens": 512,
+        "status": "recent_raw",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 164,
+        "layer": 27,
+        "linear": true,
+        "logical_end": 10752,
+        "logical_start": 10240,
+        "logical_tokens": 512,
+        "physical_end": 10752,
+        "physical_start": 10240,
+        "physical_tokens": 512,
+        "status": "recent_raw",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 165,
+        "layer": 27,
+        "linear": true,
+        "logical_end": 11264,
+        "logical_start": 10752,
+        "logical_tokens": 512,
+        "physical_end": 11264,
+        "physical_start": 10752,
+        "physical_tokens": 512,
+        "status": "recent_raw",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 166,
+        "layer": 27,
+        "linear": true,
+        "logical_end": 11776,
+        "logical_start": 11264,
+        "logical_tokens": 512,
+        "physical_end": 11776,
+        "physical_start": 11264,
+        "physical_tokens": 512,
+        "status": "recent_raw",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 167,
+        "layer": 27,
+        "linear": true,
+        "logical_end": 11897,
+        "logical_start": 11776,
+        "logical_tokens": 121,
+        "physical_end": 11897,
+        "physical_start": 11776,
+        "physical_tokens": 121,
+        "status": "recent_raw",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 168,
+        "layer": 31,
+        "linear": true,
+        "logical_end": 512,
+        "logical_start": 0,
+        "logical_tokens": 512,
+        "physical_end": 512,
+        "physical_start": 0,
+        "physical_tokens": 512,
+        "status": "spilled",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 169,
+        "layer": 31,
+        "linear": true,
+        "logical_end": 1024,
+        "logical_start": 512,
+        "logical_tokens": 512,
+        "physical_end": 1024,
+        "physical_start": 512,
+        "physical_tokens": 512,
+        "status": "spilled",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 170,
+        "layer": 31,
+        "linear": true,
+        "logical_end": 1536,
+        "logical_start": 1024,
+        "logical_tokens": 512,
+        "physical_end": 1536,
+        "physical_start": 1024,
+        "physical_tokens": 512,
+        "status": "spilled",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 171,
+        "layer": 31,
+        "linear": true,
+        "logical_end": 2048,
+        "logical_start": 1536,
+        "logical_tokens": 512,
+        "physical_end": 2048,
+        "physical_start": 1536,
+        "physical_tokens": 512,
+        "status": "quantized_candidate",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 172,
+        "layer": 31,
+        "linear": true,
+        "logical_end": 2560,
+        "logical_start": 2048,
+        "logical_tokens": 512,
+        "physical_end": 2560,
+        "physical_start": 2048,
+        "physical_tokens": 512,
+        "status": "quantized_candidate",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 173,
+        "layer": 31,
+        "linear": true,
+        "logical_end": 3072,
+        "logical_start": 2560,
+        "logical_tokens": 512,
+        "physical_end": 3072,
+        "physical_start": 2560,
+        "physical_tokens": 512,
+        "status": "quantized_candidate",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 174,
+        "layer": 31,
+        "linear": true,
+        "logical_end": 3584,
+        "logical_start": 3072,
+        "logical_tokens": 512,
+        "physical_end": 3584,
+        "physical_start": 3072,
+        "physical_tokens": 512,
+        "status": "quantized_candidate",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 175,
+        "layer": 31,
+        "linear": true,
+        "logical_end": 4096,
+        "logical_start": 3584,
+        "logical_tokens": 512,
+        "physical_end": 4096,
+        "physical_start": 3584,
+        "physical_tokens": 512,
+        "status": "spilled",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 176,
+        "layer": 31,
+        "linear": true,
+        "logical_end": 4608,
+        "logical_start": 4096,
+        "logical_tokens": 512,
+        "physical_end": 4608,
+        "physical_start": 4096,
+        "physical_tokens": 512,
+        "status": "spilled",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 177,
+        "layer": 31,
+        "linear": true,
+        "logical_end": 5120,
+        "logical_start": 4608,
+        "logical_tokens": 512,
+        "physical_end": 5120,
+        "physical_start": 4608,
+        "physical_tokens": 512,
+        "status": "spilled",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 178,
+        "layer": 31,
+        "linear": true,
+        "logical_end": 5632,
+        "logical_start": 5120,
+        "logical_tokens": 512,
+        "physical_end": 5632,
+        "physical_start": 5120,
+        "physical_tokens": 512,
+        "status": "spilled",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 179,
+        "layer": 31,
+        "linear": true,
+        "logical_end": 6144,
+        "logical_start": 5632,
+        "logical_tokens": 512,
+        "physical_end": 6144,
+        "physical_start": 5632,
+        "physical_tokens": 512,
+        "status": "quantized_candidate",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 180,
+        "layer": 31,
+        "linear": true,
+        "logical_end": 6656,
+        "logical_start": 6144,
+        "logical_tokens": 512,
+        "physical_end": 6656,
+        "physical_start": 6144,
+        "physical_tokens": 512,
+        "status": "quantized_candidate",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 181,
+        "layer": 31,
+        "linear": true,
+        "logical_end": 7168,
+        "logical_start": 6656,
+        "logical_tokens": 512,
+        "physical_end": 7168,
+        "physical_start": 6656,
+        "physical_tokens": 512,
+        "status": "spilled",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 182,
+        "layer": 31,
+        "linear": true,
+        "logical_end": 7680,
+        "logical_start": 7168,
+        "logical_tokens": 512,
+        "physical_end": 7680,
+        "physical_start": 7168,
+        "physical_tokens": 512,
+        "status": "spilled",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 183,
+        "layer": 31,
+        "linear": true,
+        "logical_end": 8192,
+        "logical_start": 7680,
+        "logical_tokens": 512,
+        "physical_end": 8192,
+        "physical_start": 7680,
+        "physical_tokens": 512,
+        "status": "spilled",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 184,
+        "layer": 31,
+        "linear": true,
+        "logical_end": 8704,
+        "logical_start": 8192,
+        "logical_tokens": 512,
+        "physical_end": 8704,
+        "physical_start": 8192,
+        "physical_tokens": 512,
+        "status": "quantized_candidate",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 185,
+        "layer": 31,
+        "linear": true,
+        "logical_end": 9216,
+        "logical_start": 8704,
+        "logical_tokens": 512,
+        "physical_end": 9216,
+        "physical_start": 8704,
+        "physical_tokens": 512,
+        "status": "quantized_candidate",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 186,
+        "layer": 31,
+        "linear": true,
+        "logical_end": 9728,
+        "logical_start": 9216,
+        "logical_tokens": 512,
+        "physical_end": 9728,
+        "physical_start": 9216,
+        "physical_tokens": 512,
+        "status": "spilled",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 187,
+        "layer": 31,
+        "linear": true,
+        "logical_end": 10240,
+        "logical_start": 9728,
+        "logical_tokens": 512,
+        "physical_end": 10240,
+        "physical_start": 9728,
+        "physical_tokens": 512,
+        "status": "recent_raw",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 188,
+        "layer": 31,
+        "linear": true,
+        "logical_end": 10752,
+        "logical_start": 10240,
+        "logical_tokens": 512,
+        "physical_end": 10752,
+        "physical_start": 10240,
+        "physical_tokens": 512,
+        "status": "recent_raw",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 189,
+        "layer": 31,
+        "linear": true,
+        "logical_end": 11264,
+        "logical_start": 10752,
+        "logical_tokens": 512,
+        "physical_end": 11264,
+        "physical_start": 10752,
+        "physical_tokens": 512,
+        "status": "recent_raw",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 190,
+        "layer": 31,
+        "linear": true,
+        "logical_end": 11776,
+        "logical_start": 11264,
+        "logical_tokens": 512,
+        "physical_end": 11776,
+        "physical_start": 11264,
+        "physical_tokens": 512,
+        "status": "recent_raw",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      },
+      {
+        "block_id": 191,
+        "layer": 31,
+        "linear": true,
+        "logical_end": 11897,
+        "logical_start": 11776,
+        "logical_tokens": 121,
+        "physical_end": 11897,
+        "physical_start": 11776,
+        "physical_tokens": 121,
+        "status": "recent_raw",
+        "valid": true,
+        "write_path": "synthetic_chunk_prefill"
+      }
+    ],
+    "entry_count": 192
+  },
+  "kv_block_tokens": 512,
+  "mode": "text-kv-block-index-plan",
+  "plan": {
+    "decision_counts": {
+      "quantize_candidate": 4,
+      "spill_or_summary_only": 16
+    },
+    "decisions": [
+      {
+        "action": "spill_or_summary_only",
+        "chunk_id": "chunk_000001_0_512",
+        "kv_block_ids": [
+          0,
+          24,
+          48,
+          72,
+          96,
+          120,
+          144,
+          168
+        ],
+        "physical_ranges": [
+          {
+            "layer": 3,
+            "physical_end": 512,
+            "physical_start": 0
+          },
+          {
+            "layer": 7,
+            "physical_end": 512,
+            "physical_start": 0
+          },
+          {
+            "layer": 11,
+            "physical_end": 512,
+            "physical_start": 0
+          },
+          {
+            "layer": 15,
+            "physical_end": 512,
+            "physical_start": 0
+          },
+          {
+            "layer": 19,
+            "physical_end": 512,
+            "physical_start": 0
+          },
+          {
+            "layer": 23,
+            "physical_end": 512,
+            "physical_start": 0
+          },
+          {
+            "layer": 27,
+            "physical_end": 512,
+            "physical_start": 0
+          },
+          {
+            "layer": 31,
+            "physical_end": 512,
+            "physical_start": 0
+          }
+        ],
+        "reason": "unselected_old",
+        "retrieval_score": 0.0,
+        "token_end": 512,
+        "token_start": 0
+      },
+      {
+        "action": "spill_or_summary_only",
+        "chunk_id": "chunk_000002_512_1010",
+        "kv_block_ids": [
+          1,
+          25,
+          49,
+          73,
+          97,
+          121,
+          145,
+          169
+        ],
+        "physical_ranges": [
+          {
+            "layer": 3,
+            "physical_end": 1024,
+            "physical_start": 512
+          },
+          {
+            "layer": 7,
+            "physical_end": 1024,
+            "physical_start": 512
+          },
+          {
+            "layer": 11,
+            "physical_end": 1024,
+            "physical_start": 512
+          },
+          {
+            "layer": 15,
+            "physical_end": 1024,
+            "physical_start": 512
+          },
+          {
+            "layer": 19,
+            "physical_end": 1024,
+            "physical_start": 512
+          },
+          {
+            "layer": 23,
+            "physical_end": 1024,
+            "physical_start": 512
+          },
+          {
+            "layer": 27,
+            "physical_end": 1024,
+            "physical_start": 512
+          },
+          {
+            "layer": 31,
+            "physical_end": 1024,
+            "physical_start": 512
+          }
+        ],
+        "reason": "unselected_old",
+        "retrieval_score": 0.0,
+        "token_end": 1010,
+        "token_start": 512
+      },
+      {
+        "action": "spill_or_summary_only",
+        "chunk_id": "chunk_000003_1010_1517",
+        "kv_block_ids": [
+          1,
+          2,
+          25,
+          26,
+          49,
+          50,
+          73,
+          74,
+          97,
+          98,
+          121,
+          122,
+          145,
+          146,
+          169,
+          170
+        ],
+        "physical_ranges": [
+          {
+            "layer": 3,
+            "physical_end": 1024,
+            "physical_start": 512
+          },
+          {
+            "layer": 3,
+            "physical_end": 1536,
+            "physical_start": 1024
+          },
+          {
+            "layer": 7,
+            "physical_end": 1024,
+            "physical_start": 512
+          },
+          {
+            "layer": 7,
+            "physical_end": 1536,
+            "physical_start": 1024
+          },
+          {
+            "layer": 11,
+            "physical_end": 1024,
+            "physical_start": 512
+          },
+          {
+            "layer": 11,
+            "physical_end": 1536,
+            "physical_start": 1024
+          },
+          {
+            "layer": 15,
+            "physical_end": 1024,
+            "physical_start": 512
+          },
+          {
+            "layer": 15,
+            "physical_end": 1536,
+            "physical_start": 1024
+          },
+          {
+            "layer": 19,
+            "physical_end": 1024,
+            "physical_start": 512
+          },
+          {
+            "layer": 19,
+            "physical_end": 1536,
+            "physical_start": 1024
+          },
+          {
+            "layer": 23,
+            "physical_end": 1024,
+            "physical_start": 512
+          },
+          {
+            "layer": 23,
+            "physical_end": 1536,
+            "physical_start": 1024
+          },
+          {
+            "layer": 27,
+            "physical_end": 1024,
+            "physical_start": 512
+          },
+          {
+            "layer": 27,
+            "physical_end": 1536,
+            "physical_start": 1024
+          },
+          {
+            "layer": 31,
+            "physical_end": 1024,
+            "physical_start": 512
+          },
+          {
+            "layer": 31,
+            "physical_end": 1536,
+            "physical_start": 1024
+          }
+        ],
+        "reason": "unselected_old",
+        "retrieval_score": 0.0,
+        "token_end": 1517,
+        "token_start": 1010
+      },
+      {
+        "action": "spill_or_summary_only",
+        "chunk_id": "chunk_000004_1517_2017",
+        "kv_block_ids": [
+          2,
+          3,
+          26,
+          27,
+          50,
+          51,
+          74,
+          75,
+          98,
+          99,
+          122,
+          123,
+          146,
+          147,
+          170,
+          171
+        ],
+        "physical_ranges": [
+          {
+            "layer": 3,
+            "physical_end": 1536,
+            "physical_start": 1024
+          },
+          {
+            "layer": 3,
+            "physical_end": 2048,
+            "physical_start": 1536
+          },
+          {
+            "layer": 7,
+            "physical_end": 1536,
+            "physical_start": 1024
+          },
+          {
+            "layer": 7,
+            "physical_end": 2048,
+            "physical_start": 1536
+          },
+          {
+            "layer": 11,
+            "physical_end": 1536,
+            "physical_start": 1024
+          },
+          {
+            "layer": 11,
+            "physical_end": 2048,
+            "physical_start": 1536
+          },
+          {
+            "layer": 15,
+            "physical_end": 1536,
+            "physical_start": 1024
+          },
+          {
+            "layer": 15,
+            "physical_end": 2048,
+            "physical_start": 1536
+          },
+          {
+            "layer": 19,
+            "physical_end": 1536,
+            "physical_start": 1024
+          },
+          {
+            "layer": 19,
+            "physical_end": 2048,
+            "physical_start": 1536
+          },
+          {
+            "layer": 23,
+            "physical_end": 1536,
+            "physical_start": 1024
+          },
+          {
+            "layer": 23,
+            "physical_end": 2048,
+            "physical_start": 1536
+          },
+          {
+            "layer": 27,
+            "physical_end": 1536,
+            "physical_start": 1024
+          },
+          {
+            "layer": 27,
+            "physical_end": 2048,
+            "physical_start": 1536
+          },
+          {
+            "layer": 31,
+            "physical_end": 1536,
+            "physical_start": 1024
+          },
+          {
+            "layer": 31,
+            "physical_end": 2048,
+            "physical_start": 1536
+          }
+        ],
+        "reason": "unselected_old",
+        "retrieval_score": 0.0,
+        "token_end": 2017,
+        "token_start": 1517
+      },
+      {
+        "action": "quantize_candidate",
+        "chunk_id": "chunk_000005_2017_2526",
+        "kv_block_ids": [
+          3,
+          4,
+          27,
+          28,
+          51,
+          52,
+          75,
+          76,
+          99,
+          100,
+          123,
+          124,
+          147,
+          148,
+          171,
+          172
+        ],
+        "physical_ranges": [
+          {
+            "layer": 3,
+            "physical_end": 2048,
+            "physical_start": 1536
+          },
+          {
+            "layer": 3,
+            "physical_end": 2560,
+            "physical_start": 2048
+          },
+          {
+            "layer": 7,
+            "physical_end": 2048,
+            "physical_start": 1536
+          },
+          {
+            "layer": 7,
+            "physical_end": 2560,
+            "physical_start": 2048
+          },
+          {
+            "layer": 11,
+            "physical_end": 2048,
+            "physical_start": 1536
+          },
+          {
+            "layer": 11,
+            "physical_end": 2560,
+            "physical_start": 2048
+          },
+          {
+            "layer": 15,
+            "physical_end": 2048,
+            "physical_start": 1536
+          },
+          {
+            "layer": 15,
+            "physical_end": 2560,
+            "physical_start": 2048
+          },
+          {
+            "layer": 19,
+            "physical_end": 2048,
+            "physical_start": 1536
+          },
+          {
+            "layer": 19,
+            "physical_end": 2560,
+            "physical_start": 2048
+          },
+          {
+            "layer": 23,
+            "physical_end": 2048,
+            "physical_start": 1536
+          },
+          {
+            "layer": 23,
+            "physical_end": 2560,
+            "physical_start": 2048
+          },
+          {
+            "layer": 27,
+            "physical_end": 2048,
+            "physical_start": 1536
+          },
+          {
+            "layer": 27,
+            "physical_end": 2560,
+            "physical_start": 2048
+          },
+          {
+            "layer": 31,
+            "physical_end": 2048,
+            "physical_start": 1536
+          },
+          {
+            "layer": 31,
+            "physical_end": 2560,
+            "physical_start": 2048
+          }
+        ],
+        "reason": "retrieval_selected_old",
+        "retrieval_score": 0.1703432215358116,
+        "token_end": 2526,
+        "token_start": 2017
+      },
+      {
+        "action": "spill_or_summary_only",
+        "chunk_id": "chunk_000006_2526_3024",
+        "kv_block_ids": [
+          4,
+          5,
+          28,
+          29,
+          52,
+          53,
+          76,
+          77,
+          100,
+          101,
+          124,
+          125,
+          148,
+          149,
+          172,
+          173
+        ],
+        "physical_ranges": [
+          {
+            "layer": 3,
+            "physical_end": 2560,
+            "physical_start": 2048
+          },
+          {
+            "layer": 3,
+            "physical_end": 3072,
+            "physical_start": 2560
+          },
+          {
+            "layer": 7,
+            "physical_end": 2560,
+            "physical_start": 2048
+          },
+          {
+            "layer": 7,
+            "physical_end": 3072,
+            "physical_start": 2560
+          },
+          {
+            "layer": 11,
+            "physical_end": 2560,
+            "physical_start": 2048
+          },
+          {
+            "layer": 11,
+            "physical_end": 3072,
+            "physical_start": 2560
+          },
+          {
+            "layer": 15,
+            "physical_end": 2560,
+            "physical_start": 2048
+          },
+          {
+            "layer": 15,
+            "physical_end": 3072,
+            "physical_start": 2560
+          },
+          {
+            "layer": 19,
+            "physical_end": 2560,
+            "physical_start": 2048
+          },
+          {
+            "layer": 19,
+            "physical_end": 3072,
+            "physical_start": 2560
+          },
+          {
+            "layer": 23,
+            "physical_end": 2560,
+            "physical_start": 2048
+          },
+          {
+            "layer": 23,
+            "physical_end": 3072,
+            "physical_start": 2560
+          },
+          {
+            "layer": 27,
+            "physical_end": 2560,
+            "physical_start": 2048
+          },
+          {
+            "layer": 27,
+            "physical_end": 3072,
+            "physical_start": 2560
+          },
+          {
+            "layer": 31,
+            "physical_end": 2560,
+            "physical_start": 2048
+          },
+          {
+            "layer": 31,
+            "physical_end": 3072,
+            "physical_start": 2560
+          }
+        ],
+        "reason": "unselected_old",
+        "retrieval_score": 0.0,
+        "token_end": 3024,
+        "token_start": 2526
+      },
+      {
+        "action": "quantize_candidate",
+        "chunk_id": "chunk_000007_3024_3531",
+        "kv_block_ids": [
+          5,
+          6,
+          29,
+          30,
+          53,
+          54,
+          77,
+          78,
+          101,
+          102,
+          125,
+          126,
+          149,
+          150,
+          173,
+          174
+        ],
+        "physical_ranges": [
+          {
+            "layer": 3,
+            "physical_end": 3072,
+            "physical_start": 2560
+          },
+          {
+            "layer": 3,
+            "physical_end": 3584,
+            "physical_start": 3072
+          },
+          {
+            "layer": 7,
+            "physical_end": 3072,
+            "physical_start": 2560
+          },
+          {
+            "layer": 7,
+            "physical_end": 3584,
+            "physical_start": 3072
+          },
+          {
+            "layer": 11,
+            "physical_end": 3072,
+            "physical_start": 2560
+          },
+          {
+            "layer": 11,
+            "physical_end": 3584,
+            "physical_start": 3072
+          },
+          {
+            "layer": 15,
+            "physical_end": 3072,
+            "physical_start": 2560
+          },
+          {
+            "layer": 15,
+            "physical_end": 3584,
+            "physical_start": 3072
+          },
+          {
+            "layer": 19,
+            "physical_end": 3072,
+            "physical_start": 2560
+          },
+          {
+            "layer": 19,
+            "physical_end": 3584,
+            "physical_start": 3072
+          },
+          {
+            "layer": 23,
+            "physical_end": 3072,
+            "physical_start": 2560
+          },
+          {
+            "layer": 23,
+            "physical_end": 3584,
+            "physical_start": 3072
+          },
+          {
+            "layer": 27,
+            "physical_end": 3072,
+            "physical_start": 2560
+          },
+          {
+            "layer": 27,
+            "physical_end": 3584,
+            "physical_start": 3072
+          },
+          {
+            "layer": 31,
+            "physical_end": 3072,
+            "physical_start": 2560
+          },
+          {
+            "layer": 31,
+            "physical_end": 3584,
+            "physical_start": 3072
+          }
+        ],
+        "reason": "retrieval_selected_old",
+        "retrieval_score": 0.17043622983752812,
+        "token_end": 3531,
+        "token_start": 3024
+      },
+      {
+        "action": "spill_or_summary_only",
+        "chunk_id": "chunk_000008_3531_4031",
+        "kv_block_ids": [
+          6,
+          7,
+          30,
+          31,
+          54,
+          55,
+          78,
+          79,
+          102,
+          103,
+          126,
+          127,
+          150,
+          151,
+          174,
+          175
+        ],
+        "physical_ranges": [
+          {
+            "layer": 3,
+            "physical_end": 3584,
+            "physical_start": 3072
+          },
+          {
+            "layer": 3,
+            "physical_end": 4096,
+            "physical_start": 3584
+          },
+          {
+            "layer": 7,
+            "physical_end": 3584,
+            "physical_start": 3072
+          },
+          {
+            "layer": 7,
+            "physical_end": 4096,
+            "physical_start": 3584
+          },
+          {
+            "layer": 11,
+            "physical_end": 3584,
+            "physical_start": 3072
+          },
+          {
+            "layer": 11,
+            "physical_end": 4096,
+            "physical_start": 3584
+          },
+          {
+            "layer": 15,
+            "physical_end": 3584,
+            "physical_start": 3072
+          },
+          {
+            "layer": 15,
+            "physical_end": 4096,
+            "physical_start": 3584
+          },
+          {
+            "layer": 19,
+            "physical_end": 3584,
+            "physical_start": 3072
+          },
+          {
+            "layer": 19,
+            "physical_end": 4096,
+            "physical_start": 3584
+          },
+          {
+            "layer": 23,
+            "physical_end": 3584,
+            "physical_start": 3072
+          },
+          {
+            "layer": 23,
+            "physical_end": 4096,
+            "physical_start": 3584
+          },
+          {
+            "layer": 27,
+            "physical_end": 3584,
+            "physical_start": 3072
+          },
+          {
+            "layer": 27,
+            "physical_end": 4096,
+            "physical_start": 3584
+          },
+          {
+            "layer": 31,
+            "physical_end": 3584,
+            "physical_start": 3072
+          },
+          {
+            "layer": 31,
+            "physical_end": 4096,
+            "physical_start": 3584
+          }
+        ],
+        "reason": "unselected_old",
+        "retrieval_score": 0.0,
+        "token_end": 4031,
+        "token_start": 3531
+      },
+      {
+        "action": "spill_or_summary_only",
+        "chunk_id": "chunk_000009_4031_4540",
+        "kv_block_ids": [
+          7,
+          8,
+          31,
+          32,
+          55,
+          56,
+          79,
+          80,
+          103,
+          104,
+          127,
+          128,
+          151,
+          152,
+          175,
+          176
+        ],
+        "physical_ranges": [
+          {
+            "layer": 3,
+            "physical_end": 4096,
+            "physical_start": 3584
+          },
+          {
+            "layer": 3,
+            "physical_end": 4608,
+            "physical_start": 4096
+          },
+          {
+            "layer": 7,
+            "physical_end": 4096,
+            "physical_start": 3584
+          },
+          {
+            "layer": 7,
+            "physical_end": 4608,
+            "physical_start": 4096
+          },
+          {
+            "layer": 11,
+            "physical_end": 4096,
+            "physical_start": 3584
+          },
+          {
+            "layer": 11,
+            "physical_end": 4608,
+            "physical_start": 4096
+          },
+          {
+            "layer": 15,
+            "physical_end": 4096,
+            "physical_start": 3584
+          },
+          {
+            "layer": 15,
+            "physical_end": 4608,
+            "physical_start": 4096
+          },
+          {
+            "layer": 19,
+            "physical_end": 4096,
+            "physical_start": 3584
+          },
+          {
+            "layer": 19,
+            "physical_end": 4608,
+            "physical_start": 4096
+          },
+          {
+            "layer": 23,
+            "physical_end": 4096,
+            "physical_start": 3584
+          },
+          {
+            "layer": 23,
+            "physical_end": 4608,
+            "physical_start": 4096
+          },
+          {
+            "layer": 27,
+            "physical_end": 4096,
+            "physical_start": 3584
+          },
+          {
+            "layer": 27,
+            "physical_end": 4608,
+            "physical_start": 4096
+          },
+          {
+            "layer": 31,
+            "physical_end": 4096,
+            "physical_start": 3584
+          },
+          {
+            "layer": 31,
+            "physical_end": 4608,
+            "physical_start": 4096
+          }
+        ],
+        "reason": "unselected_old",
+        "retrieval_score": 0.0,
+        "token_end": 4540,
+        "token_start": 4031
+      },
+      {
+        "action": "spill_or_summary_only",
+        "chunk_id": "chunk_000010_4540_5039",
+        "kv_block_ids": [
+          8,
+          9,
+          32,
+          33,
+          56,
+          57,
+          80,
+          81,
+          104,
+          105,
+          128,
+          129,
+          152,
+          153,
+          176,
+          177
+        ],
+        "physical_ranges": [
+          {
+            "layer": 3,
+            "physical_end": 4608,
+            "physical_start": 4096
+          },
+          {
+            "layer": 3,
+            "physical_end": 5120,
+            "physical_start": 4608
+          },
+          {
+            "layer": 7,
+            "physical_end": 4608,
+            "physical_start": 4096
+          },
+          {
+            "layer": 7,
+            "physical_end": 5120,
+            "physical_start": 4608
+          },
+          {
+            "layer": 11,
+            "physical_end": 4608,
+            "physical_start": 4096
+          },
+          {
+            "layer": 11,
+            "physical_end": 5120,
+            "physical_start": 4608
+          },
+          {
+            "layer": 15,
+            "physical_end": 4608,
+            "physical_start": 4096
+          },
+          {
+            "layer": 15,
+            "physical_end": 5120,
+            "physical_start": 4608
+          },
+          {
+            "layer": 19,
+            "physical_end": 4608,
+            "physical_start": 4096
+          },
+          {
+            "layer": 19,
+            "physical_end": 5120,
+            "physical_start": 4608
+          },
+          {
+            "layer": 23,
+            "physical_end": 4608,
+            "physical_start": 4096
+          },
+          {
+            "layer": 23,
+            "physical_end": 5120,
+            "physical_start": 4608
+          },
+          {
+            "layer": 27,
+            "physical_end": 4608,
+            "physical_start": 4096
+          },
+          {
+            "layer": 27,
+            "physical_end": 5120,
+            "physical_start": 4608
+          },
+          {
+            "layer": 31,
+            "physical_end": 4608,
+            "physical_start": 4096
+          },
+          {
+            "layer": 31,
+            "physical_end": 5120,
+            "physical_start": 4608
+          }
+        ],
+        "reason": "unselected_old",
+        "retrieval_score": 0.0,
+        "token_end": 5039,
+        "token_start": 4540
+      },
+      {
+        "action": "spill_or_summary_only",
+        "chunk_id": "chunk_000011_5039_5526",
+        "kv_block_ids": [
+          9,
+          10,
+          33,
+          34,
+          57,
+          58,
+          81,
+          82,
+          105,
+          106,
+          129,
+          130,
+          153,
+          154,
+          177,
+          178
+        ],
+        "physical_ranges": [
+          {
+            "layer": 3,
+            "physical_end": 5120,
+            "physical_start": 4608
+          },
+          {
+            "layer": 3,
+            "physical_end": 5632,
+            "physical_start": 5120
+          },
+          {
+            "layer": 7,
+            "physical_end": 5120,
+            "physical_start": 4608
+          },
+          {
+            "layer": 7,
+            "physical_end": 5632,
+            "physical_start": 5120
+          },
+          {
+            "layer": 11,
+            "physical_end": 5120,
+            "physical_start": 4608
+          },
+          {
+            "layer": 11,
+            "physical_end": 5632,
+            "physical_start": 5120
+          },
+          {
+            "layer": 15,
+            "physical_end": 5120,
+            "physical_start": 4608
+          },
+          {
+            "layer": 15,
+            "physical_end": 5632,
+            "physical_start": 5120
+          },
+          {
+            "layer": 19,
+            "physical_end": 5120,
+            "physical_start": 4608
+          },
+          {
+            "layer": 19,
+            "physical_end": 5632,
+            "physical_start": 5120
+          },
+          {
+            "layer": 23,
+            "physical_end": 5120,
+            "physical_start": 4608
+          },
+          {
+            "layer": 23,
+            "physical_end": 5632,
+            "physical_start": 5120
+          },
+          {
+            "layer": 27,
+            "physical_end": 5120,
+            "physical_start": 4608
+          },
+          {
+            "layer": 27,
+            "physical_end": 5632,
+            "physical_start": 5120
+          },
+          {
+            "layer": 31,
+            "physical_end": 5120,
+            "physical_start": 4608
+          },
+          {
+            "layer": 31,
+            "physical_end": 5632,
+            "physical_start": 5120
+          }
+        ],
+        "reason": "unselected_old",
+        "retrieval_score": 0.0,
+        "token_end": 5526,
+        "token_start": 5039
+      },
+      {
+        "action": "spill_or_summary_only",
+        "chunk_id": "chunk_000012_5526_6021",
+        "kv_block_ids": [
+          10,
+          11,
+          34,
+          35,
+          58,
+          59,
+          82,
+          83,
+          106,
+          107,
+          130,
+          131,
+          154,
+          155,
+          178,
+          179
+        ],
+        "physical_ranges": [
+          {
+            "layer": 3,
+            "physical_end": 5632,
+            "physical_start": 5120
+          },
+          {
+            "layer": 3,
+            "physical_end": 6144,
+            "physical_start": 5632
+          },
+          {
+            "layer": 7,
+            "physical_end": 5632,
+            "physical_start": 5120
+          },
+          {
+            "layer": 7,
+            "physical_end": 6144,
+            "physical_start": 5632
+          },
+          {
+            "layer": 11,
+            "physical_end": 5632,
+            "physical_start": 5120
+          },
+          {
+            "layer": 11,
+            "physical_end": 6144,
+            "physical_start": 5632
+          },
+          {
+            "layer": 15,
+            "physical_end": 5632,
+            "physical_start": 5120
+          },
+          {
+            "layer": 15,
+            "physical_end": 6144,
+            "physical_start": 5632
+          },
+          {
+            "layer": 19,
+            "physical_end": 5632,
+            "physical_start": 5120
+          },
+          {
+            "layer": 19,
+            "physical_end": 6144,
+            "physical_start": 5632
+          },
+          {
+            "layer": 23,
+            "physical_end": 5632,
+            "physical_start": 5120
+          },
+          {
+            "layer": 23,
+            "physical_end": 6144,
+            "physical_start": 5632
+          },
+          {
+            "layer": 27,
+            "physical_end": 5632,
+            "physical_start": 5120
+          },
+          {
+            "layer": 27,
+            "physical_end": 6144,
+            "physical_start": 5632
+          },
+          {
+            "layer": 31,
+            "physical_end": 5632,
+            "physical_start": 5120
+          },
+          {
+            "layer": 31,
+            "physical_end": 6144,
+            "physical_start": 5632
+          }
+        ],
+        "reason": "unselected_old",
+        "retrieval_score": 0.0,
+        "token_end": 6021,
+        "token_start": 5526
+      },
+      {
+        "action": "quantize_candidate",
+        "chunk_id": "chunk_000013_6021_6516",
+        "kv_block_ids": [
+          11,
+          12,
+          35,
+          36,
+          59,
+          60,
+          83,
+          84,
+          107,
+          108,
+          131,
+          132,
+          155,
+          156,
+          179,
+          180
+        ],
+        "physical_ranges": [
+          {
+            "layer": 3,
+            "physical_end": 6144,
+            "physical_start": 5632
+          },
+          {
+            "layer": 3,
+            "physical_end": 6656,
+            "physical_start": 6144
+          },
+          {
+            "layer": 7,
+            "physical_end": 6144,
+            "physical_start": 5632
+          },
+          {
+            "layer": 7,
+            "physical_end": 6656,
+            "physical_start": 6144
+          },
+          {
+            "layer": 11,
+            "physical_end": 6144,
+            "physical_start": 5632
+          },
+          {
+            "layer": 11,
+            "physical_end": 6656,
+            "physical_start": 6144
+          },
+          {
+            "layer": 15,
+            "physical_end": 6144,
+            "physical_start": 5632
+          },
+          {
+            "layer": 15,
+            "physical_end": 6656,
+            "physical_start": 6144
+          },
+          {
+            "layer": 19,
+            "physical_end": 6144,
+            "physical_start": 5632
+          },
+          {
+            "layer": 19,
+            "physical_end": 6656,
+            "physical_start": 6144
+          },
+          {
+            "layer": 23,
+            "physical_end": 6144,
+            "physical_start": 5632
+          },
+          {
+            "layer": 23,
+            "physical_end": 6656,
+            "physical_start": 6144
+          },
+          {
+            "layer": 27,
+            "physical_end": 6144,
+            "physical_start": 5632
+          },
+          {
+            "layer": 27,
+            "physical_end": 6656,
+            "physical_start": 6144
+          },
+          {
+            "layer": 31,
+            "physical_end": 6144,
+            "physical_start": 5632
+          },
+          {
+            "layer": 31,
+            "physical_end": 6656,
+            "physical_start": 6144
+          }
+        ],
+        "reason": "retrieval_selected_old",
+        "retrieval_score": 0.17100883762426378,
+        "token_end": 6516,
+        "token_start": 6021
+      },
+      {
+        "action": "spill_or_summary_only",
+        "chunk_id": "chunk_000014_6516_7011",
+        "kv_block_ids": [
+          12,
+          13,
+          36,
+          37,
+          60,
+          61,
+          84,
+          85,
+          108,
+          109,
+          132,
+          133,
+          156,
+          157,
+          180,
+          181
+        ],
+        "physical_ranges": [
+          {
+            "layer": 3,
+            "physical_end": 6656,
+            "physical_start": 6144
+          },
+          {
+            "layer": 3,
+            "physical_end": 7168,
+            "physical_start": 6656
+          },
+          {
+            "layer": 7,
+            "physical_end": 6656,
+            "physical_start": 6144
+          },
+          {
+            "layer": 7,
+            "physical_end": 7168,
+            "physical_start": 6656
+          },
+          {
+            "layer": 11,
+            "physical_end": 6656,
+            "physical_start": 6144
+          },
+          {
+            "layer": 11,
+            "physical_end": 7168,
+            "physical_start": 6656
+          },
+          {
+            "layer": 15,
+            "physical_end": 6656,
+            "physical_start": 6144
+          },
+          {
+            "layer": 15,
+            "physical_end": 7168,
+            "physical_start": 6656
+          },
+          {
+            "layer": 19,
+            "physical_end": 6656,
+            "physical_start": 6144
+          },
+          {
+            "layer": 19,
+            "physical_end": 7168,
+            "physical_start": 6656
+          },
+          {
+            "layer": 23,
+            "physical_end": 6656,
+            "physical_start": 6144
+          },
+          {
+            "layer": 23,
+            "physical_end": 7168,
+            "physical_start": 6656
+          },
+          {
+            "layer": 27,
+            "physical_end": 6656,
+            "physical_start": 6144
+          },
+          {
+            "layer": 27,
+            "physical_end": 7168,
+            "physical_start": 6656
+          },
+          {
+            "layer": 31,
+            "physical_end": 6656,
+            "physical_start": 6144
+          },
+          {
+            "layer": 31,
+            "physical_end": 7168,
+            "physical_start": 6656
+          }
+        ],
+        "reason": "unselected_old",
+        "retrieval_score": 0.0,
+        "token_end": 7011,
+        "token_start": 6516
+      },
+      {
+        "action": "spill_or_summary_only",
+        "chunk_id": "chunk_000015_7011_7507",
+        "kv_block_ids": [
+          13,
+          14,
+          37,
+          38,
+          61,
+          62,
+          85,
+          86,
+          109,
+          110,
+          133,
+          134,
+          157,
+          158,
+          181,
+          182
+        ],
+        "physical_ranges": [
+          {
+            "layer": 3,
+            "physical_end": 7168,
+            "physical_start": 6656
+          },
+          {
+            "layer": 3,
+            "physical_end": 7680,
+            "physical_start": 7168
+          },
+          {
+            "layer": 7,
+            "physical_end": 7168,
+            "physical_start": 6656
+          },
+          {
+            "layer": 7,
+            "physical_end": 7680,
+            "physical_start": 7168
+          },
+          {
+            "layer": 11,
+            "physical_end": 7168,
+            "physical_start": 6656
+          },
+          {
+            "layer": 11,
+            "physical_end": 7680,
+            "physical_start": 7168
+          },
+          {
+            "layer": 15,
+            "physical_end": 7168,
+            "physical_start": 6656
+          },
+          {
+            "layer": 15,
+            "physical_end": 7680,
+            "physical_start": 7168
+          },
+          {
+            "layer": 19,
+            "physical_end": 7168,
+            "physical_start": 6656
+          },
+          {
+            "layer": 19,
+            "physical_end": 7680,
+            "physical_start": 7168
+          },
+          {
+            "layer": 23,
+            "physical_end": 7168,
+            "physical_start": 6656
+          },
+          {
+            "layer": 23,
+            "physical_end": 7680,
+            "physical_start": 7168
+          },
+          {
+            "layer": 27,
+            "physical_end": 7168,
+            "physical_start": 6656
+          },
+          {
+            "layer": 27,
+            "physical_end": 7680,
+            "physical_start": 7168
+          },
+          {
+            "layer": 31,
+            "physical_end": 7168,
+            "physical_start": 6656
+          },
+          {
+            "layer": 31,
+            "physical_end": 7680,
+            "physical_start": 7168
+          }
+        ],
+        "reason": "unselected_old",
+        "retrieval_score": 0.0,
+        "token_end": 7507,
+        "token_start": 7011
+      },
+      {
+        "action": "spill_or_summary_only",
+        "chunk_id": "chunk_000016_7507_8001",
+        "kv_block_ids": [
+          14,
+          15,
+          38,
+          39,
+          62,
+          63,
+          86,
+          87,
+          110,
+          111,
+          134,
+          135,
+          158,
+          159,
+          182,
+          183
+        ],
+        "physical_ranges": [
+          {
+            "layer": 3,
+            "physical_end": 7680,
+            "physical_start": 7168
+          },
+          {
+            "layer": 3,
+            "physical_end": 8192,
+            "physical_start": 7680
+          },
+          {
+            "layer": 7,
+            "physical_end": 7680,
+            "physical_start": 7168
+          },
+          {
+            "layer": 7,
+            "physical_end": 8192,
+            "physical_start": 7680
+          },
+          {
+            "layer": 11,
+            "physical_end": 7680,
+            "physical_start": 7168
+          },
+          {
+            "layer": 11,
+            "physical_end": 8192,
+            "physical_start": 7680
+          },
+          {
+            "layer": 15,
+            "physical_end": 7680,
+            "physical_start": 7168
+          },
+          {
+            "layer": 15,
+            "physical_end": 8192,
+            "physical_start": 7680
+          },
+          {
+            "layer": 19,
+            "physical_end": 7680,
+            "physical_start": 7168
+          },
+          {
+            "layer": 19,
+            "physical_end": 8192,
+            "physical_start": 7680
+          },
+          {
+            "layer": 23,
+            "physical_end": 7680,
+            "physical_start": 7168
+          },
+          {
+            "layer": 23,
+            "physical_end": 8192,
+            "physical_start": 7680
+          },
+          {
+            "layer": 27,
+            "physical_end": 7680,
+            "physical_start": 7168
+          },
+          {
+            "layer": 27,
+            "physical_end": 8192,
+            "physical_start": 7680
+          },
+          {
+            "layer": 31,
+            "physical_end": 7680,
+            "physical_start": 7168
+          },
+          {
+            "layer": 31,
+            "physical_end": 8192,
+            "physical_start": 7680
+          }
+        ],
+        "reason": "unselected_old",
+        "retrieval_score": 0.0,
+        "token_end": 8001,
+        "token_start": 7507
+      },
+      {
+        "action": "spill_or_summary_only",
+        "chunk_id": "chunk_000017_8001_8496",
+        "kv_block_ids": [
+          15,
+          16,
+          39,
+          40,
+          63,
+          64,
+          87,
+          88,
+          111,
+          112,
+          135,
+          136,
+          159,
+          160,
+          183,
+          184
+        ],
+        "physical_ranges": [
+          {
+            "layer": 3,
+            "physical_end": 8192,
+            "physical_start": 7680
+          },
+          {
+            "layer": 3,
+            "physical_end": 8704,
+            "physical_start": 8192
+          },
+          {
+            "layer": 7,
+            "physical_end": 8192,
+            "physical_start": 7680
+          },
+          {
+            "layer": 7,
+            "physical_end": 8704,
+            "physical_start": 8192
+          },
+          {
+            "layer": 11,
+            "physical_end": 8192,
+            "physical_start": 7680
+          },
+          {
+            "layer": 11,
+            "physical_end": 8704,
+            "physical_start": 8192
+          },
+          {
+            "layer": 15,
+            "physical_end": 8192,
+            "physical_start": 7680
+          },
+          {
+            "layer": 15,
+            "physical_end": 8704,
+            "physical_start": 8192
+          },
+          {
+            "layer": 19,
+            "physical_end": 8192,
+            "physical_start": 7680
+          },
+          {
+            "layer": 19,
+            "physical_end": 8704,
+            "physical_start": 8192
+          },
+          {
+            "layer": 23,
+            "physical_end": 8192,
+            "physical_start": 7680
+          },
+          {
+            "layer": 23,
+            "physical_end": 8704,
+            "physical_start": 8192
+          },
+          {
+            "layer": 27,
+            "physical_end": 8192,
+            "physical_start": 7680
+          },
+          {
+            "layer": 27,
+            "physical_end": 8704,
+            "physical_start": 8192
+          },
+          {
+            "layer": 31,
+            "physical_end": 8192,
+            "physical_start": 7680
+          },
+          {
+            "layer": 31,
+            "physical_end": 8704,
+            "physical_start": 8192
+          }
+        ],
+        "reason": "unselected_old",
+        "retrieval_score": 0.0,
+        "token_end": 8496,
+        "token_start": 8001
+      },
+      {
+        "action": "quantize_candidate",
+        "chunk_id": "chunk_000018_8496_8991",
+        "kv_block_ids": [
+          16,
+          17,
+          40,
+          41,
+          64,
+          65,
+          88,
+          89,
+          112,
+          113,
+          136,
+          137,
+          160,
+          161,
+          184,
+          185
+        ],
+        "physical_ranges": [
+          {
+            "layer": 3,
+            "physical_end": 8704,
+            "physical_start": 8192
+          },
+          {
+            "layer": 3,
+            "physical_end": 9216,
+            "physical_start": 8704
+          },
+          {
+            "layer": 7,
+            "physical_end": 8704,
+            "physical_start": 8192
+          },
+          {
+            "layer": 7,
+            "physical_end": 9216,
+            "physical_start": 8704
+          },
+          {
+            "layer": 11,
+            "physical_end": 8704,
+            "physical_start": 8192
+          },
+          {
+            "layer": 11,
+            "physical_end": 9216,
+            "physical_start": 8704
+          },
+          {
+            "layer": 15,
+            "physical_end": 8704,
+            "physical_start": 8192
+          },
+          {
+            "layer": 15,
+            "physical_end": 9216,
+            "physical_start": 8704
+          },
+          {
+            "layer": 19,
+            "physical_end": 8704,
+            "physical_start": 8192
+          },
+          {
+            "layer": 19,
+            "physical_end": 9216,
+            "physical_start": 8704
+          },
+          {
+            "layer": 23,
+            "physical_end": 8704,
+            "physical_start": 8192
+          },
+          {
+            "layer": 23,
+            "physical_end": 9216,
+            "physical_start": 8704
+          },
+          {
+            "layer": 27,
+            "physical_end": 8704,
+            "physical_start": 8192
+          },
+          {
+            "layer": 27,
+            "physical_end": 9216,
+            "physical_start": 8704
+          },
+          {
+            "layer": 31,
+            "physical_end": 8704,
+            "physical_start": 8192
+          },
+          {
+            "layer": 31,
+            "physical_end": 9216,
+            "physical_start": 8704
+          }
+        ],
+        "reason": "retrieval_selected_old",
+        "retrieval_score": 0.17100883762426378,
+        "token_end": 8991,
+        "token_start": 8496
+      },
+      {
+        "action": "spill_or_summary_only",
+        "chunk_id": "chunk_000019_8991_9486",
+        "kv_block_ids": [
+          17,
+          18,
+          41,
+          42,
+          65,
+          66,
+          89,
+          90,
+          113,
+          114,
+          137,
+          138,
+          161,
+          162,
+          185,
+          186
+        ],
+        "physical_ranges": [
+          {
+            "layer": 3,
+            "physical_end": 9216,
+            "physical_start": 8704
+          },
+          {
+            "layer": 3,
+            "physical_end": 9728,
+            "physical_start": 9216
+          },
+          {
+            "layer": 7,
+            "physical_end": 9216,
+            "physical_start": 8704
+          },
+          {
+            "layer": 7,
+            "physical_end": 9728,
+            "physical_start": 9216
+          },
+          {
+            "layer": 11,
+            "physical_end": 9216,
+            "physical_start": 8704
+          },
+          {
+            "layer": 11,
+            "physical_end": 9728,
+            "physical_start": 9216
+          },
+          {
+            "layer": 15,
+            "physical_end": 9216,
+            "physical_start": 8704
+          },
+          {
+            "layer": 15,
+            "physical_end": 9728,
+            "physical_start": 9216
+          },
+          {
+            "layer": 19,
+            "physical_end": 9216,
+            "physical_start": 8704
+          },
+          {
+            "layer": 19,
+            "physical_end": 9728,
+            "physical_start": 9216
+          },
+          {
+            "layer": 23,
+            "physical_end": 9216,
+            "physical_start": 8704
+          },
+          {
+            "layer": 23,
+            "physical_end": 9728,
+            "physical_start": 9216
+          },
+          {
+            "layer": 27,
+            "physical_end": 9216,
+            "physical_start": 8704
+          },
+          {
+            "layer": 27,
+            "physical_end": 9728,
+            "physical_start": 9216
+          },
+          {
+            "layer": 31,
+            "physical_end": 9216,
+            "physical_start": 8704
+          },
+          {
+            "layer": 31,
+            "physical_end": 9728,
+            "physical_start": 9216
+          }
+        ],
+        "reason": "unselected_old",
+        "retrieval_score": 0.0,
+        "token_end": 9486,
+        "token_start": 8991
+      },
+      {
+        "action": "spill_or_summary_only",
+        "chunk_id": "chunk_000020_9486_9849",
+        "kv_block_ids": [
+          18,
+          19,
+          42,
+          43,
+          66,
+          67,
+          90,
+          91,
+          114,
+          115,
+          138,
+          139,
+          162,
+          163,
+          186,
+          187
+        ],
+        "physical_ranges": [
+          {
+            "layer": 3,
+            "physical_end": 9728,
+            "physical_start": 9216
+          },
+          {
+            "layer": 3,
+            "physical_end": 10240,
+            "physical_start": 9728
+          },
+          {
+            "layer": 7,
+            "physical_end": 9728,
+            "physical_start": 9216
+          },
+          {
+            "layer": 7,
+            "physical_end": 10240,
+            "physical_start": 9728
+          },
+          {
+            "layer": 11,
+            "physical_end": 9728,
+            "physical_start": 9216
+          },
+          {
+            "layer": 11,
+            "physical_end": 10240,
+            "physical_start": 9728
+          },
+          {
+            "layer": 15,
+            "physical_end": 9728,
+            "physical_start": 9216
+          },
+          {
+            "layer": 15,
+            "physical_end": 10240,
+            "physical_start": 9728
+          },
+          {
+            "layer": 19,
+            "physical_end": 9728,
+            "physical_start": 9216
+          },
+          {
+            "layer": 19,
+            "physical_end": 10240,
+            "physical_start": 9728
+          },
+          {
+            "layer": 23,
+            "physical_end": 9728,
+            "physical_start": 9216
+          },
+          {
+            "layer": 23,
+            "physical_end": 10240,
+            "physical_start": 9728
+          },
+          {
+            "layer": 27,
+            "physical_end": 9728,
+            "physical_start": 9216
+          },
+          {
+            "layer": 27,
+            "physical_end": 10240,
+            "physical_start": 9728
+          },
+          {
+            "layer": 31,
+            "physical_end": 9728,
+            "physical_start": 9216
+          },
+          {
+            "layer": 31,
+            "physical_end": 10240,
+            "physical_start": 9728
+          }
+        ],
+        "reason": "unselected_old",
+        "retrieval_score": 0.0,
+        "token_end": 9849,
+        "token_start": 9486
+      }
+    ],
+    "recent_tokens": 2048,
+    "selected_chunk_ids": [
+      "chunk_000013_6021_6516",
+      "chunk_000018_8496_8991",
+      "chunk_000007_3024_3531",
+      "chunk_000005_2017_2526"
+    ],
+    "text_blocks": [
+      {
+        "chunk_id": "chunk_000001_0_512",
+        "entities": [
+          "FP8",
+          "MLP",
+          "INT4",
+          "INT8"
+        ],
+        "key_facts": [
+          "user: turn 1: record facts about FP8 KV cache memory budget for qfast long context.",
+          "assistant: turn 1: FP8 KV cache memory budget notes include selected old blocks, recent raw retention, physical KV ranges, and fallback policy.",
+          "user: turn 2: record facts about disk KV cache restore path for qfast long context.",
+          "assistant: turn 2: disk KV cache restore path notes include selected old blocks, recent raw retention, physical KV ranges, and fallback policy.",
+          "user: turn 3: record facts about MLP INT4 gate up fused decode for qfast long context.",
+          "assistant: turn 3: MLP INT4 gate up fused decode notes include selected old blocks, recent raw retention, physical KV ranges, and fallback policy.",
+          "user: turn 4: record facts about linear attention projection launch merge for qfast long context.",
+          "assistant: turn 4: linear attention projection launch merge notes include selected old blocks, recent raw retention, physical KV ranges, and fallback policy."
+        ],
+        "keywords": [
+          "kv",
+          "old",
+          "record",
+          "facts",
+          "qfast",
+          "long",
+          "context",
+          "include",
+          "selected",
+          "blocks",
+          "recent",
+          "raw",
+          "retention",
+          "physical",
+          "ranges",
+          "fallback"
+        ],
+        "kv_block_ids": [
+          0,
+          24,
+          48,
+          72,
+          96,
+          120,
+          144,
+          168
+        ],
+        "status": "spilled",
+        "summary": "user: turn 1: record facts about FP8 KV cache memory budget for qfast long context. assistant: turn 1: FP8 KV cache memory budget notes include selected old blocks, recent raw retention, physical KV ranges, and fallback policy. user: turn 2: record facts about disk KV cache restore path for qfast long context. assistant: turn 2: disk KV cache restore path...",
+        "time_range": [
+          1,
+          20
+        ],
+        "token_count": 512,
+        "token_end": 512,
+        "token_start": 0
+      },
+      {
+        "chunk_id": "chunk_000002_512_1010",
+        "entities": [
+          "FP8",
+          "MLP",
+          "INT4",
+          "INT8"
+        ],
+        "key_facts": [
+          "user: turn 11: record facts about FP8 KV cache memory budget for qfast long context.",
+          "assistant: turn 11: FP8 KV cache memory budget notes include selected old blocks, recent raw retention, physical KV ranges, and fallback policy.",
+          "user: turn 12: record facts about disk KV cache restore path for qfast long context.",
+          "assistant: turn 12: disk KV cache restore path notes include selected old blocks, recent raw retention, physical KV ranges, and fallback policy.",
+          "user: turn 13: record facts about MLP INT4 gate up fused decode for qfast long context.",
+          "assistant: turn 13: MLP INT4 gate up fused decode notes include selected old blocks, recent raw retention, physical KV ranges, and fallback policy.",
+          "user: turn 14: record facts about linear attention projection launch merge for qfast long context.",
+          "assistant: turn 14: linear attention projection launch merge notes include selected old blocks, recent raw retention, physical KV ranges, and fallback policy."
+        ],
+        "keywords": [
+          "kv",
+          "old",
+          "record",
+          "facts",
+          "qfast",
+          "long",
+          "context",
+          "include",
+          "selected",
+          "blocks",
+          "recent",
+          "raw",
+          "retention",
+          "physical",
+          "ranges",
+          "fallback"
+        ],
+        "kv_block_ids": [
+          1,
+          25,
+          49,
+          73,
+          97,
+          121,
+          145,
+          169
+        ],
+        "status": "spilled",
+        "summary": "user: turn 11: record facts about FP8 KV cache memory budget for qfast long context. assistant: turn 11: FP8 KV cache memory budget notes include selected old blocks, recent raw retention, physical KV ranges, and fallback policy. user: turn 12: record facts about disk KV cache restore path for qfast long context. assistant: turn 12: disk KV cache restore...",
+        "time_range": [
+          21,
+          39
+        ],
+        "token_count": 498,
+        "token_end": 1010,
+        "token_start": 512
+      },
+      {
+        "chunk_id": "chunk_000003_1010_1517",
+        "entities": [
+          "INT8",
+          "FP8",
+          "MLP",
+          "INT4"
+        ],
+        "key_facts": [
+          "assistant: turn 20: old KV INT8 quantization candidate notes include selected old blocks, recent raw retention, physical KV ranges, and fallback policy.",
+          "user: turn 21: record facts about FP8 KV cache memory budget for qfast long context.",
+          "assistant: turn 21: FP8 KV cache memory budget notes include selected old blocks, recent raw retention, physical KV ranges, and fallback policy.",
+          "user: turn 22: record facts about disk KV cache restore path for qfast long context.",
+          "assistant: turn 22: disk KV cache restore path notes include selected old blocks, recent raw retention, physical KV ranges, and fallback policy.",
+          "user: turn 23: record facts about MLP INT4 gate up fused decode for qfast long context.",
+          "assistant: turn 23: MLP INT4 gate up fused decode notes include selected old blocks, recent raw retention, physical KV ranges, and fallback policy.",
+          "user: turn 24: record facts about linear attention projection launch merge for qfast long context."
+        ],
+        "keywords": [
+          "kv",
+          "old",
+          "include",
+          "selected",
+          "blocks",
+          "recent",
+          "raw",
+          "retention",
+          "physical",
+          "ranges",
+          "fallback",
+          "policy",
+          "record",
+          "facts",
+          "qfast",
+          "long"
+        ],
+        "kv_block_ids": [
+          1,
+          2,
+          25,
+          26,
+          49,
+          50,
+          73,
+          74,
+          97,
+          98,
+          121,
+          122,
+          145,
+          146,
+          169,
+          170
+        ],
+        "status": "spilled",
+        "summary": "assistant: turn 20: old KV INT8 quantization candidate notes include selected old blocks, recent raw retention, physical KV ranges, and fallback policy. user: turn 21: record facts about FP8 KV cache memory budget for qfast long context. assistant: turn 21: FP8 KV cache memory budget notes include selected old blocks, recent raw retention, physical KV ran...",
+        "time_range": [
+          40,
+          58
+        ],
+        "token_count": 507,
+        "token_end": 1517,
+        "token_start": 1010
+      },
+      {
+        "chunk_id": "chunk_000004_1517_2017",
+        "entities": [
+          "INT8",
+          "FP8",
+          "MLP",
+          "INT4"
+        ],
+        "key_facts": [
+          "user: turn 30: record facts about old KV INT8 quantization candidate for qfast long context.",
+          "assistant: turn 30: old KV INT8 quantization candidate notes include selected old blocks, recent raw retention, physical KV ranges, and fallback policy.",
+          "user: turn 31: record facts about FP8 KV cache memory budget for qfast long context.",
+          "assistant: turn 31: FP8 KV cache memory budget notes include selected old blocks, recent raw retention, physical KV ranges, and fallback policy.",
+          "user: turn 32: record facts about disk KV cache restore path for qfast long context.",
+          "assistant: turn 32: disk KV cache restore path notes include selected old blocks, recent raw retention, physical KV ranges, and fallback policy.",
+          "user: turn 33: record facts about MLP INT4 gate up fused decode for qfast long context.",
+          "assistant: turn 33: MLP INT4 gate up fused decode notes include selected old blocks, recent raw retention, physical KV ranges, and fallback policy."
+        ],
+        "keywords": [
+          "kv",
+          "old",
+          "record",
+          "facts",
+          "qfast",
+          "long",
+          "context",
+          "include",
+          "selected",
+          "blocks",
+          "recent",
+          "raw",
+          "retention",
+          "physical",
+          "ranges",
+          "fallback"
+        ],
+        "kv_block_ids": [
+          2,
+          3,
+          26,
+          27,
+          50,
+          51,
+          74,
+          75,
+          98,
+          99,
+          122,
+          123,
+          146,
+          147,
+          170,
+          171
+        ],
+        "status": "mixed",
+        "summary": "user: turn 30: record facts about old KV INT8 quantization candidate for qfast long context. assistant: turn 30: old KV INT8 quantization candidate notes include selected old blocks, recent raw retention, physical KV ranges, and fallback policy. user: turn 31: record facts about FP8 KV cache memory budget for qfast long context. assistant: turn 31: FP8 KV...",
+        "time_range": [
+          59,
+          77
+        ],
+        "token_count": 500,
+        "token_end": 2017,
+        "token_start": 1517
+      },
+      {
+        "chunk_id": "chunk_000005_2017_2526",
+        "entities": [
+          "INT8",
+          "FP8",
+          "MLP",
+          "INT4"
+        ],
+        "key_facts": [
+          "assistant: turn 39: linear attention projection launch merge notes include selected old blocks, recent raw retention, physical KV ranges, and fallback policy.",
+          "user: turn 40: record facts about old KV INT8 quantization candidate for qfast long context.",
+          "assistant: turn 40: old KV INT8 quantization candidate notes include selected old blocks, recent raw retention, physical KV ranges, and fallback policy.",
+          "user: turn 41: record facts about FP8 KV cache memory budget for qfast long context.",
+          "assistant: turn 41: FP8 KV cache memory budget notes include selected old blocks, recent raw retention, physical KV ranges, and fallback policy.",
+          "user: turn 42: record facts about disk KV cache restore path for qfast long context.",
+          "assistant: turn 42: disk KV cache restore path notes include selected old blocks, recent raw retention, physical KV ranges, and fallback policy.",
+          "user: turn 43: record facts about MLP INT4 gate up fused decode for qfast long context."
+        ],
+        "keywords": [
+          "kv",
+          "old",
+          "include",
+          "selected",
+          "blocks",
+          "recent",
+          "raw",
+          "retention",
+          "physical",
+          "ranges",
+          "fallback",
+          "policy",
+          "record",
+          "facts",
+          "qfast",
+          "long"
+        ],
+        "kv_block_ids": [
+          3,
+          4,
+          27,
+          28,
+          51,
+          52,
+          75,
+          76,
+          99,
+          100,
+          123,
+          124,
+          147,
+          148,
+          171,
+          172
+        ],
+        "status": "quantized_candidate",
+        "summary": "assistant: turn 39: linear attention projection launch merge notes include selected old blocks, recent raw retention, physical KV ranges, and fallback policy. user: turn 40: record facts about old KV INT8 quantization candidate for qfast long context. assistant: turn 40: old KV INT8 quantization candidate notes include selected old blocks, recent raw rete...",
+        "time_range": [
+          78,
+          96
+        ],
+        "token_count": 509,
+        "token_end": 2526,
+        "token_start": 2017
+      },
+      {
+        "chunk_id": "chunk_000006_2526_3024",
+        "entities": [
+          "INT8",
+          "FP8",
+          "MLP",
+          "INT4"
+        ],
+        "key_facts": [
+          "user: turn 49: record facts about linear attention projection launch merge for qfast long context.",
+          "assistant: turn 49: linear attention projection launch merge notes include selected old blocks, recent raw retention, physical KV ranges, and fallback policy.",
+          "user: turn 50: record facts about old KV INT8 quantization candidate for qfast long context.",
+          "assistant: turn 50: old KV INT8 quantization candidate notes include selected old blocks, recent raw retention, physical KV ranges, and fallback policy.",
+          "user: turn 51: record facts about FP8 KV cache memory budget for qfast long context.",
+          "assistant: turn 51: FP8 KV cache memory budget notes include selected old blocks, recent raw retention, physical KV ranges, and fallback policy.",
+          "user: turn 52: record facts about disk KV cache restore path for qfast long context.",
+          "assistant: turn 52: disk KV cache restore path notes include selected old blocks, recent raw retention, physical KV ranges, and fallback policy."
+        ],
+        "keywords": [
+          "kv",
+          "old",
+          "record",
+          "facts",
+          "qfast",
+          "long",
+          "context",
+          "include",
+          "selected",
+          "blocks",
+          "recent",
+          "raw",
+          "retention",
+          "physical",
+          "ranges",
+          "fallback"
+        ],
+        "kv_block_ids": [
+          4,
+          5,
+          28,
+          29,
+          52,
+          53,
+          76,
+          77,
+          100,
+          101,
+          124,
+          125,
+          148,
+          149,
+          172,
+          173
+        ],
+        "status": "quantized_candidate",
+        "summary": "user: turn 49: record facts about linear attention projection launch merge for qfast long context. assistant: turn 49: linear attention projection launch merge notes include selected old blocks, recent raw retention, physical KV ranges, and fallback policy. user: turn 50: record facts about old KV INT8 quantization candidate for qfast long context. assist...",
+        "time_range": [
+          97,
+          115
+        ],
+        "token_count": 498,
+        "token_end": 3024,
+        "token_start": 2526
+      },
+      {
+        "chunk_id": "chunk_000007_3024_3531",
+        "entities": [
+          "MLP",
+          "INT4",
+          "INT8",
+          "FP8"
+        ],
+        "key_facts": [
+          "assistant: turn 58: MLP INT4 gate up fused decode notes include selected old blocks, recent raw retention, physical KV ranges, and fallback policy.",
+          "user: turn 59: record facts about linear attention projection launch merge for qfast long context.",
+          "assistant: turn 59: linear attention projection launch merge notes include selected old blocks, recent raw retention, physical KV ranges, and fallback policy.",
+          "user: turn 60: record facts about old KV INT8 quantization candidate for qfast long context.",
+          "assistant: turn 60: old KV INT8 quantization candidate notes include selected old blocks, recent raw retention, physical KV ranges, and fallback policy.",
+          "user: turn 61: record facts about FP8 KV cache memory budget for qfast long context.",
+          "assistant: turn 61: FP8 KV cache memory budget notes include selected old blocks, recent raw retention, physical KV ranges, and fallback policy.",
+          "user: turn 62: record facts about disk KV cache restore path for qfast long context."
+        ],
+        "keywords": [
+          "kv",
+          "old",
+          "include",
+          "selected",
+          "blocks",
+          "recent",
+          "raw",
+          "retention",
+          "physical",
+          "ranges",
+          "fallback",
+          "policy",
+          "record",
+          "facts",
+          "qfast",
+          "long"
+        ],
+        "kv_block_ids": [
+          5,
+          6,
+          29,
+          30,
+          53,
+          54,
+          77,
+          78,
+          101,
+          102,
+          125,
+          126,
+          149,
+          150,
+          173,
+          174
+        ],
+        "status": "quantized_candidate",
+        "summary": "assistant: turn 58: MLP INT4 gate up fused decode notes include selected old blocks, recent raw retention, physical KV ranges, and fallback policy. user: turn 59: record facts about linear attention projection launch merge for qfast long context. assistant: turn 59: linear attention projection launch merge notes include selected old blocks, recent raw ret...",
+        "time_range": [
+          116,
+          134
+        ],
+        "token_count": 507,
+        "token_end": 3531,
+        "token_start": 3024
+      },
+      {
+        "chunk_id": "chunk_000008_3531_4031",
+        "entities": [
+          "MLP",
+          "INT4",
+          "INT8",
+          "FP8"
+        ],
+        "key_facts": [
+          "user: turn 68: record facts about MLP INT4 gate up fused decode for qfast long context.",
+          "assistant: turn 68: MLP INT4 gate up fused decode notes include selected old blocks, recent raw retention, physical KV ranges, and fallback policy.",
+          "user: turn 69: record facts about linear attention projection launch merge for qfast long context.",
+          "assistant: turn 69: linear attention projection launch merge notes include selected old blocks, recent raw retention, physical KV ranges, and fallback policy.",
+          "user: turn 70: record facts about old KV INT8 quantization candidate for qfast long context.",
+          "assistant: turn 70: old KV INT8 quantization candidate notes include selected old blocks, recent raw retention, physical KV ranges, and fallback policy.",
+          "user: turn 71: record facts about FP8 KV cache memory budget for qfast long context.",
+          "assistant: turn 71: FP8 KV cache memory budget notes include selected old blocks, recent raw retention, physical KV ranges, and fallback policy."
+        ],
+        "keywords": [
+          "kv",
+          "old",
+          "record",
+          "facts",
+          "qfast",
+          "long",
+          "context",
+          "include",
+          "selected",
+          "blocks",
+          "recent",
+          "raw",
+          "retention",
+          "physical",
+          "ranges",
+          "fallback"
+        ],
+        "kv_block_ids": [
+          6,
+          7,
+          30,
+          31,
+          54,
+          55,
+          78,
+          79,
+          102,
+          103,
+          126,
+          127,
+          150,
+          151,
+          174,
+          175
+        ],
+        "status": "mixed",
+        "summary": "user: turn 68: record facts about MLP INT4 gate up fused decode for qfast long context. assistant: turn 68: MLP INT4 gate up fused decode notes include selected old blocks, recent raw retention, physical KV ranges, and fallback policy. user: turn 69: record facts about linear attention projection launch merge for qfast long context. assistant: turn 69: li...",
+        "time_range": [
+          135,
+          153
+        ],
+        "token_count": 500,
+        "token_end": 4031,
+        "token_start": 3531
+      },
+      {
+        "chunk_id": "chunk_000009_4031_4540",
+        "entities": [
+          "MLP",
+          "INT4",
+          "INT8",
+          "FP8"
+        ],
+        "key_facts": [
+          "assistant: turn 77: disk KV cache restore path notes include selected old blocks, recent raw retention, physical KV ranges, and fallback policy.",
+          "user: turn 78: record facts about MLP INT4 gate up fused decode for qfast long context.",
+          "assistant: turn 78: MLP INT4 gate up fused decode notes include selected old blocks, recent raw retention, physical KV ranges, and fallback policy.",
+          "user: turn 79: record facts about linear attention projection launch merge for qfast long context.",
+          "assistant: turn 79: linear attention projection launch merge notes include selected old blocks, recent raw retention, physical KV ranges, and fallback policy.",
+          "user: turn 80: record facts about old KV INT8 quantization candidate for qfast long context.",
+          "assistant: turn 80: old KV INT8 quantization candidate notes include selected old blocks, recent raw retention, physical KV ranges, and fallback policy.",
+          "user: turn 81: record facts about FP8 KV cache memory budget for qfast long context."
+        ],
+        "keywords": [
+          "kv",
+          "old",
+          "include",
+          "selected",
+          "blocks",
+          "recent",
+          "raw",
+          "retention",
+          "physical",
+          "ranges",
+          "fallback",
+          "policy",
+          "record",
+          "facts",
+          "qfast",
+          "long"
+        ],
+        "kv_block_ids": [
+          7,
+          8,
+          31,
+          32,
+          55,
+          56,
+          79,
+          80,
+          103,
+          104,
+          127,
+          128,
+          151,
+          152,
+          175,
+          176
+        ],
+        "status": "spilled",
+        "summary": "assistant: turn 77: disk KV cache restore path notes include selected old blocks, recent raw retention, physical KV ranges, and fallback policy. user: turn 78: record facts about MLP INT4 gate up fused decode for qfast long context. assistant: turn 78: MLP INT4 gate up fused decode notes include selected old blocks, recent raw retention, physical KV range...",
+        "time_range": [
+          154,
+          172
+        ],
+        "token_count": 509,
+        "token_end": 4540,
+        "token_start": 4031
+      },
+      {
+        "chunk_id": "chunk_000010_4540_5039",
+        "entities": [
+          "MLP",
+          "INT4",
+          "INT8",
+          "FP8"
+        ],
+        "key_facts": [
+          "user: turn 87: record facts about disk KV cache restore path for qfast long context.",
+          "assistant: turn 87: disk KV cache restore path notes include selected old blocks, recent raw retention, physical KV ranges, and fallback policy.",
+          "user: turn 88: record facts about MLP INT4 gate up fused decode for qfast long context.",
+          "assistant: turn 88: MLP INT4 gate up fused decode notes include selected old blocks, recent raw retention, physical KV ranges, and fallback policy.",
+          "user: turn 89: record facts about linear attention projection launch merge for qfast long context.",
+          "assistant: turn 89: linear attention projection launch merge notes include selected old blocks, recent raw retention, physical KV ranges, and fallback policy.",
+          "user: turn 90: record facts about old KV INT8 quantization candidate for qfast long context.",
+          "assistant: turn 90: old KV INT8 quantization candidate notes include selected old blocks, recent raw retention, physical KV ranges, and fallback policy."
+        ],
+        "keywords": [
+          "kv",
+          "old",
+          "record",
+          "facts",
+          "qfast",
+          "long",
+          "context",
+          "include",
+          "selected",
+          "blocks",
+          "recent",
+          "raw",
+          "retention",
+          "physical",
+          "ranges",
+          "fallback"
+        ],
+        "kv_block_ids": [
+          8,
+          9,
+          32,
+          33,
+          56,
+          57,
+          80,
+          81,
+          104,
+          105,
+          128,
+          129,
+          152,
+          153,
+          176,
+          177
+        ],
+        "status": "spilled",
+        "summary": "user: turn 87: record facts about disk KV cache restore path for qfast long context. assistant: turn 87: disk KV cache restore path notes include selected old blocks, recent raw retention, physical KV ranges, and fallback policy. user: turn 88: record facts about MLP INT4 gate up fused decode for qfast long context. assistant: turn 88: MLP INT4 gate up fu...",
+        "time_range": [
+          173,
+          191
+        ],
+        "token_count": 499,
+        "token_end": 5039,
+        "token_start": 4540
+      },
+      {
+        "chunk_id": "chunk_000011_5039_5526",
+        "entities": [
+          "FP8",
+          "MLP",
+          "INT4",
+          "INT8"
+        ],
+        "key_facts": [
+          "assistant: turn 96: FP8 KV cache memory budget notes include selected old blocks, recent raw retention, physical KV ranges, and fallback policy.",
+          "user: turn 97: record facts about disk KV cache restore path for qfast long context.",
+          "assistant: turn 97: disk KV cache restore path notes include selected old blocks, recent raw retention, physical KV ranges, and fallback policy.",
+          "user: turn 98: record facts about MLP INT4 gate up fused decode for qfast long context.",
+          "assistant: turn 98: MLP INT4 gate up fused decode notes include selected old blocks, recent raw retention, physical KV ranges, and fallback policy.",
+          "user: turn 99: record facts about linear attention projection launch merge for qfast long context.",
+          "assistant: turn 99: linear attention projection launch merge notes include selected old blocks, recent raw retention, physical KV ranges, and fallback policy.",
+          "user: turn 100: record facts about old KV INT8 quantization candidate for qfast long context."
+        ],
+        "keywords": [
+          "kv",
+          "old",
+          "include",
+          "selected",
+          "blocks",
+          "recent",
+          "raw",
+          "retention",
+          "physical",
+          "ranges",
+          "fallback",
+          "policy",
+          "record",
+          "facts",
+          "qfast",
+          "long"
+        ],
+        "kv_block_ids": [
+          9,
+          10,
+          33,
+          34,
+          57,
+          58,
+          81,
+          82,
+          105,
+          106,
+          129,
+          130,
+          153,
+          154,
+          177,
+          178
+        ],
+        "status": "spilled",
+        "summary": "assistant: turn 96: FP8 KV cache memory budget notes include selected old blocks, recent raw retention, physical KV ranges, and fallback policy. user: turn 97: record facts about disk KV cache restore path for qfast long context. assistant: turn 97: disk KV cache restore path notes include selected old blocks, recent raw retention, physical KV ranges, and...",
+        "time_range": [
+          192,
+          209
+        ],
+        "token_count": 487,
+        "token_end": 5526,
+        "token_start": 5039
+      },
+      {
+        "chunk_id": "chunk_000012_5526_6021",
+        "entities": [
+          "INT8",
+          "FP8",
+          "MLP",
+          "INT4"
+        ],
+        "key_facts": [
+          "assistant: turn 105: old KV INT8 quantization candidate notes include selected old blocks, recent raw retention, physical KV ranges, and fallback policy.",
+          "user: turn 106: record facts about FP8 KV cache memory budget for qfast long context.",
+          "assistant: turn 106: FP8 KV cache memory budget notes include selected old blocks, recent raw retention, physical KV ranges, and fallback policy.",
+          "user: turn 107: record facts about disk KV cache restore path for qfast long context.",
+          "assistant: turn 107: disk KV cache restore path notes include selected old blocks, recent raw retention, physical KV ranges, and fallback policy.",
+          "user: turn 108: record facts about MLP INT4 gate up fused decode for qfast long context.",
+          "assistant: turn 108: MLP INT4 gate up fused decode notes include selected old blocks, recent raw retention, physical KV ranges, and fallback policy.",
+          "user: turn 109: record facts about linear attention projection launch merge for qfast long context."
+        ],
+        "keywords": [
+          "kv",
+          "old",
+          "include",
+          "selected",
+          "blocks",
+          "recent",
+          "raw",
+          "retention",
+          "physical",
+          "ranges",
+          "fallback",
+          "policy",
+          "record",
+          "facts",
+          "qfast",
+          "long"
+        ],
+        "kv_block_ids": [
+          10,
+          11,
+          34,
+          35,
+          58,
+          59,
+          82,
+          83,
+          106,
+          107,
+          130,
+          131,
+          154,
+          155,
+          178,
+          179
+        ],
+        "status": "mixed",
+        "summary": "assistant: turn 105: old KV INT8 quantization candidate notes include selected old blocks, recent raw retention, physical KV ranges, and fallback policy. user: turn 106: record facts about FP8 KV cache memory budget for qfast long context. assistant: turn 106: FP8 KV cache memory budget notes include selected old blocks, recent raw retention, physical KV...",
+        "time_range": [
+          210,
+          227
+        ],
+        "token_count": 495,
+        "token_end": 6021,
+        "token_start": 5526
+      },
+      {
+        "chunk_id": "chunk_000013_6021_6516",
+        "entities": [
+          "INT8",
+          "FP8",
+          "MLP",
+          "INT4"
+        ],
+        "key_facts": [
+          "assistant: turn 114: linear attention projection launch merge notes include selected old blocks, recent raw retention, physical KV ranges, and fallback policy.",
+          "user: turn 115: record facts about old KV INT8 quantization candidate for qfast long context.",
+          "assistant: turn 115: old KV INT8 quantization candidate notes include selected old blocks, recent raw retention, physical KV ranges, and fallback policy.",
+          "user: turn 116: record facts about FP8 KV cache memory budget for qfast long context.",
+          "assistant: turn 116: FP8 KV cache memory budget notes include selected old blocks, recent raw retention, physical KV ranges, and fallback policy.",
+          "user: turn 117: record facts about disk KV cache restore path for qfast long context.",
+          "assistant: turn 117: disk KV cache restore path notes include selected old blocks, recent raw retention, physical KV ranges, and fallback policy.",
+          "user: turn 118: record facts about MLP INT4 gate up fused decode for qfast long context."
+        ],
+        "keywords": [
+          "kv",
+          "old",
+          "include",
+          "selected",
+          "blocks",
+          "recent",
+          "raw",
+          "retention",
+          "physical",
+          "ranges",
+          "fallback",
+          "policy",
+          "record",
+          "facts",
+          "qfast",
+          "long"
+        ],
+        "kv_block_ids": [
+          11,
+          12,
+          35,
+          36,
+          59,
+          60,
+          83,
+          84,
+          107,
+          108,
+          131,
+          132,
+          155,
+          156,
+          179,
+          180
+        ],
+        "status": "quantized_candidate",
+        "summary": "assistant: turn 114: linear attention projection launch merge notes include selected old blocks, recent raw retention, physical KV ranges, and fallback policy. user: turn 115: record facts about old KV INT8 quantization candidate for qfast long context. assistant: turn 115: old KV INT8 quantization candidate notes include selected old blocks, recent raw r...",
+        "time_range": [
+          228,
+          245
+        ],
+        "token_count": 495,
+        "token_end": 6516,
+        "token_start": 6021
+      },
+      {
+        "chunk_id": "chunk_000014_6516_7011",
+        "entities": [
+          "MLP",
+          "INT4",
+          "INT8",
+          "FP8"
+        ],
+        "key_facts": [
+          "assistant: turn 123: MLP INT4 gate up fused decode notes include selected old blocks, recent raw retention, physical KV ranges, and fallback policy.",
+          "user: turn 124: record facts about linear attention projection launch merge for qfast long context.",
+          "assistant: turn 124: linear attention projection launch merge notes include selected old blocks, recent raw retention, physical KV ranges, and fallback policy.",
+          "user: turn 125: record facts about old KV INT8 quantization candidate for qfast long context.",
+          "assistant: turn 125: old KV INT8 quantization candidate notes include selected old blocks, recent raw retention, physical KV ranges, and fallback policy.",
+          "user: turn 126: record facts about FP8 KV cache memory budget for qfast long context.",
+          "assistant: turn 126: FP8 KV cache memory budget notes include selected old blocks, recent raw retention, physical KV ranges, and fallback policy.",
+          "user: turn 127: record facts about disk KV cache restore path for qfast long context."
+        ],
+        "keywords": [
+          "kv",
+          "old",
+          "include",
+          "selected",
+          "blocks",
+          "recent",
+          "raw",
+          "retention",
+          "physical",
+          "ranges",
+          "fallback",
+          "policy",
+          "record",
+          "facts",
+          "qfast",
+          "long"
+        ],
+        "kv_block_ids": [
+          12,
+          13,
+          36,
+          37,
+          60,
+          61,
+          84,
+          85,
+          108,
+          109,
+          132,
+          133,
+          156,
+          157,
+          180,
+          181
+        ],
+        "status": "mixed",
+        "summary": "assistant: turn 123: MLP INT4 gate up fused decode notes include selected old blocks, recent raw retention, physical KV ranges, and fallback policy. user: turn 124: record facts about linear attention projection launch merge for qfast long context. assistant: turn 124: linear attention projection launch merge notes include selected old blocks, recent raw...",
+        "time_range": [
+          246,
+          263
+        ],
+        "token_count": 495,
+        "token_end": 7011,
+        "token_start": 6516
+      },
+      {
+        "chunk_id": "chunk_000015_7011_7507",
+        "entities": [
+          "MLP",
+          "INT4",
+          "INT8",
+          "FP8"
+        ],
+        "key_facts": [
+          "assistant: turn 132: disk KV cache restore path notes include selected old blocks, recent raw retention, physical KV ranges, and fallback policy.",
+          "user: turn 133: record facts about MLP INT4 gate up fused decode for qfast long context.",
+          "assistant: turn 133: MLP INT4 gate up fused decode notes include selected old blocks, recent raw retention, physical KV ranges, and fallback policy.",
+          "user: turn 134: record facts about linear attention projection launch merge for qfast long context.",
+          "assistant: turn 134: linear attention projection launch merge notes include selected old blocks, recent raw retention, physical KV ranges, and fallback policy.",
+          "user: turn 135: record facts about old KV INT8 quantization candidate for qfast long context.",
+          "assistant: turn 135: old KV INT8 quantization candidate notes include selected old blocks, recent raw retention, physical KV ranges, and fallback policy.",
+          "user: turn 136: record facts about FP8 KV cache memory budget for qfast long context."
+        ],
+        "keywords": [
+          "kv",
+          "old",
+          "include",
+          "selected",
+          "blocks",
+          "recent",
+          "raw",
+          "retention",
+          "physical",
+          "ranges",
+          "fallback",
+          "policy",
+          "record",
+          "facts",
+          "qfast",
+          "long"
+        ],
+        "kv_block_ids": [
+          13,
+          14,
+          37,
+          38,
+          61,
+          62,
+          85,
+          86,
+          109,
+          110,
+          133,
+          134,
+          157,
+          158,
+          181,
+          182
+        ],
+        "status": "spilled",
+        "summary": "assistant: turn 132: disk KV cache restore path notes include selected old blocks, recent raw retention, physical KV ranges, and fallback policy. user: turn 133: record facts about MLP INT4 gate up fused decode for qfast long context. assistant: turn 133: MLP INT4 gate up fused decode notes include selected old blocks, recent raw retention, physical KV ra...",
+        "time_range": [
+          264,
+          281
+        ],
+        "token_count": 496,
+        "token_end": 7507,
+        "token_start": 7011
+      },
+      {
+        "chunk_id": "chunk_000016_7507_8001",
+        "entities": [
+          "FP8",
+          "MLP",
+          "INT4",
+          "INT8"
+        ],
+        "key_facts": [
+          "assistant: turn 141: FP8 KV cache memory budget notes include selected old blocks, recent raw retention, physical KV ranges, and fallback policy.",
+          "user: turn 142: record facts about disk KV cache restore path for qfast long context.",
+          "assistant: turn 142: disk KV cache restore path notes include selected old blocks, recent raw retention, physical KV ranges, and fallback policy.",
+          "user: turn 143: record facts about MLP INT4 gate up fused decode for qfast long context.",
+          "assistant: turn 143: MLP INT4 gate up fused decode notes include selected old blocks, recent raw retention, physical KV ranges, and fallback policy.",
+          "user: turn 144: record facts about linear attention projection launch merge for qfast long context.",
+          "assistant: turn 144: linear attention projection launch merge notes include selected old blocks, recent raw retention, physical KV ranges, and fallback policy.",
+          "user: turn 145: record facts about old KV INT8 quantization candidate for qfast long context."
+        ],
+        "keywords": [
+          "kv",
+          "old",
+          "include",
+          "selected",
+          "blocks",
+          "recent",
+          "raw",
+          "retention",
+          "physical",
+          "ranges",
+          "fallback",
+          "policy",
+          "record",
+          "facts",
+          "qfast",
+          "long"
+        ],
+        "kv_block_ids": [
+          14,
+          15,
+          38,
+          39,
+          62,
+          63,
+          86,
+          87,
+          110,
+          111,
+          134,
+          135,
+          158,
+          159,
+          182,
+          183
+        ],
+        "status": "spilled",
+        "summary": "assistant: turn 141: FP8 KV cache memory budget notes include selected old blocks, recent raw retention, physical KV ranges, and fallback policy. user: turn 142: record facts about disk KV cache restore path for qfast long context. assistant: turn 142: disk KV cache restore path notes include selected old blocks, recent raw retention, physical KV ranges,...",
+        "time_range": [
+          282,
+          299
+        ],
+        "token_count": 494,
+        "token_end": 8001,
+        "token_start": 7507
+      },
+      {
+        "chunk_id": "chunk_000017_8001_8496",
+        "entities": [
+          "INT8",
+          "FP8",
+          "MLP",
+          "INT4"
+        ],
+        "key_facts": [
+          "assistant: turn 150: old KV INT8 quantization candidate notes include selected old blocks, recent raw retention, physical KV ranges, and fallback policy.",
+          "user: turn 151: record facts about FP8 KV cache memory budget for qfast long context.",
+          "assistant: turn 151: FP8 KV cache memory budget notes include selected old blocks, recent raw retention, physical KV ranges, and fallback policy.",
+          "user: turn 152: record facts about disk KV cache restore path for qfast long context.",
+          "assistant: turn 152: disk KV cache restore path notes include selected old blocks, recent raw retention, physical KV ranges, and fallback policy.",
+          "user: turn 153: record facts about MLP INT4 gate up fused decode for qfast long context.",
+          "assistant: turn 153: MLP INT4 gate up fused decode notes include selected old blocks, recent raw retention, physical KV ranges, and fallback policy.",
+          "user: turn 154: record facts about linear attention projection launch merge for qfast long context."
+        ],
+        "keywords": [
+          "kv",
+          "old",
+          "include",
+          "selected",
+          "blocks",
+          "recent",
+          "raw",
+          "retention",
+          "physical",
+          "ranges",
+          "fallback",
+          "policy",
+          "record",
+          "facts",
+          "qfast",
+          "long"
+        ],
+        "kv_block_ids": [
+          15,
+          16,
+          39,
+          40,
+          63,
+          64,
+          87,
+          88,
+          111,
+          112,
+          135,
+          136,
+          159,
+          160,
+          183,
+          184
+        ],
+        "status": "mixed",
+        "summary": "assistant: turn 150: old KV INT8 quantization candidate notes include selected old blocks, recent raw retention, physical KV ranges, and fallback policy. user: turn 151: record facts about FP8 KV cache memory budget for qfast long context. assistant: turn 151: FP8 KV cache memory budget notes include selected old blocks, recent raw retention, physical KV...",
+        "time_range": [
+          300,
+          317
+        ],
+        "token_count": 495,
+        "token_end": 8496,
+        "token_start": 8001
+      },
+      {
+        "chunk_id": "chunk_000018_8496_8991",
+        "entities": [
+          "INT8",
+          "FP8",
+          "MLP",
+          "INT4"
+        ],
+        "key_facts": [
+          "assistant: turn 159: linear attention projection launch merge notes include selected old blocks, recent raw retention, physical KV ranges, and fallback policy.",
+          "user: turn 160: record facts about old KV INT8 quantization candidate for qfast long context.",
+          "assistant: turn 160: old KV INT8 quantization candidate notes include selected old blocks, recent raw retention, physical KV ranges, and fallback policy.",
+          "user: turn 161: record facts about FP8 KV cache memory budget for qfast long context.",
+          "assistant: turn 161: FP8 KV cache memory budget notes include selected old blocks, recent raw retention, physical KV ranges, and fallback policy.",
+          "user: turn 162: record facts about disk KV cache restore path for qfast long context.",
+          "assistant: turn 162: disk KV cache restore path notes include selected old blocks, recent raw retention, physical KV ranges, and fallback policy.",
+          "user: turn 163: record facts about MLP INT4 gate up fused decode for qfast long context."
+        ],
+        "keywords": [
+          "kv",
+          "old",
+          "include",
+          "selected",
+          "blocks",
+          "recent",
+          "raw",
+          "retention",
+          "physical",
+          "ranges",
+          "fallback",
+          "policy",
+          "record",
+          "facts",
+          "qfast",
+          "long"
+        ],
+        "kv_block_ids": [
+          16,
+          17,
+          40,
+          41,
+          64,
+          65,
+          88,
+          89,
+          112,
+          113,
+          136,
+          137,
+          160,
+          161,
+          184,
+          185
+        ],
+        "status": "quantized_candidate",
+        "summary": "assistant: turn 159: linear attention projection launch merge notes include selected old blocks, recent raw retention, physical KV ranges, and fallback policy. user: turn 160: record facts about old KV INT8 quantization candidate for qfast long context. assistant: turn 160: old KV INT8 quantization candidate notes include selected old blocks, recent raw r...",
+        "time_range": [
+          318,
+          335
+        ],
+        "token_count": 495,
+        "token_end": 8991,
+        "token_start": 8496
+      },
+      {
+        "chunk_id": "chunk_000019_8991_9486",
+        "entities": [
+          "MLP",
+          "INT4",
+          "INT8",
+          "FP8"
+        ],
+        "key_facts": [
+          "assistant: turn 168: MLP INT4 gate up fused decode notes include selected old blocks, recent raw retention, physical KV ranges, and fallback policy.",
+          "user: turn 169: record facts about linear attention projection launch merge for qfast long context.",
+          "assistant: turn 169: linear attention projection launch merge notes include selected old blocks, recent raw retention, physical KV ranges, and fallback policy.",
+          "user: turn 170: record facts about old KV INT8 quantization candidate for qfast long context.",
+          "assistant: turn 170: old KV INT8 quantization candidate notes include selected old blocks, recent raw retention, physical KV ranges, and fallback policy.",
+          "user: turn 171: record facts about FP8 KV cache memory budget for qfast long context.",
+          "assistant: turn 171: FP8 KV cache memory budget notes include selected old blocks, recent raw retention, physical KV ranges, and fallback policy.",
+          "user: turn 172: record facts about disk KV cache restore path for qfast long context."
+        ],
+        "keywords": [
+          "kv",
+          "old",
+          "include",
+          "selected",
+          "blocks",
+          "recent",
+          "raw",
+          "retention",
+          "physical",
+          "ranges",
+          "fallback",
+          "policy",
+          "record",
+          "facts",
+          "qfast",
+          "long"
+        ],
+        "kv_block_ids": [
+          17,
+          18,
+          41,
+          42,
+          65,
+          66,
+          89,
+          90,
+          113,
+          114,
+          137,
+          138,
+          161,
+          162,
+          185,
+          186
+        ],
+        "status": "mixed",
+        "summary": "assistant: turn 168: MLP INT4 gate up fused decode notes include selected old blocks, recent raw retention, physical KV ranges, and fallback policy. user: turn 169: record facts about linear attention projection launch merge for qfast long context. assistant: turn 169: linear attention projection launch merge notes include selected old blocks, recent raw...",
+        "time_range": [
+          336,
+          353
+        ],
+        "token_count": 495,
+        "token_end": 9486,
+        "token_start": 8991
+      },
+      {
+        "chunk_id": "chunk_000020_9486_9849",
+        "entities": [
+          "MLP",
+          "INT4",
+          "INT8",
+          "FP8"
+        ],
+        "key_facts": [
+          "assistant: turn 177: disk KV cache restore path notes include selected old blocks, recent raw retention, physical KV ranges, and fallback policy.",
+          "user: turn 178: record facts about MLP INT4 gate up fused decode for qfast long context.",
+          "assistant: turn 178: MLP INT4 gate up fused decode notes include selected old blocks, recent raw retention, physical KV ranges, and fallback policy.",
+          "user: turn 179: record facts about linear attention projection launch merge for qfast long context.",
+          "assistant: turn 179: linear attention projection launch merge notes include selected old blocks, recent raw retention, physical KV ranges, and fallback policy.",
+          "user: turn 180: record facts about old KV INT8 quantization candidate for qfast long context.",
+          "assistant: turn 180: old KV INT8 quantization candidate notes include selected old blocks, recent raw retention, physical KV ranges, and fallback policy.",
+          "user: turn 181: record facts about FP8 KV cache memory budget for qfast long context."
+        ],
+        "keywords": [
+          "kv",
+          "old",
+          "include",
+          "selected",
+          "blocks",
+          "recent",
+          "raw",
+          "retention",
+          "physical",
+          "ranges",
+          "fallback",
+          "policy",
+          "record",
+          "facts",
+          "qfast",
+          "long"
+        ],
+        "kv_block_ids": [
+          18,
+          19,
+          42,
+          43,
+          66,
+          67,
+          90,
+          91,
+          114,
+          115,
+          138,
+          139,
+          162,
+          163,
+          186,
+          187
+        ],
+        "status": "mixed",
+        "summary": "assistant: turn 177: disk KV cache restore path notes include selected old blocks, recent raw retention, physical KV ranges, and fallback policy. user: turn 178: record facts about MLP INT4 gate up fused decode for qfast long context. assistant: turn 178: MLP INT4 gate up fused decode notes include selected old blocks, recent raw retention, physical KV ra...",
+        "time_range": [
+          354,
+          366
+        ],
+        "token_count": 363,
+        "token_end": 9849,
+        "token_start": 9486
+      }
+    ],
+    "total_logical_tokens": 11897
+  },
+  "query": "Should selected old KV blocks use INT8 quantization or disk KV cache?",
+  "recent_tokens": 2048,
+  "retrieved": [
+    {
+      "chunk_id": "chunk_000013_6021_6516",
+      "keywords": [
+        "kv",
+        "old",
+        "include",
+        "selected",
+        "blocks",
+        "recent",
+        "raw",
+        "retention",
+        "physical",
+        "ranges",
+        "fallback",
+        "policy"
+      ],
+      "score": 0.17100883762426378,
+      "summary": "assistant: turn 114: linear attention projection launch merge notes include selected old blocks, recent raw retention, physical KV ranges, and fallback policy. user: turn 115: record facts about old KV INT8 quantization candidate for qfast long context. assistant: turn 115: old KV INT8 quantization candidate notes include selected old blocks, recent raw r...",
+      "token_end": 6516,
+      "token_start": 6021
+    },
+    {
+      "chunk_id": "chunk_000018_8496_8991",
+      "keywords": [
+        "kv",
+        "old",
+        "include",
+        "selected",
+        "blocks",
+        "recent",
+        "raw",
+        "retention",
+        "physical",
+        "ranges",
+        "fallback",
+        "policy"
+      ],
+      "score": 0.17100883762426378,
+      "summary": "assistant: turn 159: linear attention projection launch merge notes include selected old blocks, recent raw retention, physical KV ranges, and fallback policy. user: turn 160: record facts about old KV INT8 quantization candidate for qfast long context. assistant: turn 160: old KV INT8 quantization candidate notes include selected old blocks, recent raw r...",
+      "token_end": 8991,
+      "token_start": 8496
+    },
+    {
+      "chunk_id": "chunk_000007_3024_3531",
+      "keywords": [
+        "kv",
+        "old",
+        "include",
+        "selected",
+        "blocks",
+        "recent",
+        "raw",
+        "retention",
+        "physical",
+        "ranges",
+        "fallback",
+        "policy"
+      ],
+      "score": 0.17043622983752812,
+      "summary": "assistant: turn 58: MLP INT4 gate up fused decode notes include selected old blocks, recent raw retention, physical KV ranges, and fallback policy. user: turn 59: record facts about linear attention projection launch merge for qfast long context. assistant: turn 59: linear attention projection launch merge notes include selected old blocks, recent raw ret...",
+      "token_end": 3531,
+      "token_start": 3024
+    },
+    {
+      "chunk_id": "chunk_000005_2017_2526",
+      "keywords": [
+        "kv",
+        "old",
+        "include",
+        "selected",
+        "blocks",
+        "recent",
+        "raw",
+        "retention",
+        "physical",
+        "ranges",
+        "fallback",
+        "policy"
+      ],
+      "score": 0.1703432215358116,
+      "summary": "assistant: turn 39: linear attention projection launch merge notes include selected old blocks, recent raw retention, physical KV ranges, and fallback policy. user: turn 40: record facts about old KV INT8 quantization candidate for qfast long context. assistant: turn 40: old KV INT8 quantization candidate notes include selected old blocks, recent raw rete...",
+      "token_end": 2526,
+      "token_start": 2017
+    }
+  ],
+  "top_k": 4,
+  "turns": 220
+}
